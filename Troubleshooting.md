@@ -26,11 +26,12 @@ Press **Open settings** and switch on **All files access** for DS Forever. Andro
 
 ### The game art couldn't be built
 
-The bottom shows the reason and **Try again**.
+The top screen shows the reason, and the bottom shows **Try again**.
 
-1. Make sure the game folder is complete (the whole `Data` folder copied, `.build.info` present).
-2. Make sure there's free space on the Thor.
-3. Press **Try again**.
+1. Make sure the Thor is **online**. If the game has updated itself since you copied it over, DS Forever downloads the files that changed (from 1.0.2).
+2. Make sure the game folder is complete (the whole `Data` folder copied, `.build.info` present). Android file managers hide `.build.info` unless *Show hidden files* is on.
+3. Make sure there's free space on the Thor.
+4. Press **Try again**.
 
 The art is built from your own game files. If the files are incomplete or damaged, it can't be built, and Play stays locked because the companion needs it.
 
@@ -65,7 +66,9 @@ After **Update login**, the game should close and start again by itself. If it d
 
 ### Authenticator
 
-Accounts with a **Battle.net Authenticator** aren't supported in 1.0.0 yet: the automatic sign-in can't answer the authenticator prompt. Support is planned for a later update.
+Accounts with a **Battle.net Authenticator** work from **1.0.3**. DS Forever signs in with your saved login; when the game asks for the authenticator code, the **keyboard opens on the top screen by itself** and the bottom screen shows **Enter your authenticator code**. Type the code on the game screen. If you close the keyboard, press **Keyboard** on the bottom screen to bring it back.
+
+If your authenticator asks you to approve the sign-in on your phone instead, just approve it there; the game carries on by itself.
 
 ### Signed out after a disconnect
 
