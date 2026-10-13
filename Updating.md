@@ -43,7 +43,9 @@ When a newer release is out, the bottom screen shows **"DS Forever 1.x is out"**
    If any check fails, the file is deleted and the bottom says **The update was refused:** with the reason. Nothing is installed.
 4. Android's own installer takes over. Confirm with **Update** / **Install**.
 
-<!-- IMAGE PENDING: ![The update pop-up](images/update-popup.png) -->
+![The update pop-up](images/update-popup.png)
+
+![Top screen: "DS Forever 0.99: update 1.0.0 available"](images/update-top-available.png)
 <!-- SCREENSHOT: BOTTOM screen with "DS Forever 1.x is out" and the Update / Later buttons (needs a test release; take it when 1.0.1 exists, or skip). -->
 
 ### The first time: "Install unknown apps"
@@ -56,7 +58,11 @@ The first time you update, Android asks you to allow DS Forever to install apps:
 
 You only do this once.
 
-<!-- IMAGE PENDING: ![Install unknown apps for DS Forever](images/update-unknown-apps.png) -->
+![Install unknown apps for DS Forever](images/update-unknown-apps.png)
+
+Then Android asks to update the app in place; tap **Update**. Your login, settings and indoor maps are kept.
+
+![Android: "DS Forever, Do you want to update this app?" with Cancel / Update](images/update-android-prompt.png)
 <!-- SCREENSHOT: Android Settings > Install unknown apps > DS Forever, with the switch visible. -->
 
 ### Rules the updater follows
