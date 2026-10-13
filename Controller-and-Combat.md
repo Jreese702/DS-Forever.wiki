@@ -1,0 +1,147 @@
+# Controller and Combat
+
+WoW Forever has its own controller mode. DS Forever adds a layer on top: a **D-pad toolbar** for the companion, **fight spells** on A / X / Y and the D-pad, a **Spell Radial**, and a room to set it all up. Everything is an overlay, so your normal key bindings, macros and bars are left alone (see [Privacy and Data](Privacy-and-Data#leave-no-trace-your-character-stays-as-you-left-it)).
+
+---
+
+## The buttons
+
+| Button | Out of combat | In a fight |
+|---|---|---|
+| **Left stick** | Move | Move |
+| **Right stick** | Camera | Camera |
+| **D-pad** | The **DS toolbar** (if on): Left Chat, Up consumables wheel, Right map, Down bar cursor | Your **In combat** spells; directions without one keep their DS action |
+| **A** | Jump (the game's) | Your fight spell for A |
+| **X** | Interact (the game's) | Your fight spell for X |
+| **Y** | Inspect (the game's) | Your fight spell for Y |
+| **B** | Back (the game's) | Gives A / X / Y and the D-pad back to the game |
+| **ZL / ZR** | Hold for your controller bar layers | Same |
+| **L / R** | The game's own use | Same |
+| **Start** | The [pause wheel](Radials#pause-wheel) | Same (it opens in fights too) |
+| **Select** | The bottom bar's cursor | Same |
+
+On the plain layer (no triggers held), the game's own defaults are: **A** Jump, **X** Interact, **Y** Target, **B** Back.
+
+---
+
+## The DS toolbar (the plain D-pad)
+
+With the **DS WoW toolbar** on, the plain D-pad drives the companion:
+
+| D-pad | Opens |
+|---|---|
+| **Left** | The [Chat](Chat) room |
+| **Up** | The [consumables wheel](Radials#consumables-wheel) |
+| **Right** | Home's full-screen map |
+| **Down** | The bar cursor, on the Home swirl: pick a room, **A** opens it |
+
+The first time a character enters the world, the bottom asks **"Keep the DS WoW toolbar on your D-pad?"** **Yes** keeps it; **No** gives the plain D-pad back to the game. It's remembered per character, and you can change it any time: **Controller → DS** tab, or **Settings → Home → DS WoW toolbar**.
+
+With the toolbar **off**, the plain D-pad and Start are the game's own again (set them on the **WoW Defaults** tab).
+
+!["Keep the DS WoW toolbar on your D-pad?": Left Chat, Right Map, Up the radial, Down the Home bar, works in fights too; Yes / No](images/dpad-toolbar-prompt.png)
+
+---
+
+## Fights
+
+### When does a fight start?
+
+A fight starts the moment you **start attacking** (or auto-shot / wand) **or** the game puts you **in combat**, whichever comes first. At that moment:
+
+- **A / X / Y** switch to your fight spells, and
+- the **D-pad** switches to your **In combat** spells, at the same time.
+
+### Fight spells on the D-pad
+
+In a fight, each D-pad direction uses this order:
+
+1. your **In combat** spell for that direction, if you set one;
+2. otherwise the **DS toolbar** action (if the toolbar is on);
+3. otherwise the game's own D-pad.
+
+So a direction you leave empty keeps opening chat, the map and so on, even mid-fight.
+
+### B in a fight
+
+Pressing **B** in a fight hands **A / X / Y and the D-pad** back to their normal actions (Jump / Interact / Inspect, and the toolbar). Start attacking again (for example **X** on a hostile target) and the fight spells come straight back.
+
+### Rooms during a fight
+
+- A room that's open when a fight starts **keeps the controller**. The screen flashes red and keeps a faint red edge so you know.
+- **B** (or a tap on the red Home disc) takes you to Home, where your buttons fight.
+- When the fight ends, you stay where you are.
+- Changes to your setup are locked in fights: you'll see *Not while in combat*.
+
+### ZL / ZR layers
+
+Holding **ZL**, **ZR** or **both** switches A / B / X / Y and the D-pad to your game controller bars (four sets in all: plain, ZL, ZR, ZL + ZR). Inside a room, ZL / ZR + A / X / Y belong to the room.
+
+---
+
+## The Controller room
+
+The **Controller** room on the bottom bar is where you set all this up. It has four tabs: **WoW Defaults**, **DS**, **In combat** and **Spell radial**. It opens on WoW Defaults. Switch tabs with **L / R** or the D-pad on the tab row.
+
+![The Controller room on WoW Defaults: the ZL / ZR / ZL+ZR layer plates, the D-pad and face buttons, and Earthbind Totem chosen (Left, out of combat) with its In combat spell Healing Wave, X Move and A Change](images/room-controller.png)
+
+### WoW Defaults
+
+Your game controller bars, layer by layer.
+
+1. Pick a layer: **ZL**, **ZR** or **ZL + ZR** (pick the lit one again for the plain layer). Holding a real trigger also shows that layer.
+2. Each layer has eight buttons: the four D-pad directions and A / B / X / Y. On the plain layer, A / B / X / Y are the game's own and can't be changed.
+3. On an empty button press **A — Choose**; on a filled one **A — Change** or **X — Move** (then **A — Place** or **Swap**, **B — Cancel**).
+4. The chooser has four icon tabs: **Spells**, **General**, **Professions** and **Extra**. **Extra** lists **Commands** (DS Forever's first: **Spell Radial**, **Consumables Radial**, **Open Map**, **Open Chat**, **Home Bar**, then the game's commands such as targeting, Start Attack, Dismount and pet commands), **Controller** actions (Jump, Interact With Target, Auto Run, Walk / Run), **Mounts** and **Items**.
+5. **Clear this button** is at the foot of the list.
+
+Rules:
+
+- Jump / Interact / Auto Run / Walk go only on a plain D-pad direction (with the toolbar off) or a ZL button. The game keeps ZR to itself.
+- While the DS toolbar is on, the plain D-pad is the toolbar's: hold a trigger, or turn the toolbar off.
+- Placing a spell here is the one time DS Forever writes to your bars, because **you** chose it.
+
+### DS
+
+- The **DS WoW toolbar** switch.
+- The four D-pad places (**Chat**, **Radial**, **Map**, **Home bar**) with what each does.
+- On the **Radial** place: the **Item and spell wheels** settings (**Wheels: open** Tap / Hold, **Wheels: pick** Press A / Release). See [Radials](Radials#wheel-settings).
+
+### In combat
+
+The spells your buttons cast **in a fight**. It starts **empty**: DS Forever never suggests spells.
+
+![The Controller room's In combat tab: the Combat controls and Start attack on cast switches, the layer plates, and D-pad Left chosen with Healing Wave "In combat" and Earthbind Totem "Otherwise", with X Move and A Change combat spell](images/controller-in-combat.png)
+
+1. Pick a layer and a button. **Any** button can take a fight spell here, including the plain A / X / Y.
+2. **A — Change combat spell** and choose a spell. For a plain A / X / Y it confirms, for example: *In a fight, A will cast Frostbolt instead of Jump. Out of combat it stays Jump.*
+3. The right page shows both: **In combat** and **Otherwise**.
+
+Two switches sit at the top:
+
+- **Combat controls** turns fight spells off: A / X / Y stay the game's own even in fights. Your choices are kept for when you switch it back on.
+- **Start attack on cast**: harmful spells on your controller also start your attack (the same setting as in [Settings → Home](Settings#home)).
+
+### Spell radial
+
+Fill the [Spell Radial](Radials#spell-radial): **Page 1 / 2 / 3**, eight slices each, spells only. **A — Choose / Change**, **X — Move**, **Clear this slice**.
+
+![The Controller room's Spell radial tab: Page 1 / 2 / 3, a wheel preview with Flametongue Weapon on slice 1, and the help text "Put the Spell Radial command on a button (WoW Defaults: Change, Extra). Tap it to open the wheel; A casts."](images/radial-spell-tab.png)
+
+---
+
+## Your settings are kept
+
+- Your choices are saved **per character** in DS Forever's own add-on.
+- The game only saves add-on data when it exits cleanly, and Android can close it without that. So DS Forever keeps a backup in **`Documents/DS Forever/settings/`** and puts it back before the next start (only if the game's copy isn't newer).
+- Your settings survive app closes, crashes and DS Forever updates.
+
+## Old DS macros
+
+Test builds of DS Forever used macros. If your character still has any `DS …` macros, they're removed quietly, out of combat, shortly after login. **Your own macros are never touched.**
+
+---
+
+## Spellbook binding (the quick way)
+
+You can also put a spell on a button straight from the [Spellbook](Spellbook-and-Talents): choose the spell, press **A — Bind**, then press the button combination you want.

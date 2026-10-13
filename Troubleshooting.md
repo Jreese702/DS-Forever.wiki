@@ -1,0 +1,134 @@
+# Troubleshooting
+
+Find your problem below. If nothing here helps, open an issue on the [GitHub page](https://github.com/Jreese702/DS-Forever/issues), and **never include your Battle.net login** (see [Before you share logs](#before-you-share-logs)). If you'd like to support the project, there's a Ko-fi page: <https://ko-fi.com/yeslander>.
+
+---
+
+## Installing and setup
+
+### App not installed
+
+- Check the download finished and its **SHA-256** matches the release page ([how](Install-Guide#check-the-download-recommended)).
+- Allow installs from the app you opened the APK with (Files or your browser).
+- If a DS Forever **test build signed with a different key** is installed, Android refuses to install over it. Official releases always update each other.
+
+**Fix:** uninstall the old test build first, then install the release. This clears the saved Battle.net login (you enter it once more) and the built art and indoor maps (they rebuild by themselves). Your combat and controller settings come back from the backup in `Documents/DS Forever`.
+
+### "Where is WoW Forever?" keeps coming back
+
+- Choose the folder that **directly** holds `.build.info` and `Data`, for example `Documents/WoW Forever`.
+- `.build.info` is hidden. Copy it again with hidden files shown.
+- If the top says the folder holds **another game**, you picked a different WoW install.
+
+### "Allow file access"
+
+Press **Open settings** and switch on **All files access** for DS Forever. Android needs it so the game and DS Forever can read the game folder.
+
+### The game art couldn't be built
+
+The bottom shows the reason and **Try again**.
+
+1. Make sure the game folder is complete (the whole `Data` folder copied, `.build.info` present).
+2. Make sure there's free space on the Thor.
+3. Press **Try again**.
+
+The art is built from your own game files. If the files are incomplete or damaged, it can't be built, and Play stays locked because the companion needs it.
+
+### Play stays grey
+
+Look at the top screen for an orange line: the game folder, file access or the game art isn't ready yet. The bottom shows what to do.
+
+### "Game update needed"
+
+Blizzard updated WoW Forever. Press **Update** (Wi-Fi), or **Play anyway** (signing in may fail). See [Updating](Updating#game-updates-wow-forever).
+
+### QuestieDB skipped
+
+You were offline, or GitHub didn't answer. It's checked again at the next start. DS Forever works without it, minus the QuestieDB extras.
+
+---
+
+## Signing in
+
+### "Sign-in didn't work"
+
+Battle.net refused the saved login. The bottom offers:
+
+- **Update login:** save the right login. The game restarts by itself and signs in.
+- **Keyboard:** type on the game's own login screen. The Android keyboard opens on the **top** screen; press **Keyboard** again or **B** to close it.
+
+The same message appears for a wrong password and for Blizzard's **security check**: after many wrong tries Battle.net can ask for a captcha or slow you down. That's on Blizzard's side. Wait a while, or sign in once on your PC.
+
+### "The game didn't restart"
+
+After **Update login**, the game should close and start again by itself. If it doesn't, press **Restart the game to sign in**.
+
+### Authenticator
+
+Accounts with a **Battle.net Authenticator** aren't supported in 1.0.0 yet: the automatic sign-in can't answer the authenticator prompt. Support is planned for a later update.
+
+### Signed out after a disconnect
+
+When you return to the login screen (logout or disconnect), DS Forever lets the game sign in again by itself. If it doesn't, use **Keyboard** to sign in on the game screen, or close and reopen DS Forever.
+
+### The keyboard doesn't appear
+
+The Android keyboard can get stuck on the other screen. Open Android **Settings → Apps → (your keyboard app, e.g. Gboard) → Force stop**, then press **Keyboard** again.
+
+---
+
+## In the game
+
+### The bottom screen says "Waiting for the game" or shows nothing
+
+- The game may still be loading. Give it a moment after entering the world.
+- Try **Settings → Reload game UI** (press it twice).
+- *Waiting for quests… starts on the next /reload* means the same: reload the UI.
+
+### My buttons don't fight / a room keeps the controller
+
+- In a fight, a room that's open keeps the controller (red edge). Press **B** or tap the Home disc to go Home, where your buttons fight.
+- Pressing **B** in a fight gives A / X / Y back to the game on purpose. Start attacking again to re-arm them.
+- Check **Controller → In combat**: the **Combat controls** switch must be on, and fight spells must be set (nothing is set for you).
+
+### The D-pad doesn't open chat / the map
+
+The **DS WoW toolbar** is off. Turn it on in **Controller → DS** (or Settings → Home). In a fight, directions with an In combat spell cast that spell instead.
+
+### The map shows few NPCs
+
+That's by design: only NPCs **you've seen** are shown. Walk around town, target NPCs or open their windows, and keep **Live dots** on.
+
+### Herbs or ore don't show
+
+Use the game's **Find Herbs** / **Find Minerals** tracking, keep **Live dots** on, or switch on **Auto-switch** in the map filter.
+
+### The indoor map shows the outdoor map
+
+That building isn't built yet, or it's one of those skipped for now. The top screen's **Indoor maps** line shows progress. Building pauses in fights, on loading screens, when the Thor is warm or in battery saver, and when memory is low.
+
+### Icons look blank
+
+The **all icons** step is still running in the background (top screen: `Icons: n / total (background)`). It resumes where it left off.
+
+### My controller settings were lost
+
+DS Forever keeps a backup in `Documents/DS Forever/settings/` and puts it back before the game starts. If you deleted that folder or reinstalled the game's `WTF` folder, set things up again in the Controller room.
+
+### A Lua error about SmartNavigation.lua
+
+A bug in the game itself when reopening Professions in controller mode. The game's **Display Lua Errors** option hides it.
+
+### The game returns to DS Forever's setup right after starting
+
+Check the files in `_classic_beta_/Errors/` in your game folder for the game's own crash report.
+
+### "No realms available"
+
+Your game client is out of date. Start DS Forever with Wi-Fi on and accept the **Game update**.
+
+---
+
+## Before you share logs
+
+DS Forever's logs are in `WowCompanion/logs/` on the Thor's storage. They **never contain your email or password**, but they can contain character names, realm names and other players' names. Look through them and remove anything personal before you post them. See [Privacy and Data](Privacy-and-Data).

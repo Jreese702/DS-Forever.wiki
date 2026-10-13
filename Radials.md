@@ -1,0 +1,129 @@
+# Radials
+
+DS Forever has three wheels ("radials") on the bottom screen:
+
+| Wheel | Opens with | What's on it |
+|---|---|---|
+| [Pause wheel](#pause-wheel) | **Start** | Rooms, the game menu, emotes, sit / stand |
+| [Consumables wheel](#consumables-wheel) | **D-pad Up** (DS toolbar) | Food, potions, bandages and usable items from your bags, including your Hearthstone |
+| [Spell Radial](#spell-radial) | Any button you assign it to | Up to 24 spells you choose |
+
+All three open in fights too. **B** always closes a wheel at once.
+
+---
+
+## Pause wheel
+
+Press **Start** on Home or in any room. Home's panels slide away and the swirl rises into the middle to become the wheel's hub.
+
+![The pause wheel on its centre page "Main Menu": Character, Professions, Bags, Spellbook, Game Menu, Chat, Quest & Maps and Talents around the hub, page dots between L and R, and Emotes / Sit / Stand on the D-pad below](images/radial-pause.png)
+
+It has three pages; it opens on the middle one (**Main Menu**):
+
+| Page | Slices |
+|---|---|
+| 1 | Group Finder, Communities, Social, View Buffs (plus some greyed *Coming later* slices) |
+| 2 (centre) | Bags, Professions, Character, Talents, Quest & Maps, Chat, Game Menu, Spellbook |
+| 3 | Calendar, PvP (plus a greyed *Coming later* slice) |
+
+| Control | What it does |
+|---|---|
+| **Stick** | Aim at a slice |
+| **A** | Pick it (or let the stick go, if you chose *Release*) |
+| **L / R** | Turn the page |
+| **D-pad Up** | The **Emotes** page: Dance, Point, Wave, Kneel, Train, Chicken, Angry, Cheer (**B** goes back) |
+| **D-pad Down** | Sit / Stand (the wheel stays open) |
+| **B** | Close |
+
+Special slices:
+
+- **PvP** switches your PvP flag. Pick it **twice** to confirm (*Pick PvP again to change your PvP flag*).
+- **Game Menu** opens the game's menu on the bottom screen. Camp and Quit countdowns show only **Cancel**.
+- **View Buffs** opens Home's buff list.
+
+With the DS toolbar **off**, Start opens the game's own wheel instead.
+
+---
+
+## Consumables wheel
+
+Press **D-pad Up** (with the DS toolbar on). Home's swirl grows into a bronze wheel of the usable items in your bags.
+
+![The consumables wheel over Home: fish, an apple, a waterskin, a potion, the Hearthstone, a scroll and a crate of drinks around the red swirl hub with B, and the + slice for pinning at the bottom](images/radial-consumables.png)
+
+Items are grouped in this order:
+
+1. Food & drink
+2. Potions, elixirs and flasks
+3. Bandages
+4. Other usable items: your **Hearthstone**, scrolls, and quest items with a *Use*
+
+Eight items a page, up to three pages (dots show the page).
+
+| Control | What it does |
+|---|---|
+| **Either stick** | Point at an item |
+| **D-pad** | Step around the ring |
+| **A** | Use it (or let the stick go, with *Release*) |
+| **L / R** | Turn the page |
+| **B** (or the hub) | Close |
+| **Up** again | Close (in *Tap* mode) |
+
+After you use an item, the stick only moves your character again once it's back in the centre, so you won't walk off by accident.
+
+### Pinning items
+
+The **+** slice (bottom of page 1) lets you pin favourites to page 1:
+
+1. Aim at **+** and press **A**. The **Pin an item** picker shows *Usable items in your bags*.
+2. Choose an item, then a slice: **A** pins it on an empty slice (*Press A to pin it here*).
+3. On a slice that already has a pin, **hold A for 1 second** to replace it (*Let go to replace*).
+4. **B** goes back.
+
+A pinned item that runs out stays greyed in its slot.
+
+---
+
+## Spell Radial
+
+A wheel of your own spells, on any button you like.
+
+![The Spell Radial open over Home with Flametongue Weapon pointed, its A glyph on the slice and its name at the top](images/radial-spell.png)
+
+### Set it up
+
+1. **Fill it:** open **Controller → Spell radial**. Pick **Page 1 / 2 / 3**, choose a slice, **A — Choose** a spell. Spells only, eight slices a page.
+
+   ![The Controller room's Spell radial tab with Page 1 / 2 / 3, Flametongue Weapon on slice 1, and the help text "Put the Spell Radial command on a button (WoW Defaults: Change, Extra). Tap it to open the wheel; A casts."](images/radial-spell-tab.png)
+
+2. **Put it on a button:** open **Controller → WoW Defaults**, pick a button (for example ZR + Up), **A — Change**, go to the **Extra** tab: **Spell Radial** is the **first row**.
+
+![The Controller room chooser on the Extra tab: under Commands, Spell Radial is the first row (highlighted), then Consumables Radial, Open Map, Open Chat, and Clear this button](images/radial-spell-assign.png)
+
+### Use it
+
+| Mode | How it works |
+|---|---|
+| **Tap** (default) | Press the button: the wheel opens and stays until you pick a spell or press **B**. |
+| **Hold** | Hold the button: the wheel is open while you hold it. Aim and pick; letting go of the button closes it. |
+
+To cast: aim with the stick, then press **A** (or, with *Release*, let the stick go).
+
+If it's empty, it says *No spells yet: add them in Controller, Spell radial*.
+
+The Spell radial tab spells this out for your current settings, for example: *Tap it to open the wheel; A casts.*
+
+---
+
+## Wheel settings
+
+There are two pairs of settings: one for the pause wheel, one shared by the consumables wheel and the Spell Radial.
+
+| Setting | Options | Default | Where |
+|---|---|---|---|
+| **Pause wheel: open** | **Tap** (Start opens it, it stays until B) / **Hold** (hold Start; letting go closes it) | Tap | Settings → Controller |
+| **Pause wheel: pick** | **A** (aim, A picks) / **Release** (aim, let the stick go to pick) | A | Settings → Controller |
+| **Item & spell wheels: open** | **Tap** / **Hold** | Tap | Settings → Controller, or Controller → DS → Radial |
+| **Item & spell wheels: pick** | **A** / **Release** | A | Settings → Controller, or Controller → DS → Radial |
+
+In *Release* mode, a stick that's already pushed when the wheel opens never picks anything by itself.
