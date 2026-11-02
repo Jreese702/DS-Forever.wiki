@@ -1,7 +1,10 @@
 **[DS Forever](Home)**
 
 **Start**
+- [What's New](Whats-New)
 - [Install Guide](Install-Guide)
+- [Start Screen and Menu](Start-Screen-and-Menu)
+- [Streaming](Streaming)
 - [Updating](Updating)
 - [Getting Around](Getting-Around)
 

@@ -115,15 +115,26 @@ The Spell radial tab spells this out for your current settings, for example: *Ta
 
 ---
 
+## Class radials
+
+Hold **LB + LT** or **RB + RT**, and the game's own radial is mirrored on the bottom screen: druid forms, warrior stances, paladin auras, and hunter and warlock pet commands and spells.
+
+- Tap to pick. The right stick is locked to the radial while it's open.
+- Long-press a pet spell to toggle its autocast.
+- Set **Tap** or **Hold**, and **A** or **Release**, for each side in **Settings → Controller**.
+- Holding a trigger or bumper shows your form or stance icon on its partner.
+
+---
+
 ## Wheel settings
 
 There are two pairs of settings: one for the pause wheel, one shared by the consumables wheel and the Spell Radial.
 
 | Setting | Options | Default | Where |
 |---|---|---|---|
-| **Pause wheel: open** | **Tap** (Start opens it, it stays until B) / **Hold** (hold Start; letting go closes it) | Tap | Settings → Controller |
-| **Pause wheel: pick** | **A** (aim, A picks) / **Release** (aim, let the stick go to pick) | A | Settings → Controller |
-| **Item & spell wheels: open** | **Tap** / **Hold** | Tap | Settings → Controller, or Controller → DS → Radial |
-| **Item & spell wheels: pick** | **A** / **Release** | A | Settings → Controller, or Controller → DS → Radial |
+| **Pause menu: open** | **Tap** (Start opens it, it stays until B) / **Hold** (hold Start; letting go closes it) | Tap | Settings → Controller |
+| **Pause menu: pick** | **A** (aim, A picks) / **Release** (aim, let the stick go to pick) | A | Settings → Controller |
+| **Item wheel: open**, **Spell wheel: open** | **Tap** / **Hold** | Tap | Settings → Controller, or Controller → DS → Radial |
+| **Item wheel: pick**, **Spell wheel: pick** | **A** / **Release** | A | Settings → Controller, or Controller → DS → Radial |
 
 In *Release* mode, a stick that's already pushed when the wheel opens never picks anything by itself.

@@ -47,7 +47,7 @@ Each profession with recipes gets its own side tab.
 
 The room remembers each profession's recipes from the last time it was opened, so you can browse them even when you're away from your tools. The title then says how old the list is, for example *seen 5 min ago*.
 
-**Known limit in 1.0.0:** the remembered lists are **not kept per character**; there's one list per profession. If you switch to another character with the same profession, it may briefly show the other character's recipes until it opens its own profession window. A fix is planned for 1.0.1.
+Recipe lists are kept per character.
 
 ---
 

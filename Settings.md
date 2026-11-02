@@ -1,60 +1,85 @@
 # Settings
 
-The **Settings** room is the last icon on the bottom bar. Every setting is kept across app closes and updates.
+The **Settings** room is the last icon on the bottom bar. It opens on the tab you used last, and every setting is kept across app closes and updates. Most rows show a picture of what they do.
 
-![The Settings room: Game (Reload game UI, Battle.net login with Change) and Home (Controller on Home, Focused quest, Start the attack when a spell is cast, DS WoW toolbar)](images/room-settings.png)
-
-**Controller:** the **D-pad** walks every control, **A** presses it, **B** closes an open choice bar or goes Home.
+**Controller:** **L** and **R** change tab, the **D-pad** walks every control, **A** presses it, **B** closes an open choice bar or goes Home.
 **Touch:** drag to scroll; a control fires when you lift your finger.
+
+The tabs are [Home](#home), [Controller](#controller), [QOL](#qol), [Top screen](#game-ui-on-the-top-screen), [Add-ons](#add-ons) and [System](#system).
 
 ---
 
-## Game
+## Home
 
 | Setting | What it does |
 |---|---|
-| **Reload game UI** | Reloads the game's interface (like `/reload`). Press **Reload**, then **Tap again** within 3 seconds to confirm. |
-| **Battle.net login** | *Saved. The game signs in with it by itself.* or *Not saved*. **Change** / **Save** opens the login form. See [Privacy and Data](Privacy-and-Data#your-battlenet-login). |
+| **Controller on Home** | How Home shows your controller bars out of combat: Thin row or Diamonds. In combat the diamonds always take over. |
+| **Combat layout** | Grow: the controls grow when a fight starts. Same size: they switch at the same size. |
+| **Swing timer** | Shows your swing timer on Home. |
+| **Focused quest** | Where Home shows the quest you focus: Above Chat or Above Minimap. Tap the card to fold it. |
+| **Start the attack when a spell is cast** | Harmful spells on your controller also start your attack. It creates no macros and changes nothing on your character. |
+| **DS WoW toolbar** | The plain D-pad opens the map, chat, the bar and the radial. Off: your own D-pad slots. See [Controller and Combat](Controller-and-Combat#the-ds-toolbar-the-plain-d-pad). |
 
-## Home
+### Home module settings: Map
 
-| Setting | Options | Default | What it does |
-|---|---|---|---|
-| **Controller on Home** | Thin row / Diamonds | Diamonds | How Home shows your controller bars out of combat. In combat the diamonds always take over. |
-| **Focused quest** | Above Chat / Above Minimap | Above Minimap | Where Home shows the quest you focus. Tap the card to fold it. |
-| **Start the attack when a spell is cast** | Off / On | On | **Paused in 1.0.0; coming back in an update.** The switch keeps your choice but has no effect yet. When it returns, harmful spells on your controller also start your attack. |
-| **DS WoW toolbar** | Off / On | Asked the first time (per character) | The plain D-pad opens the map, chat, the bar and the radial. Off: your own D-pad slots. See [Controller and Combat](Controller-and-Combat#the-ds-toolbar-the-plain-d-pad). |
+| Setting | What it does |
+|---|---|
+| **Minimap zoom outdoors** | Width of the small map on Home outside. |
+| **Minimap zoom indoors** | Width of the small map on Home inside buildings. |
+| **Quest tracking** | How quests are guided: Vanilla, SafePath, QuestTrail or Polestar. See [SafePath](Map-and-Indoor-Maps#safepath). |
+| **World map** | The Map room's continents: Show all, or Explored only. |
 
-## Map
+The map's **filters** are on the map itself; see [Map and Indoor Maps](Map-and-Indoor-Maps#filters).
 
-| Setting | Default | What it does |
-|---|---|---|
-| **Minimap zoom outdoors** | 80 yd | Width of the small map on Home outside. |
-| **Minimap zoom indoors** | 60 yd | Width of the small map on Home inside buildings. |
+### Home module settings: Chat
 
-Steps: 20, 30, 40, 60, 80, 120, 160, 250, 400, 600, 1000, 1600 yards. The map's **filters** are on the map itself; see [Map and Indoor Maps](Map-and-Indoor-Maps#filters).
+| Setting | What it does |
+|---|---|
+| **Message input** | What opens when you go into the message bar: Quick chat or Keyboard. |
+
+---
 
 ## Controller
 
-| Setting | Options | Default | What it does |
-|---|---|---|---|
-| **Button layout** | Nintendo / Xbox / PlayStation | Nintendo | How DS Forever names your buttons, for example ZL / ZR, LT / RT or L2 / R2. |
-| **Pause wheel: open** | Tap / Hold | Tap | Tap: press Start to open; it stays until B. Hold: hold Start; letting go closes it. |
-| **Pause wheel: pick** | A / Release | A | A: aim with the stick, A picks. Release: aim, let the stick go to pick. |
-| **Item & spell wheels: open** | Tap / Hold | Tap | The same, for the consumables wheel and the Spell Radial. |
-| **Item & spell wheels: pick** | A / Release | A | The same, for the consumables wheel and the Spell Radial. |
+| Setting | What it does |
+|---|---|
+| **ABXY location** | Which way round your face buttons sit. |
+| **Button glyphs** | The button pictures and names DS Forever shows. Separate from ABXY location, for button mods. |
+
+ABXY location and Button glyphs are also in the [Menu](Start-Screen-and-Menu#the-menu) on the start screen.
+
+Each wheel has an **open** setting (Tap or Hold) and a **pick** setting (A or Release):
+
+| Wheel | Opened by |
+|---|---|
+| **Pause menu** | Start |
+| **Item wheel** | D-pad Up |
+| **Spell wheel** | Its button in the Controller room |
+| **Left class radial** | LB + LT |
+| **Right class radial** | RB + RT |
 
 Your button setup itself (bars, fight spells, Spell Radial) is in the [Controller room](Controller-and-Combat#the-controller-room).
 
-## Chat
+---
 
-| Setting | Options | Default | What it does |
-|---|---|---|---|
-| **Message input** | Quick chat / Keyboard | Keyboard | What opens when you go into the message bar. |
+## QOL
+
+| Group | Setting | What it does |
+|---|---|---|
+| **Smart Y** | **Smart Y** | Out of combat with nothing targeted, Y uses food, water, your buffs and quest items. Off by default. |
+| **HUD** | **Resource bar** | Health and power under your character. |
+| **HUD** | **HUD height**, **HUD width**, **HUD scale** | Where the bar sits and how big it is. |
+| **Navigation** | **Compass bar** | Checkpoints and your quest's number on a compass. |
+| **Navigation** | **World markers** | Shows checkpoints in the world. |
+| **Navigation** | **Compass follows the camera** | Turns the compass with the camera. |
+| **Navigation** | **Avoid dangerous areas** | How far SafePath keeps clear of danger: Off, Low or High. |
+| **Combat** | **Aggro tint** | Hostile nameplates turn green, yellow, orange and red as you near their aggro range. |
+
+---
 
 ## Game UI on the top screen
 
-The companion shows the game's minimap, bars, tracker, chat and NPC windows on the bottom screen, so you can hide the game's own copies on the top screen. Tap a row (or press **A**) and pick a mode:
+The **Top screen** tab. The companion shows the game's minimap, bars, tracker, chat and NPC windows on the bottom screen, so you can hide the game's own copies. Tap a row (or press **A**) and pick a mode:
 
 | Mode | Meaning |
 |---|---|
@@ -63,18 +88,32 @@ The companion shows the game's minimap, bars, tracker, chat and NPC windows on t
 | **Dynamic** | Hidden only while the room that replaces it (or Home) is showing. |
 | **Tracking** (minimap only) | Shown while Find Herbs, Minerals or Treasure is on. |
 
-| Element | Default |
-|---|---|
-| Minimap | Off |
-| Controller bars, buffs and XP | Off |
-| Quest tracker | Off |
-| Chat window | Off |
-| NPC windows | Off |
+The rows are **Minimap**, **Controller bars, buffs and XP**, **Quest tracker**, **Chat window**, **NPC windows**, **Loot window**, **Player frame**, **Target frame**, **Cast bar**, **Enemy nameplates** and **Hide game tooltips**.
 
 Changes made during a fight are applied when it ends.
 
-![Settings → Game UI on the top screen: Minimap, Controller bars/buffs/XP, Quest tracker, Chat window and NPC windows](images/settings-game-ui.png)
+---
 
-## Companion
+## Add-ons
 
-**Status** shows DS Forever's latest status message, or *Nothing to report*.
+Install or remove optional add-ons, downloaded only when you ask, on Wi-Fi.
+
+| Add-on | What it does |
+|---|---|
+| **Spoken** | AI voiceover for quests, NPCs, lore and books, with its voice packs. |
+| **Polestar** | A Quest tracking choice. |
+| **QuestTrail** | A Quest tracking choice. |
+
+---
+
+## System
+
+| Setting | What it does |
+|---|---|
+| **Reload game UI** | Reloads the game's interface (like `/reload`). Press **Reload**, then **Tap again** within 3 seconds to confirm. |
+| **Battle.net login** | **Change** or **Save** opens the login form. See [Privacy and Data](Privacy-and-Data#your-battlenet-login). |
+| **Problem report** | See [Reporting a problem](Troubleshooting#reporting-a-problem). |
+| **Stream settings** | See [Streaming](Streaming#stream-settings). |
+| **Status** | DS Forever's latest status message, or *Nothing to report*. |
+
+> The frame limit, frame generation and indoor-map build settings are hidden for now. Their saved values keep working.

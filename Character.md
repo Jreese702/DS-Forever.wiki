@@ -4,7 +4,7 @@ The **Character** room is the game's Character window, rebuilt for the bottom sc
 
 ![The Character room's Character tab: the paper doll on the left (character name blurred), and General, Primary Attributes and Weapons stats with XP and Rested on the right](images/room-character.png)
 
-> This room is **look-only**. Nothing here changes anything in the game, so you can browse freely, even in a fight.
+> Apart from **gear sets**, this room is look-only, so you can browse freely, even in a fight. **Equip** and **Save** a gear set here. Damaged gear is tinted yellow or red.
 
 ---
 

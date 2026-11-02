@@ -45,6 +45,26 @@ If your bags are full, an *Inventory is full.* screen lets you choose an item to
 
 ---
 
+## Mail
+
+The bottom screen's mailbox looks like the game's. **Send Mail** has to, subject, letter, money, C.O.D. and attachments. D-pad Down moves into the letters and the fields. The game confirms a letter on the top screen if it has money or items for someone outside your friends and guild.
+
+---
+
+## Auction house
+
+Search with filters, and sort by name, price, level and time left. You can sell from your bags, with the deposit shown first, and cancel your own auctions.
+
+---
+
+## Loot and loot rolls
+
+In a fight, the D-pad, **A** (Loot), **X** (Loot All) and **B** (Close) all work on the loot window. **Need**, **Greed** and **Pass** always land. Fold the **Loot Rolls** window with the **–** in its corner, and tap the small *Loot rolls (N)* pill to open it again.
+
+To use the game's own loot window, set **Loot window** to **On** in [Settings](Settings#game-ui-on-the-top-screen).
+
+---
+
 ## The game's pop-up questions
 
 The game's own questions also appear on the bottom screen, with the buttons in the game's order:

@@ -21,10 +21,10 @@ They never mix: updating DS Forever doesn't touch your game files, and a game up
 
 | Line | Meaning |
 |---|---|
-| `DS Forever 1.0.0: checking for updates` | The check is running. |
-| `DS Forever 1.0.0: up to date` | You have the latest release. |
-| `DS Forever 1.0.0: update 1.0.1 available` | A newer release is out. |
-| `DS Forever 1.0.0: update check skipped (offline)` | No connection (or another reason in brackets). Nothing to do. |
+| `DS Forever 1.0.15: checking for updates` | The check is running. |
+| `DS Forever 1.0.15: up to date` | You have the latest release. |
+| `DS Forever 1.0.14: update 1.0.15 available` | A newer release is out. |
+| `DS Forever 1.0.15: update check skipped (offline)` | No connection (or another reason in brackets). Nothing to do. |
 
 The request sends only the app's name and version. No account, no token, no personal data.
 
@@ -32,7 +32,7 @@ The request sends only the app's name and version. No account, no token, no pers
 
 When a newer release is out, the bottom screen shows **"DS Forever 1.x is out"**: *Update now, or later from this screen.*
 
-1. Press **Update**. (Or **Later** to keep playing; you'll be offered it again on the next start.)
+1. Press **Update**. (Or **Later**; you'll be offered it again on the next start.) The pop-up waits for your choice before the game can start.
 2. The update downloads. The bottom shows **Downloading the update: N%**.
 3. DS Forever **checks the file** before anything is installed:
    - the size matches what the release announced;
@@ -46,7 +46,6 @@ When a newer release is out, the bottom screen shows **"DS Forever 1.x is out"**
 ![The update pop-up](images/update-popup.png)
 
 ![Top screen: "DS Forever 0.99: update 1.0.0 available"](images/update-top-available.png)
-<!-- SCREENSHOT: BOTTOM screen with "DS Forever 1.x is out" and the Update / Later buttons (needs a test release; take it when 1.0.1 exists, or skip). -->
 
 ### The first time: "Install unknown apps"
 
@@ -63,7 +62,6 @@ You only do this once.
 Then Android asks to update the app in place; tap **Update**. Your login, settings and indoor maps are kept.
 
 ![Android: "DS Forever, Do you want to update this app?" with Cancel / Update](images/update-android-prompt.png)
-<!-- SCREENSHOT: Android Settings > Install unknown apps > DS Forever, with the switch visible. -->
 
 ### Rules the updater follows
 
@@ -94,3 +92,11 @@ After a game update:
 - The **indoor maps** rebuild only the buildings that actually changed. Finished buildings are kept.
 
 The game updater (from WoW Forever) checks Blizzard's patch server, then updates only the game's Windows ARM64 client files, its configs, the CDN indices and `.build.info`. It does **not** download the game's data archives: new content streams in while you play.
+
+The game art then fetches about 180 MB of the game's tables, so update on Wi-Fi if you can. Art rebuilds after a game update resume where they left off if DS Forever closes.
+
+---
+
+## DS Forever Desktop updates
+
+Desktop updates itself from the same releases, checked against `SHA256SUMS`, once no Thor is connected. See [Streaming](Streaming).

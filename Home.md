@@ -2,10 +2,10 @@
 
 **DS Forever** turns the AYN Thor into a two-screen World of Warcraft handheld.
 
-- The **top screen** runs **WoW Forever**, a World of Warcraft Classic beta client for Android.
+- The **top screen** runs **WoW Forever**, World of Warcraft: Forever on Android, or streamed from your PC.
 - The **bottom screen** is a **companion** built for the controller: your map, quests, bags, character, spells and more, always one press away, while the game keeps running on top.
 
-DS Forever 1.0.0 is a fork of [jaredgei/wow-forever-android](https://github.com/jaredgei/wow-forever-android). It is one Android app: it starts the game *and* drives the bottom screen.
+DS Forever is a fork of [jaredgei/wow-forever-android](https://github.com/jaredgei/wow-forever-android). It is one Android app: it starts the game *and* drives the bottom screen.
 
 ![DS Forever on the AYN Thor: the game on the top screen, Home with the action buttons, the quest card and the map on the bottom](images/home-hero.png)
 
@@ -15,14 +15,16 @@ DS Forever 1.0.0 is a fork of [jaredgei/wow-forever-android](https://github.com/
 
 | Area | What you get |
 |---|---|
-| **Setup** | A guided first start on both screens. The top lists the checks; the bottom shows one button or question at a time. You pick the game folder once. |
+| **Setup** | A guided first start on both screens. **Install directly** with no PC, or choose a game folder you already have. Each step shows the time left. |
+| **Local or Streaming** | Run the game on the Thor, or stream it from your Windows PC. See [Streaming](Streaming). |
+| **Menu and Shortcuts** | Auto login, login changes, reports, controller options and home-screen icons. See [Start Screen and Menu](Start-Screen-and-Menu). |
 | **Sign-in** | Save your Battle.net login once (encrypted on the device). The game signs you in by itself. If a sign-in is refused, the bottom offers **Update login** or **Keyboard**. |
 | **Art from your own game** | DS Forever builds its icons and maps from **your own** game files on the device. Nothing of Blizzard's ships in the app. |
 | **Home** | The bottom screen's main page, with the map, your focused quest and quick actions. See [Getting Around](Getting-Around). |
 | **Rooms** | Map, Quests, Spellbook, Talents, Professions, Group Finder, Character (with your PvP rank), Bags, Controller, Social, Calendar and Settings on the bottom bar, plus Chat one press away. The game's NPC windows (vendors, quests, trainers, loot…) appear on the bottom screen too. |
 | **Controller first** | A gold box cursor, a D-pad toolbar (chat / wheel / map / Home), fight spells on A / X / Y and the D-pad, and ZL / ZR layers. Touch works everywhere too. See [Controller and Combat](Controller-and-Combat). |
 | **Wheels** | The pause wheel (Start on Home), a consumables wheel (food, potions, Hearthstone) and a Spell Radial you can put on any button. See [Radials](Radials). |
-| **Map** | The game's own minimap icons for vendors, repair and trainers. Only NPCs you have actually seen are shown. Live herb and ore dots, a quest arrow on the screen edge and quest areas. See [Map and Indoor Maps](Map-and-Indoor-Maps). |
+| **Map** | A seamless world map from the game's own art, SafePath routes to your quest, your party, travel routes, and the game's icons for NPCs you have actually seen. Live herb and ore dots, a quest arrow and quest areas. See [Map and Indoor Maps](Map-and-Indoor-Maps). |
 | **Indoor maps** | Built on the device in the background, nearest buildings first. They show floors, exits and stairs. They are optional and never block Play. |
 | **QuestieDB** | Quest givers and quest areas come from QuestieDB. It is downloaded from its own GitHub releases, never bundled, and it is optional. |
 | **Leave no trace** | The controller layer is an overlay: no macros, no saved key bindings, no game-setting changes unless you switch a feature on. Your PC setup stays as you left it. See [Privacy and Data](Privacy-and-Data). |
@@ -34,7 +36,7 @@ DS Forever 1.0.0 is a fork of [jaredgei/wow-forever-android](https://github.com/
 
 | Device | Status |
 |---|---|
-| **AYN Thor** (dual screen) | Tested. This is the only device DS Forever 1.0.0 is built and tested for. |
+| **AYN Thor** (dual screen) | Tested. This is the only device DS Forever is built and tested for. |
 
 Other devices are **not** tested. The companion is laid out for the Thor's second screen, so it is unlikely to be useful on a single-screen phone.
 
@@ -43,6 +45,7 @@ Other devices are **not** tested. The companion is laid out for the Thor's secon
 ## Start here
 
 1. [Install Guide](Install-Guide): from a clean Thor to your first session.
+   [What's New](Whats-New): every feature since 1.0.3.
 2. [Getting Around](Getting-Around): the two screens, Home, the bottom bar and the gold cursor.
 3. [Controller and Combat](Controller-and-Combat): what every button does in and out of a fight.
 4. [FAQ and Known Limits](FAQ-and-Known-Limits) and [Troubleshooting](Troubleshooting) if something looks off.
@@ -70,8 +73,8 @@ DS Forever is built on **WoW Forever by jaredgei (buns4)**: <https://github.com/
 
 DS Forever is an **unofficial** fan project. It is **not affiliated with, endorsed by or supported by Blizzard Entertainment**. World of Warcraft and Battle.net are trademarks of Blizzard Entertainment, Inc.
 
-- You need your own Battle.net account with access to WoW Forever, and your own copy of the game files.
-- DS Forever contains **no** Blizzard game files, art or data. Everything it shows from the game is built on your device from your own files.
+- You need your own Battle.net account with access to WoW Forever. The game comes from Blizzard's public servers or your own copy.
+- DS Forever contains **no** Blizzard game files, art or data. Everything it shows from the game is built on your device from your game files.
 - Please don't contact Blizzard support about DS Forever.
 
 ---

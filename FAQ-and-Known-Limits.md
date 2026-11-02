@@ -9,7 +9,13 @@ No. It's an unofficial fan project, not affiliated with or endorsed by Blizzard 
 The **AYN Thor** only. It's built around the Thor's second screen, and no other device has been tested.
 
 **Do I need a PC?**
-Only once, to copy the WoW Forever game files (`.build.info` and `Data`) to the Thor. Game updates download on the Thor itself.
+No. **Install directly** gets the game from Blizzard on the Thor. You need a PC only for [Streaming](Streaming).
+
+**How much space does the game take?**
+**Install directly** needs 60 GB free. About 250 MB downloads at first, and the game streams the rest as you play, up to about 50 GB. DS Forever warns you if under 5 GB is left.
+
+**Can I play my PC's game on the Thor?**
+Yes. See [Streaming](Streaming). Setup still has to finish on the Thor, because the companion builds its art from game files there.
 
 **Does DS Forever include any Blizzard files or art?**
 No. Every icon, map and picture in the companion is built **on your Thor from your own game files**. QuestieDB is downloaded from its own project, not bundled.
@@ -18,7 +24,10 @@ No. Every icon, map and picture in the companion is built **on your Thor from yo
 No. The controller layer is an overlay: no macros, no saved key bindings, no game-setting changes unless you switch on a map feature that needs one (Auto-switch, Sparkles), and your bars change only when you place a spell yourself. Old DS macros from test builds are removed quietly; your own macros are never touched. See [Privacy and Data](Privacy-and-Data).
 
 **Is my password safe?**
-It's encrypted with a key in Android's secure Keystore, stays on the Thor, is never shown or logged, and is never typed into the game. The game reads it from a private file that's deleted 20 seconds after the game reads it (5 minutes at most). See [Privacy and Data](Privacy-and-Data#your-battlenet-login).
+It's encrypted with a key in Android's secure Keystore, is never shown or logged, and is never typed into the game. The game reads it from a private file that's deleted 20 seconds after the game reads it (5 minutes at most). When you stream, it goes to your PC over the paired, encrypted link for sign-in only. See [Privacy and Data](Privacy-and-Data#your-battlenet-login).
+
+**Can I turn off automatic sign-in?**
+Yes. Untick **Auto login** in the [Menu](Start-Screen-and-Menu#the-menu). **Forget login** removes the saved login.
 
 **Can I play without saving my login?**
 Yes. Press **Play without** at setup, then type it on the game's login screen (press **Keyboard** on the bottom screen for the Android keyboard on the top screen).
@@ -49,13 +58,23 @@ Use the game's own **Exit Game**: press **Start** on Home for the pause wheel â†
 
 ---
 
-## Known limits in 1.0.0
+## Known limits in 1.0.15
 
 ### Device and game
 
 - **AYN Thor only.**
+- **First visits to a zone load slower after a direct install**, while the game streams its files.
+- **Direct install has been tested on a US setup only.** The region comes from the device.
+- **Cocoon** can restart DS Forever when you reopen the main icon. Use a [shortcut](Start-Screen-and-Menu#shortcuts).
+- Once a game folder is set, there's no in-app way to change it.
 - Some settings in the game's `Config.wtf` are set by the WoW Forever launcher for this device (for example the D3D11 renderer and controller mode).
 - **English only.** DS Forever is tested with the English game only. When it creates a new `Config.wtf`, the launcher sets the text and audio language to English (enUS); it never overwrites an existing `Config.wtf`. Most of DS Forever reads IDs and the game's own text, but in other languages NPCs may show generic icons on the map and the herb / ore finder may not work.
+
+### Streaming
+
+- Streaming plays all of the PC's sound, not only WoW's.
+- Authenticator challenges stay manual.
+- Desktop isn't code-signed, so Windows may warn on first run.
 
 ### Sign-in
 
@@ -67,11 +86,12 @@ Use the game's own **Exit Game**: press **Start** on Home for the pause wheel â†
 
 - About 1,630 of about 1,850 buildings get a map. Some unusual buildings and 7 very large dungeon sections are skipped for now; the outdoor map shows there.
 - The capital cities are not fully covered yet.
+- An indoor map can show an incomplete bar or diamond.
 - They build in the background on the Thor, so it takes several play sessions to finish them all.
 
 ### Rooms
 
-- **Character** is look-only: you can't equip gear sets or tick reputation / currency boxes there.
+- **Character**: you can't tick reputation or currency boxes there.
 - **Bags** has no bank view, and rare-or-better items can't be destroyed with the controller.
 - **Calendar**: you can answer invitations, but not create or edit events.
 - **Group Finder**: you can't type a listing description, so categories that need one must be listed in the game.

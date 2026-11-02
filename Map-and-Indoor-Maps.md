@@ -79,7 +79,7 @@ Press **Select** on the full-screen map, or tap the funnel. The **Show** grid li
 | **Auto-switch** | **Off** |
 | **Sparkles** | **Off** |
 
-**Known limit in 1.0.0:** only **Live dots**, **Auto-switch** and **Sparkles** are remembered when the app restarts. The other switches (services, Chests, Rares, Anvil, Forge…) go back to the defaults above. A fix is planned for 1.0.1.
+Your filter choices are remembered.
 
 Herbs and ore follow the game's own **Find Herbs** / **Find Minerals** tracking.
 
@@ -94,7 +94,19 @@ They're also restored when you log out. Live dots are never read during a fight.
 
 ### Minimap zoom
 
-The small map's width is set in **Settings → Map**: **Minimap zoom outdoors** (default 80 yd) and **Minimap zoom indoors** (default 60 yd). **+ / −** on Home step it too.
+The small map's width is set in **Settings → Home → Map**: **Minimap zoom outdoors** (default 80 yd) and **Minimap zoom indoors** (default 60 yd). **+ / −** on Home step it too.
+
+---
+
+## SafePath
+
+SafePath is a safe walking route to your focused quest, in every zone. It follows trails and roads, and goes round cliffs, deep water and dangerous camps.
+
+- Turn it on with **Quest tracking** in **Settings → Home → Map**.
+- The next two checkpoints show on the compass, and in the world if **World markers** is on. The map shows every checkpoint.
+- Set how far it keeps clear of danger with **Avoid dangerous areas** in [Settings → QOL](Settings#qol).
+
+The route data ships with DS Forever. It's our own computed data and contains no game files.
 
 ---
 
@@ -147,7 +159,16 @@ Indoor maps are made **on your Thor**, from your own game files, in the backgrou
 
 ## The Map room
 
-The **Map** room is the game's world map, rebuilt for the bottom screen.
+The Map room is a seamless world map built from the game's own art, zooming from the world down to cities. **Settings → Home → Map → World map** picks **Show all** or **Explored only**.
+
+It shows:
+
+- every quest in your log (untracked ones dimmer), ready turn-ins, and quest givers you can take, with Filter tabs for each layer;
+- docks, sea crossings, the Deeprun Tram, flight masters and your known flights;
+- dungeon and raid entrances;
+- your party and raid members in class colours.
+
+**X** shows or hides quests, with a count per zone when zoomed out. **A** on a quest opens its panel.
 
 ![The Map room on Elwynn Forest: the breadcrumb at the top, the gold reticle over Goldshire, numbered quest markers, the quest panel on the right with "Ready for turn-in" quests, and the hint line A/X Change map, B Back, D-pad Quests](images/map-room.png)
 

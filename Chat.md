@@ -79,4 +79,4 @@ A QWERTY keyboard with a number row; **?123** switches to symbols, **abc** back.
 
 ## Setting
 
-**Settings → Chat → Message input**: what opens when you go into the message: **Quick chat** or **Keyboard** (default **Keyboard**).
+**Settings → Home → Chat → Message input**: what opens when you go into the message: **Quick chat** or **Keyboard** (default **Keyboard**).

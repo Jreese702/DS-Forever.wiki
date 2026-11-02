@@ -2,7 +2,7 @@
 
 This page takes you from a clean AYN Thor to your first session in Azeroth, one step at a time.
 
-> **Short version:** copy your WoW Forever game folder to the Thor, install `DS-Forever-1.0.0.apk`, open it, choose the game folder, save your Battle.net login, and press **Play**.
+> **Short version:** install the latest `DS-Forever-<version>.apk`, open it, press **Install directly**, save your Battle.net login, wait about 30 minutes, and pick **Local**.
 
 ---
 
@@ -12,15 +12,14 @@ You need all of these:
 
 | What | Why |
 |---|---|
-| **An AYN Thor** | DS Forever 1.0.0 is built and tested for the Thor only. |
+| **An AYN Thor** | DS Forever is built and tested for the Thor only. |
 | **A Battle.net account with access to WoW Forever** | The game signs in with your own account. |
-| **The WoW Forever game files** | DS Forever does not download the game data for you. You copy it from a PC or Mac where WoW Forever is installed through Battle.net. |
-| **Free space** | The game data is large: see the WoW Forever guide for the current size. On top of that, the DS Forever APK is about **160 MB**, and what it builds and fetches on the Thor (game art and icons about 51 MB, indoor maps about 90 MB, QuestieDB about 33 MB) comes to roughly **175 MB**. |
-| **Wi-Fi** | For the first start (the game's ARM64 client, plus the base system image and some Windows components from GameNative's server, are downloaded then), QuestieDB, updates and of course playing online. |
+| **Free space** | **60 GB free** for **Install directly**. If you copy your own game folder, allow for its size instead. On top of that, the DS Forever APK is about **200 MB**, and what it builds and fetches on the Thor (game art and icons about 51 MB, indoor maps about 90 MB, QuestieDB about 33 MB) comes to roughly **175 MB**. |
+| **Wi-Fi** | **Install directly** won't start on mobile data. You also need it for the first start (the game's ARM64 client, plus the base system image and some Windows components from GameNative's server, are downloaded then), QuestieDB, updates and of course playing online. |
 
-### The game folder
+### Only if you copy your own game folder
 
-The game folder needs two things from your PC or Mac install:
+Skip this if you'll use **Install directly**. The game folder needs two things from your PC or Mac install:
 
 ```
 WoW Forever/
@@ -44,10 +43,7 @@ WoW Forever/
 ## Step 1: Download the APK
 
 1. On your computer or on the Thor, open the **Releases** page: <https://github.com/Jreese702/DS-Forever/releases>
-2. Under **DS Forever 1.0.0**, download **`DS-Forever-1.0.0.apk`**.
-
-<!-- IMAGE PENDING: ![The Releases page with the APK](images/install-release-page.png) -->
-<!-- SCREENSHOT: the GitHub release page for v1.0.0 (browser on PC is fine), showing DS-Forever-1.0.0.apk and its sha256 next to it. Crop out any signed-in GitHub account avatar/name. -->
+2. Under the latest release, download **`DS-Forever-<version>.apk`**, for example `DS-Forever-1.0.15.apk`.
 
 ### Check the download (recommended)
 
@@ -58,8 +54,8 @@ The APK's **SHA-256** checksum is in two places on the release:
 
 Compare it with your copy:
 
-- **Windows:** `certutil -hashfile DS-Forever-1.0.0.apk SHA256`
-- **macOS / Linux:** `shasum -a 256 DS-Forever-1.0.0.apk`
+- **Windows:** `certutil -hashfile DS-Forever-1.0.15.apk SHA256`
+- **macOS / Linux:** `shasum -a 256 DS-Forever-1.0.15.apk`
 
 The long string printed must match the one on the release page exactly. If it doesn't, delete the file and download it again.
 
@@ -88,15 +84,13 @@ The release page lists `SHA256SUMS`, and GitHub shows each file's **sha256** nex
 
 1. Open **DS Forever** from your app list. Its icon shows two screens, the lower one with a glowing swirl.
 2. Setup appears on **both** screens:
-   - The **top screen** shows the checks under **ENVIRONMENT READINESS**, one line each. It also says *Play and the choices are on the bottom screen*.
-   - The **bottom screen** shows **Play** and *one* question at a time.
+   - The **top screen** shows the checks under **ENVIRONMENT READINESS**, one line each.
+   - The **bottom screen** shows *one* question at a time.
 3. Use the **D-pad** and **A** to move the **gold box** cursor and press the bottom screen's buttons. Touch works too.
 
 You can open DS Forever from the launcher on either screen. Setup always shows its **checks on the top screen** and its **buttons and pop-ups on the bottom screen**.
 
 On a fresh install, the top screen looks like this: the game folder isn't found yet, so the art waits for it.
-
-![Top screen: "Game folder: not found", the art waiting for the game folder, add-ons "installed with the first Play", indoor maps "built in the background after Play", and "update check skipped (HTTP 404)"](images/setup-top-folder-missing.png)
 
 ### What the top screen checks
 
@@ -104,27 +98,48 @@ On a fresh install, the top screen looks like this: the game folder isn't found 
 |---|---|
 | **Game folder** | Found (with its path), not found, or *needs file access*. |
 | **Battle.net login** | Saved, or not saved. |
-| **Game art** | DS Forever builds its pictures from your game files. Shows a percentage and what it's working on, then **ready**. Required for Play. |
-| **Add-ons** | DS Forever's own add-ons: *installed*, or *installed with the first Play*. After the art, the QuestieDB result joins this line. |
-| **Indoor maps (optional)** | Built in the background. Shows *n / 1853 ready*, plus *n to retry* for buildings it will try again later. Never blocks Play. |
+| **Game art** | DS Forever builds its pictures from your game files. Shows a percentage and what it's working on, then **ready**. Required. |
+| **Add-ons** | DS Forever's own add-ons: *installed*, or *installed with the first start*. After the art, the QuestieDB result joins this line. |
+| **Indoor maps (builds while playing)** | Built in the background. Shows *n / 1853 ready*, plus *n to retry* for buildings it will try again later. Never holds up the game. |
 | **Client build** | Your game build, and whether it's up to date. |
-| **DS Forever** | Your app version and the update check. Until a public release exists it reads *update check skipped (HTTP 404)*. That's harmless. |
+| **DS Forever** | Your app version and the update check. |
 | **Icons** | Every game icon, built in the background after the required art: *Icons: n / total (background)*, then **Icons: all icons ready**. Optional. |
 
 A **green tick** means done. A **grey circle** means waiting or optional (not a problem). An **orange warning** needs you, and the bottom screen tells you what to do.
 
+> The screenshots on this page are from 1.0.0. The wording of some rows has changed since, but the steps are the same.
+
 ---
 
-## Step 4: Choose the game folder
+## Step 4: Install the game
 
-1. The bottom screen asks **"Where is WoW Forever?"** (*It isn't in /storage/emulated/0/WoW Forever. Choose the folder with .build.info and Data…*). Press **Choose folder**.
+The bottom screen asks **"Where is WoW Forever?"** with two buttons. Pick one.
 
-   ![Bottom screen: "Where is WoW Forever?" with the Choose folder button and a greyed Play](images/setup-choose-folder.png)
+### Option A: Install directly
 
-2. Android's folder picker opens. Go to your game folder, for example **AYN Thor › Documents › WoW Forever**. You should see `_classic_beta_`, `Data` and `.build.info` in it.
+Press **Install directly**. No PC needed.
+
+- It needs **Wi-Fi** and **60 GB free**. If either is missing, the bottom screen says so and nothing starts.
+- About **250 MB** downloads now. The game streams the rest from Blizzard as you play, up to about 50 GB.
+- A card on the bottom screen shows what's happening, the time left in this step, and the total time left.
+
+| Step | Usual time on home Wi-Fi |
+|---|---|
+| **Installing WoW Forever** | About 9 minutes |
+| **Preparing game files**: the game runs once behind the loading screen, with no sign-in, then closes by itself | About 1 to 2 minutes |
+| **Building game art** | About 21 minutes |
+
+The steps run by themselves. **Local** and **Streaming** appear when they're done.
+
+This uses your own Battle.net account and Blizzard's public servers. DS Forever is not affiliated with Blizzard.
+
+### Option B: Choose your own folder
+
+1. Press **Choose folder**.
+2. Android's folder picker opens. Go to your game folder, for example **AYN Thor › Documents › WoW Forever**. You should see `Data` and `.build.info` in it.
 3. Tap **USE THIS FOLDER**.
 
-   ![Android's folder picker at AYN Thor › Documents › WoW Forever, showing _classic_beta_, Data and .build.info, with USE THIS FOLDER](images/setup-folder-picker.png)
+   ![Android's folder picker at AYN Thor › Documents › WoW Forever, showing the game's folders, Data and .build.info, with USE THIS FOLDER](images/setup-folder-picker.png)
 
 4. Android asks **"Allow DS Forever to access files in WoW Forever?"** Tap **ALLOW**.
 
@@ -134,6 +149,8 @@ You only do this once. DS Forever remembers the folder, and every path (add-ons,
 
 **If it says the folder holds another game:** you picked a different WoW install. Choose the WoW Forever folder instead.
 
+**If it says your game folder is out of date:** the files came from an older build. Follow the bottom screen's prompt.
+
 ---
 
 ## Step 5: Allow file access
@@ -142,7 +159,7 @@ Next, the bottom screen shows **"Allow file access"**: *Android needs "All files
 
 1. Press **Open settings**.
 
-   ![Bottom screen: "Allow file access" with Open settings, a greyed Play, and "Preparing the game art: 6%"](images/setup-bottom-file-access.png)
+   ![Bottom screen: "Allow file access" with Open settings and "Preparing the game art: 6%"](images/setup-bottom-file-access.png)
 
 2. Android's **All files access** page for DS Forever opens. Turn on **Allow access to manage all files**.
 
@@ -157,8 +174,8 @@ Next, the bottom screen shows **"Allow file access"**: *Android needs "All files
 As soon as the folder is found, the **game art builds by itself**. There's no button to press. It may already be running while you allow file access.
 
 - The top screen shows **Game art:** with a percentage, what it's working on (for example *the frames* or a zone name) and a progress bar. The bottom says **Preparing the game art: N%**.
-- There are seven required art steps: the interface kit, the controller pictures, the icons, the world maps, the map symbols, the NPC icons and the minimap. Play unlocks when all seven are ready.
-- **Indoor maps already start building now**, in the background. The top shows *Indoor maps (optional): n / 1853 ready*.
+- There are seven required art steps: the interface kit, the controller pictures, the icons, the world maps, the map symbols, the NPC icons and the minimap. The chooser appears when all seven are ready.
+- **Indoor maps already start building now**, in the background. The top shows *Indoor maps (builds while playing): n / 1853 ready*.
 - The art only builds in full the first time, and again after a game update changes the files. Later starts just check quietly.
 
 ![Top screen while the art builds: game folder found, art at 5% ("the frames"), add-ons installed, indoor maps 0 / 1853, client build up to date](images/setup-top.png)
@@ -173,7 +190,7 @@ If it fails, the bottom shows **"The game art couldn't be built"** with the reas
 
 Once the art is ready, DS Forever checks for the latest **QuestieDB** release (on its own GitHub page) and installs or updates it into your game's add-ons. The top screen's add-ons line then says, for example, `QuestieDB 1.x (up to date)`.
 
-- It's optional. If you're offline it is skipped and says so. It never blocks Play.
+- It's optional. If you're offline it is skipped and says so. It never holds up the game.
 - An older copy is moved to a backup folder, never deleted.
 
 ---
@@ -193,29 +210,30 @@ While the art builds, the bottom asks **"Your Battle.net login"**: *Save it once
 
 - The login is sealed with a key in Android's secure Keystore. It never leaves the Thor and is never shown again.
 - Only plain keyboard characters can be used.
-- Prefer to type it in the game yourself? Press **Play without**. You can save it later in **Settings → Game → Battle.net login**.
+- Prefer to type it in the game yourself? Press **Play without**. You can save it later from the [Menu](Start-Screen-and-Menu#the-menu).
 
 See [Privacy and Data](Privacy-and-Data#your-battlenet-login) for exactly how the login is handled.
 
-**Save and log in** saves the login and brings you back to the setup screen with **Play** lit. The game starts when you press **Play**.
+**Save and log in** saves the login and brings you back to setup.
 
 ---
 
-## Step 8: Play
+## Step 8: Pick Local or Streaming
 
-When the required checks are green, **Play** lights up. Press **A** on it (or tap it).
+When the required checks are green, the bottom screen asks **How do you want to play?**
 
-![Setup done: the bottom screen with Play lit and the gold cursor on it, showing the A button](images/setup-play-ready.png)
+- **Local** starts the game on the Thor straight away.
+- **Streaming** plays it from your PC. See [Streaming](Streaming).
 
-![Setup done on the top screen: every required check green (game folder, Battle.net login saved, game art ready, "Add-ons: installed; QuestieDB 1.0.6 (up to date)", client build up to date, "Icons: all icons ready"), indoor maps still building at 294 / 1853 with 44 to retry, and the update check skipped (HTTP 404)](images/setup-top-ready.png)
+Add home-screen icons from **Shortcuts**, and find your options under **Menu**. See [Start Screen and Menu](Start-Screen-and-Menu).
 
-1. The top shows the start-up steps (*Preparing components…*, *Configuring … container…*, *Booting into World of Warcraft…*). The very first time also prepares the game's Windows environment and downloads the ARM64 game client. This takes a while.
+With **Local**:
+
+1. The waiting screen shows the start-up steps. The very first time also prepares the game's Windows environment, which takes a while.
 2. The game starts on the top screen and **signs in by itself** with your saved login.
 3. While it signs in, the bottom shows nothing to press. That's normal.
 4. Pick your character in the game and enter the world.
 5. The bottom screen turns into **Home**. Welcome to DS Forever.
-
-From now on, opening DS Forever goes straight into the game when everything is ready.
 
 ![Home in the world: the action buttons on top, chat on the left, the quest card and map on the right](images/home.png)
 
@@ -232,12 +250,12 @@ Too many wrong passwords can make Battle.net ask for a security check or slow yo
 
 ## Your first sessions: background work
 
-Some work carries on quietly after Play. You can play normally the whole time.
+Some work carries on quietly after you start playing. You can play normally the whole time.
 
 | What | Where you see it | Notes |
 |---|---|---|
 | **All icons** | Top screen: `Icons: n / total (background)`, then `Icons: all icons ready` | Every icon in the game, so nothing shows blank. About 51 MB. Resumes if interrupted. |
-| **Indoor maps** | Top screen: `Indoor maps (optional): n / 1853 ready` | The area around you comes first, and each finished building reaches your map within about a minute. The whole world builds gradually over your first few play sessions. See [How long it takes](Map-and-Indoor-Maps#how-long-it-takes). |
+| **Indoor maps** | Top screen: `Indoor maps (builds while playing): n / 1853 ready` | The area around you comes first, and each finished building reaches your map within about a minute. The whole world builds gradually over your first few play sessions. See [How long it takes](Map-and-Indoor-Maps#how-long-it-takes). |
 
 Until a building's indoor map is ready, the map simply shows the outdoor map there.
 
@@ -248,12 +266,13 @@ Until a building's indoor map is ready, the map simply shows the outdoor map the
 | Problem | What to do |
 |---|---|
 | **"App not installed"** | Make sure the download finished and the SHA-256 matches. If an older test build of DS Forever signed with a different key is installed, Android refuses the update. See [Troubleshooting](Troubleshooting#app-not-installed). |
+| **"Installing needs 60 GB free"** or **"Installing needs Wi-Fi"** | Free up space or join Wi-Fi, then press **Install directly** again. |
 | **Choose folder doesn't accept my folder** | Pick the folder that directly holds `.build.info` and `Data`. Check `.build.info` was copied (it's hidden). |
 | **"Game folder: … (needs file access)"** | Press **Open settings** on the bottom screen and turn on **Allow access to manage all files**. |
 | **Game art stuck or failed** | See [Troubleshooting](Troubleshooting#the-game-art-couldnt-be-built). |
 | **"Game update needed"** | Blizzard updated WoW Forever. Press **Update** (or **Play anyway**). See [Updating](Updating#game-updates-wow-forever). |
-| **Play stays grey** | One of the required checks isn't green yet. Look at the top screen for the orange line. |
-| **"update check skipped (HTTP 404)"** | No public DS Forever release was found to compare with. Harmless; it never blocks Play. |
+| **Local and Streaming don't appear** | One of the required checks isn't green yet. Look at the top screen for the orange line. |
+| **"Storage is low"** | Under 5 GB is free after a direct install. Press **OK**, and free up some storage soon. |
 | **QuestieDB skipped (offline)** | Connect to Wi-Fi. It's checked again on the next start. |
 | **The game sits at its login screen** | See [If the sign-in is refused](#if-the-sign-in-is-refused) above. |
 

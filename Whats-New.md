@@ -1,0 +1,74 @@
+# What's New
+
+Every feature release since 1.0.3, newest first. The full notes are on the [Releases](https://github.com/Jreese702/DS-Forever/releases) page.
+
+---
+
+## 1.0.15
+
+- **Low storage warning:** after a direct install, DS Forever warns you before the chooser if under 5 GB is free.
+
+## 1.0.14
+
+- **Install directly:** install the game from the app, with no PC. See the [Install Guide](Install-Guide#option-a-install-directly).
+- **Progress card:** what's happening, the time left in this step and in total, and a bar for each step.
+- **[Menu](Start-Screen-and-Menu#the-menu):** auto login, change or forget login, report an issue, controller layout and button pictures.
+- **[Shortcuts](Start-Screen-and-Menu#shortcuts):** home-screen icons for Local, Streaming and DS Forever.
+- **Local starts straight away**, with no second Play button.
+- **Keyboard:** a Tab key.
+- **Streaming with Desktop 0.2.12:** WoW shows as soon as its window opens, the PC's screen can match the stream, and Stream settings are in the app.
+
+## 1.0.13
+
+- **[Streaming](Streaming)** from your PC, with DS Forever Desktop.
+- A new loading screen, with Report and Keyboard buttons on the waiting screen.
+- The keyboard has a Trackpad tab.
+
+## 1.0.12
+
+- **World of Warcraft: Forever is live.** DS Forever moves from the beta to the `_forever_` client by itself. Only the new client downloads, and your DS Forever settings come along.
+
+## 1.0.10 and 1.0.11
+
+- **SafePath:** a safe walking route to your focused quest. See [Map and Indoor Maps](Map-and-Indoor-Maps#safepath).
+- **HUD:** a personal resource bar under your character, plus switches for your unit frame, your target's, the cast bar and enemy nameplates.
+- **Compass bar** with checkpoints and your quest's number.
+- **Aggro tint:** hostile nameplates change colour as you near their aggro range.
+- **Smart Y:** food, water, buffs and quest items on Y. Off by default.
+- **QOL tab** in Settings, and **Hide game tooltips**.
+- **Loot rolls:** presses always land in a fight, and the window folds into a small pill.
+- **Loot window:** the D-pad, A, X and B work on it in a fight.
+
+## 1.0.9
+
+- **Map room:** a seamless world map built from the game's art. Every quest, turn-in and quest giver, travel routes, dungeon entrances, and your party in class colours.
+- **Quest panel:** Y on a quest in the map module, with Share and Abandon.
+- **Controller:** class radials with the right stick locked, form and stance sets, and a "Keep this binding?" check.
+- **Add-ons tab:** install Spoken and its voice packs from inside DS Forever.
+- **Auction house:** sell from your bags and cancel your own auctions.
+- **Game art after an update** is much faster, and resumes if interrupted.
+
+## 1.0.8
+
+- **Settings in tabs**, with a picture of what each setting does.
+- **Send mail** from the bottom screen.
+- **Auction house** search, filters and sorting.
+- **Gear sets:** Equip and Save in the Character room.
+- **Durability** on Home, and damaged gear tinted yellow or red.
+- **Keyboard & Trackpad** in the pause menu.
+- **ABXY location** and **Button glyphs** as separate settings.
+
+## 1.0.7
+
+- **Problem reports** from inside the game.
+- **Class radials** mirrored on the bottom screen.
+- **Authenticator:** the keyboard opens by itself and stays open.
+
+## 1.0.4 to 1.0.6
+
+- **Start the attack when a spell is cast** is back, with no macros.
+- **Combat layout:** Grow or Same size.
+- **Spellbook binding:** Normal and In combat tabs.
+- **Loot window** on the top screen as an option.
+- **Crash logs** saved to `Documents/DS Forever/logs`.
+- **Swing timer**, with an off switch.

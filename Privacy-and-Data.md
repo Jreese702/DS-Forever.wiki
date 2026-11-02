@@ -39,7 +39,7 @@ Earlier test builds of DS Forever made macros named like `DS …`. If your chara
 - You type the login once, on the bottom screen.
 - It is **encrypted** with a key in Android's secure **Keystore**. The key never leaves the Thor's secure hardware, so the file can't be opened anywhere else, not even in a copy of DS Forever on another device.
 - It's stored in DS Forever's private app folder, in an area Android excludes from backups.
-- It is **never shown again** (the form always starts empty), **never logged**, and never sent anywhere except to the game on your Thor.
+- It is **never shown again** (the form always starts empty), **never logged**, and only ever goes to the game on your Thor, or to your own paired PC when you [stream](#streaming).
 - If Android's Keystore loses the key (for example after a device reset), DS Forever simply asks for the login again.
 
 ### How the game gets it
@@ -52,12 +52,19 @@ The game client can sign in by itself from a small file called `login.txt`. DS F
 4. If the game never reads it, it is deleted after **5 minutes** at most.
 5. If you log out back to the login screen, DS Forever writes it again so you're signed back in, with the same rules.
 
-A `login.txt` left in the shared game folder by another launcher is deleted when you press Play.
+A `login.txt` left in the shared game folder by another launcher is deleted when the game starts.
+
+### Streaming
+
+When you stream, the login goes over the paired, encrypted link into WoW's own `login.txt` on your PC, readable by your Windows account only. It's deleted about 20 seconds after sign-in starts (5 minutes at most, or as soon as the Thor disconnects). No keys are typed.
+
+Desktop also turns on two game settings on the PC's WoW Forever that the controller needs: `GamePadEnable` and `InputDeviceInterfaceStyle`. It installs DS Forever's add-ons there, and writes no macros or bindings.
 
 ### Changing or removing it
 
-- **Change it:** **Settings → Game → Battle.net login → Change**, or after a refused sign-in press **Update login** on the bottom screen.
-- **Remove it:** there is no in-app "forget login" button in 1.0.0 (Settings only offers **Change** / **Save**). To remove the saved login, clear DS Forever's storage in Android Settings or uninstall it. Clearing storage also removes the built art and indoor maps; they rebuild by themselves.
+- **Change it:** **Change login** in the [Menu](Start-Screen-and-Menu#the-menu), **Settings → System → Battle.net login → Change**, or **Update login** on the bottom screen after a refused sign-in.
+- **Remove it:** **Forget login** in the Menu, then **Tap again**.
+- **Stop automatic sign-in:** untick **Auto login** in the Menu.
 
 ---
 
@@ -82,6 +89,8 @@ A `login.txt` left in the shared game folder by another launcher is deleted when
 | `Documents/DS Forever/settings/` | A backup of DS Forever's own add-on settings (your toolbar choices, fight spells, the Spell Radial, button binds…) in `WowCompanionDB.json` and `WowCompanionSpellsDB.json`, plus the previous copy of each as `.bak` | The game saves add-on settings only on a clean exit. Android can close it without one, so DS Forever keeps a copy and restores it before the next start, but only if the game has nothing newer. |
 | `Documents/DS Forever/combat/` | Your In-combat page choices, one file per character (`<name-realm>.json`, plus a `.bak`) | Same reason. **These files are named after the character and realm.** |
 | `Documents/WoW-AddOns-backup/` | `settings-<date>/` and `shadow-<date>/` folders: copies taken before DS Forever restores add-on settings or repairs its private game-folder layout | So nothing is lost if a restore or repair goes wrong. |
+| `Documents/DS Forever/logs/` | Crash reports | So a crash can be diagnosed. Nothing is sent unless you send it. |
+| `Documents/DS Forever/reports/` | Problem reports that could not be sent | So you can attach them yourself. |
 | `WowCompanion/logs/login.log` | Sign-in log, trimmed to the last 200 lines | Helps with troubleshooting. Sign-in events only (when the file was written, read and deleted); **never** the email or password. |
 | `WowCompanion/logs/dsnet.log` | Network traffic between DS Forever and the game while you play; starts over at 1 MB | Troubleshooting. |
 | `WowCompanion/logs/lat.log` | Timing measurements; starts over at 1 MB | Troubleshooting. |
@@ -95,7 +104,7 @@ The game art, icons and indoor maps are **not** in shared storage; they're built
 
 | What | Notes |
 |---|---|
-| DS Forever's add-ons in `_classic_beta_/Interface/AddOns/WowCompanion*` | Installed and kept up to date with the first Play of each version. |
+| DS Forever's add-ons in `_forever_/Interface/AddOns/WowCompanion*` | Installed and kept up to date with the first start of each version. |
 | **QuestieDB** in `Interface/AddOns/QuestieDB` | Downloaded, optional. Older copies are moved to `AddOns-backup-dsforever`, never deleted. |
 | DS Forever's own add-on save files under `WTF/Account/…/SavedVariables/WowCompanion*.lua` | Written only for DS Forever's own add-ons. Nothing of the game's own (bars, bindings, other add-ons' files) is touched. |
 | `WTF/Config.wtf` | The WoW Forever launcher sets a few graphics and controller values it needs (for example the D3D11 renderer and gamepad mode). |
@@ -109,12 +118,15 @@ The game art, icons and indoor maps are **not** in shared storage; they're built
 | **Blizzard's servers** | Playing, signing in, game updates | Whatever the game client normally sends. |
 | **GitHub: DS Forever's releases** (`api.github.com`, repo `Jreese702/DS-Forever`) | The app update check and update download | The app's name and version only. |
 | **GitHub: QuestieDB's releases** (`api.github.com`, `Questie/QuestieDB` latest release) | The QuestieDB check and download of `QuestieDB-Forever.zip` (its size and SHA-256 are checked) | Nothing personal. |
-| **Blizzard's CDN** (over HTTPS) | A few art files missing from your game folder (at most 40 per game build) | Nothing personal. |
+| **Blizzard's CDN** (over HTTPS) | **Install directly**, and the game files the art needs that aren't in your folder yet (tables and some art) | Nothing personal. |
+| **DS Forever's report service** | Only when you send a problem report. It opens an issue in the public DS Forever tracker | Your description and diagnostics, with character, realm, guild, chat and login details removed. |
+| **Add-on downloads** | Only when you install an add-on such as Spoken from **Settings → Add-ons** | Nothing personal. |
+| **Your PC** (Streaming only) | The stream, plus the bridge between Desktop and the Thor, on your home network | The paired link carries the game's picture and sound, the companion's data, and your login for sign-in. |
 | **GameNative's download server** (`downloads.gamenative.app`, with an `r2.dev` mirror as fallback) | On the **first** launch: the base system image, container files and some Windows components. This is inherited from WoW Forever / GameNative. | Nothing personal. |
 
 Blizzard's servers used are `us.patch.battle.net:1119` (the game version check) and Blizzard's CDN hosts (for example `level3.blizzard.com`, `us.cdn.blizzard.com`) for game client updates. Proton, DXVK, Turnip, Box64 and PulseAudio are **bundled in the APK** and are not downloaded.
 
-DS Forever has **no analytics, no ads and no tracking**. The 1.0.0 APK contains no analytics or crash-reporting library (no PostHog, Firebase, Crashlytics, Sentry, Mixpanel, Bugsnag or similar). No account with DS Forever exists.
+DS Forever has **no analytics, no ads and no tracking**. The APK contains no analytics or crash-reporting library (no PostHog, Firebase, Crashlytics, Sentry, Mixpanel, Bugsnag or similar). No account with DS Forever exists.
 
 ---
 

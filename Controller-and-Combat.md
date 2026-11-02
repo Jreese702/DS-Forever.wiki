@@ -130,6 +130,18 @@ Fill the [Spell Radial](Radials#spell-radial): **Page 1 / 2 / 3**, eight slices 
 
 ---
 
+## Forms and stances
+
+Your class icon shows your set. Each form or stance has its own bar out of combat, and **Select** cycles them. Fight spells and the D-pad toolbar keep working while you're shapeshifted or in a stance.
+
+---
+
+## Smart Y
+
+With **Smart Y** on, **Y** uses food and water when you need them, your buffs, and quest items, out of combat with nothing targeted. Turn it on in [Settings → QOL](Settings#qol).
+
+---
+
 ## Your settings are kept
 
 - Your choices are saved **per character** in DS Forever's own add-on.
@@ -143,5 +155,7 @@ Test builds of DS Forever used macros. If your character still has any `DS …` 
 ---
 
 ## Spellbook binding (the quick way)
+
+The Spellbook's **Normal** and **In combat** tabs (LB / RB) bind a spell to the normal layout, or as a button's In combat spell. After binding, it asks **Keep this binding?**: **A** keeps it, **B** undoes it.
 
 You can also put a spell on a button straight from the [Spellbook](Spellbook-and-Talents): choose the spell, press **A — Bind**, then press the button combination you want.
