@@ -4,6 +4,17 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.16
+
+- **Manners:** an optional download in Settings › Add-ons. With Smart Y on, Y buffs back whoever buffed you and nearby players missing your buff.
+- **Smart Y** reaches Y whenever it's on (no combat spell needed on Y), and offers food after a fight in which you were hit.
+- **Chat:** emotes (`/sit`, `/dance` …) and `/s`, `/p`, `/g`, `/y`, `/ra`, `/i`, `/e`, `/w name message`; Battle.net whispers show.
+- **Party frames:** the game's own party frames show real health on the top screen (on by default; Settings › Top screen). The bottom screen's party health view is gone; Party mode targeting stays.
+- **Top screen:** no flashing cursor (it shows for 3 seconds after you touch the top screen) and no empty chat box.
+- **Login:** no pop-ups on the login screen; use the waiting screen's Menu and Keyboard for an authenticator code or account select.
+- **Spellbook:** grouped spells (the Hunter's aspects) listed one by one, each bindable.
+- **Streaming:** the Thor makes Desktop install the matching add-ons before WoW starts on your PC (Desktop 0.2.13).
+
 ## 1.0.15
 
 - **Low storage warning:** after a direct install, DS Forever warns you before the chooser if under 5 GB is free.

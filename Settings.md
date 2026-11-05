@@ -88,7 +88,7 @@ The **Top screen** tab. The companion shows the game's minimap, bars, tracker, c
 | **Dynamic** | Hidden only while the room that replaces it (or Home) is showing. |
 | **Tracking** (minimap only) | Shown while Find Herbs, Minerals or Treasure is on. |
 
-The rows are **Minimap**, **Controller bars, buffs and XP**, **Quest tracker**, **Chat window**, **NPC windows**, **Loot window**, **Player frame**, **Target frame**, **Cast bar**, **Enemy nameplates** and **Hide game tooltips**.
+The rows are **Minimap**, **Controller bars, buffs and XP**, **Quest tracker**, **Chat window**, **NPC windows**, **Loot window**, **Player frame**, **Target frame**, **Party frames** (on by default), **Cast bar**, **Enemy nameplates** and **Hide game tooltips**.
 
 Changes made during a fight are applied when it ends.
 
