@@ -4,6 +4,20 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.17
+
+- **Region:** US, EU, Korea or Taiwan on the login prompt or in the start-up Menu. EU accounts can sign in.
+- **Target wheel:** out of a fight, target someone and press **Y** for Whisper, Invite, Trade, Inspect, Follow, Duel, Add Friend and More. More and sub-menus open another wheel; B goes back. A Y glyph shows over your target.
+- **Wheels instead of drop-down menus** for Home's portrait menu and Party mode's member menu, with icons mixed from WoW's art.
+- **Armor kits, stones, oils and enchants:** from the Bags room (X, then choose the item) or the Character room (X on a gear slot).
+- **Trade window** on the bottom screen, in the game's look.
+- **Spanish and French:** Settings › System › Language.
+- **Combat:** *Start attack on hostile target* and *Combat Auto Shot* (Settings › QOL › Combat); B in a fight stops your attack; red glyphs when out of range or out of mana.
+- **Crash reports:** after a session that ended unexpectedly, DS Forever offers to send a report.
+- **Thor models:** the Lite gets its own graphics settings; on 8 GB and 12 GB Thors the remaining art builds only while the game is closed (a notice before Play says so). **Lighter mode** (Settings › System) does the same on any Thor.
+- **Game art:** far faster on a partly installed game, and only the essentials build before Play; the rest builds in the background, your zone first.
+- **Party mode** is now an experimental switch (Settings › QOL › Experimental), off by default.
+
 ## 1.0.16
 
 - **Manners:** an optional download in Settings › Add-ons. With Smart Y on, Y buffs back whoever buffed you and nearby players missing your buff.

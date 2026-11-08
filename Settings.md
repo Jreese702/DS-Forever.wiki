@@ -73,7 +73,10 @@ Your button setup itself (bars, fight spells, Spell Radial) is in the [Controlle
 | **Navigation** | **World markers** | Shows checkpoints in the world. |
 | **Navigation** | **Compass follows the camera** | Turns the compass with the camera. |
 | **Navigation** | **Avoid dangerous areas** | How far SafePath keeps clear of danger: Off, Low or High. |
+| **Combat** | **Start attack on hostile target** | Targeting an enemy starts your attack. Off by default. |
+| **Combat** | **Combat Auto Shot** | The game's own option: Auto Shot at range, auto attack up close. |
 | **Combat** | **Aggro tint** | Hostile nameplates turn green, yellow, orange and red as you near their aggro range. |
+| **Experimental** | **Party mode** | Select turns Party mode on (D-pad targeting of your party, the party view). Off by default. |
 
 ---
 
@@ -110,9 +113,11 @@ Install or remove optional add-ons, downloaded only when you ask, on Wi-Fi.
 
 | Setting | What it does |
 |---|---|
+| **Language** | Automatic (the Thor's language), English, Español or Français. Menus only. |
 | **Reload game UI** | Reloads the game's interface (like `/reload`). Press **Reload**, then **Tap again** within 3 seconds to confirm. |
 | **Battle.net login** | **Change** or **Save** opens the login form. See [Privacy and Data](Privacy-and-Data#your-battlenet-login). |
 | **Problem report** | See [Reporting a problem](Troubleshooting#reporting-a-problem). |
+| **Lighter mode** | The remaining game art and indoor maps build only while the game is closed, leaving the game more memory. Off by default; always on for the 8 GB and 12 GB Thors. |
 | **Stream settings** | See [Streaming](Streaming#stream-settings). |
 | **Status** | DS Forever's latest status message, or *Nothing to report*. |
 
