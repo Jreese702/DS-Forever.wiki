@@ -4,6 +4,15 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.18
+
+- **Crash fix for 8 GB and 12 GB Thors:** DS Forever no longer kept about 500 MB of the game's file index open while it waited for the game to close. It now uses about a third of the memory it did in 1.0.17, so Android stops closing it mid-game.
+- **Low-memory graphics** (Settings › System): lighter game textures; on by default for 8 GB and 12 GB Thors.
+- **Lua errors fixed:** the SetPreferredGamepadInteractTarget error after looting, the guild message and character stat errors.
+- **Combat:** In-combat spells on LT, RT and LT+RT show in fights; every bar slot (pet and fight spells too) turns red when out of range, only the glyph's letter goes red; enemy nameplates stay on in fights; the aggro tint sits below the mob's name.
+- **Holding LB** shows the game's party targeting; the target wheel's **Trade** opens the game's own trade.
+- Problem reports include a short memory history.
+
 ## 1.0.17
 
 - **Region:** US, EU, Korea or Taiwan on the login prompt or in the start-up Menu. EU accounts can sign in.

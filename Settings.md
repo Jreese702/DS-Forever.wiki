@@ -118,6 +118,7 @@ Install or remove optional add-ons, downloaded only when you ask, on Wi-Fi.
 | **Battle.net login** | **Change** or **Save** opens the login form. See [Privacy and Data](Privacy-and-Data#your-battlenet-login). |
 | **Problem report** | See [Reporting a problem](Troubleshooting#reporting-a-problem). |
 | **Lighter mode** | The remaining game art and indoor maps build only while the game is closed, leaving the game more memory. Off by default; always on for the 8 GB and 12 GB Thors. |
+| **Low-memory graphics** | Smaller game textures, so Android doesn't close the game for memory. On by default for the 8 GB and 12 GB Thors (and with Lighter mode); takes effect from the next game start. |
 | **Stream settings** | See [Streaming](Streaming#stream-settings). |
 | **Status** | DS Forever's latest status message, or *Nothing to report*. |
 
