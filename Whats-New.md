@@ -4,6 +4,12 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.21
+
+- **Streaming:** DS Forever's taps now reach WoW on the PC (Top screen settings, the DS WoW toolbar and every bottom-screen action), and holding LB shows the party targeting picture over the stream.
+- **Game Menu** on the pause wheel opens the game's own menu on the top screen.
+- The pause wheel's **Sit** no longer raises a Lua error on a new PC or character.
+
 ## 1.0.20
 
 - **Targeting an enemy:** its nameplate's health bar flies up into the target bar, and back down when the target is lost.
