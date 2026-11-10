@@ -4,6 +4,11 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.20
+
+- **Targeting an enemy:** its nameplate's health bar flies up into the target bar, and back down when the target is lost.
+- **LB and the class radial** (L + L2) take turns instead of overlapping.
+
 ## 1.0.19
 
 - **Touch to cast:** tap a button on Home's controller to cast it; a touch no longer opens the old controller room.
