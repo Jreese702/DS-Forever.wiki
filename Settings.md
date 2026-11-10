@@ -91,7 +91,16 @@ The **Top screen** tab. The companion shows the game's minimap, bars, tracker, c
 | **Dynamic** | Hidden only while the room that replaces it (or Home) is showing. |
 | **Tracking** (minimap only) | Shown while Find Herbs, Minerals or Treasure is on. |
 
-The rows are **Minimap**, **Controller bars, buffs and XP**, **Quest tracker**, **Chat window**, **NPC windows**, **Loot window**, **Player frame**, **Target frame**, **Party frames** (on by default), **Cast bar**, **Enemy nameplates** and **Hide game tooltips**.
+The rows are **Minimap**, **Controller bars, buffs and XP**, **Quest tracker**, **Chat window**, **NPC windows**, **Loot window**, **Player frame**, **Target bar**, **Target health text**, **Target of target**, **Target frame**, **DS party frames**, **Party frames** (on by default), **Cast bar**, **Enemy nameplates** and **Hide game tooltips**.
+
+| DS Forever's own frames | What they do |
+|---|---|
+| **Target bar** | On by default: a target bar under the compass in the nameplates' look (health, level, cast, auras, combo points). The game's target frame is hidden while it is on. |
+| **Target health text** | What the target bar writes on its health: **Off** (the default), **Percent** or **Total**. |
+| **Target of target** | The target's target beside the bar. Off by default. |
+| **DS party frames** | On by default: a column on the left with real health, Party mode's pick and the LB buttons. The game's party frames are hidden while it is on. |
+
+Each is kept per character.
 
 Changes made during a fight are applied when it ends.
 
@@ -122,4 +131,4 @@ Install or remove optional add-ons, downloaded only when you ask, on Wi-Fi.
 | **Stream settings** | See [Streaming](Streaming#stream-settings). |
 | **Status** | DS Forever's latest status message, or *Nothing to report*. |
 
-> The frame limit, frame generation and indoor-map build settings are hidden for now. Their saved values keep working.
+> **Performance** tab: the frame limit, Lossless frame generation (your own Lossless.dll, multiplier, flow scale, performance mode) and the indoor-map build settings.

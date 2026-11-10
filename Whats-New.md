@@ -4,6 +4,16 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.19
+
+- **Touch to cast:** tap a button on Home's controller to cast it; a touch no longer opens the old controller room.
+- **DS party frames and a target bar** on the top screen (Settings › Top screen): real health, Party mode's pick and LB buttons; the target bar under the compass in the HUD's frame and the nameplates' colours, with its health text (Off / Percent / Total) and target of target as their own switches.
+- **Lua error after looting fixed:** B on an NPC window now presses the window's own close button.
+- **The Y glyph** follows your controller layout's glyphs; the game's X on an NPC wins over it.
+- **Holding LB:** a tighter party targeting picture; the controller stays put.
+- **Forget** a main profession in the Professions room; **Lossless frame generation** is back (Settings › Performance).
+- Combat logging only while Party mode is on; the compass no longer spins while a room holds the right stick.
+
 ## 1.0.18
 
 - **Crash fix for 8 GB and 12 GB Thors:** DS Forever no longer kept about 500 MB of the game's file index open while it waited for the game to close. It now uses about a third of the memory it did in 1.0.17, so Android stops closing it mid-game.
