@@ -4,6 +4,11 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.23
+
+- **Pet training works:** Beast Training or a pet trainer, choose a skill, press Train. Costs show in your pet's training points.
+- **Pet tab** in the Character room: your pet's level, XP, loyalty, happiness, diet and stats.
+
 ## 1.0.22
 
 - **Controller room, simpler:** the DS WoW toolbar switch is on the WoW Defaults tab (on = the toolbar on the bare D-pad, off = your own D-pad spells), and a new chooser tab puts the DS commands (Chat, Radial, Map, Home bar) on any button.
