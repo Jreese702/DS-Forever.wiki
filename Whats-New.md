@@ -4,6 +4,14 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.22
+
+- **Controller room, simpler:** the DS WoW toolbar switch is on the WoW Defaults tab (on = the toolbar on the bare D-pad, off = your own D-pad spells), and a new chooser tab puts the DS commands (Chat, Radial, Map, Home bar) on any button.
+- **Hunter and Warlock pet wheels:** LB + LT = pet commands with their icons, RB + RT = your pet's spells; the right stick no longer locks after a class wheel.
+- **Combat Auto Shot "Smart"** (Settings › QOL › Combat): on by default, off for a plain attack you start, back on with your next ability (not Hunter's Mark).
+- **Y in a fight** opens the target wheel on the bottom screen; **Feed Pet** lists your bags' food; **Game tooltips** off no longer flash.
+- **Streaming:** reconnects after the Home button; indoor maps build while streaming.
+
 ## 1.0.21
 
 - **Streaming:** DS Forever's taps now reach WoW on the PC (Top screen settings, the DS WoW toolbar and every bottom-screen action), and holding LB shows the party targeting picture over the stream.
