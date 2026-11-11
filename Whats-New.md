@@ -4,6 +4,14 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.24
+
+- **The GCD shows on every press, on every button**, trigger layers included.
+- **Spells follow your new rank:** cooldown, cast and range show for the rank that really casts.
+- **Melee range:** Raptor Strike, Heroic Strike and Maul turn red out of melee reach.
+- **Red glyphs mean out of range only;** low mana shows the blue tint.
+- **In combat D-pad** takes your fight spells with the DS WoW toolbar on.
+
 ## 1.0.23
 
 - **Pet training works:** Beast Training or a pet trainer, choose a skill, press Train. Costs show in your pet's training points.
