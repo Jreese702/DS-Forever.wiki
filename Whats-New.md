@@ -4,6 +4,17 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.34
+
+- **A new look for Settings:** picture tiles on a stone ground in every theme, Bags too. Make your own theme (colours, OLED, how strongly the art shows).
+- **Top screen:** Buffs, the Controller UI and the XP bar are separate tiles and separate layout pieces; the layout editor lists every piece that is on, the game's damage meter and Cooldown Manager included.
+- **Smart pet** (Settings › Controller, off by default): one B on Home stops your pet's attack and harmful spells.
+- **Home map:** map controls on D-pad Right, zoom out to the whole world, both continents and Zephras Isle, water with depth, Terrain / Painted style (Settings › Performance › Memory).
+- **Untracked quests** on the map: grey circles; tap opens the quest; A Track, X Share, Y Abandon. Their filter is off by default.
+- **Elites and rares:** gold and silver dragons instead of the skull; quest rewards in the Quests room; a quest's item on its Home card.
+- **Push to talk:** chat tabs with L / R; Push to talk and the Polestar menu can be put on a button.
+- **Streaming:** Desktop 0.2.32 heals its own ports, makes its own stream screen (headless PCs too) and has Test connection; region changes ask to confirm.
+
 ## 1.0.24
 
 - **The GCD shows on every press, on every button**, trigger layers included.
