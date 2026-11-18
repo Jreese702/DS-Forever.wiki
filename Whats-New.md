@@ -4,6 +4,15 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.35
+
+- **Streaming:** Battle.net's sign-in shows on the Thor; the PC's WoW Forever updates itself with a progress bar on the Thor; server errors stop with Retry instead of looping; pairing works across networks with the 🌐 Other network code; stream settings moved to the bottom screen (Settings › Performance); your PC's controller mode, WoW window and resolution are put back after a stream.
+- **Settings follow you** between Local and Streaming, merged per character, never emptied, with backups.
+- **Top screen remembers your look** per character in one step after a login (idea by mummigast, #532).
+- **B: pet recall** replaces Smart pet's automatic attack; **macros:** X removes a line, Blank template; **push to talk** sends at once and transcribes faster.
+- **Map:** water depth only on the open sea; land never disappears when zooming out.
+- **Fixes:** crashes #472 #481 #521 #457, low-memory work, wheel Invite/Whisper across realms, #540 #489 #536 #461 #476, stuck switches (#533), other handhelds (#256).
+
 ## 1.0.34
 
 - **A new look for Settings:** picture tiles on a stone ground in every theme, Bags too. Make your own theme (colours, OLED, how strongly the art shows).
