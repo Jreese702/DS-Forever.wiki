@@ -4,6 +4,15 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.36
+
+- **Power button** in the pause menu closes DS Forever cleanly (while streaming: closes WoW on the PC, puts the PC back, disconnects); bigger button and wheel.
+- **Stream taps land on the right row:** measured at the start, aimed at each row's centre; with Desktop 0.2.44 quiet clicks that never move your PC's cursor or take its focus; no click loops.
+- **Polestar:** the newer file wins, your step is handed to the PC when a stream starts, and the Polestar tab lists every step.
+- **The PC's game matches the Thor:** WoW's window and UI scale follow the Thor while streaming; stream settings change the PC's screen even with Apollo installed.
+- **Your add-ons on the PC:** Desktop installs and updates the Thor's managed and imported add-ons; deleted managed add-ons come back at start.
+- **Browser login** (opt-in, from upstream 2.4.5) and the app tidying its old backups and reports.
+
 ## 1.0.35
 
 - **Streaming:** Battle.net's sign-in shows on the Thor; the PC's WoW Forever updates itself with a progress bar on the Thor; server errors stop with Retry instead of looping; pairing works across networks with the 🌐 Other network code; stream settings moved to the bottom screen (Settings › Performance); your PC's controller mode, WoW window and resolution are put back after a stream.
