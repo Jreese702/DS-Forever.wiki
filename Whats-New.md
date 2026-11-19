@@ -4,6 +4,16 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.37
+
+- **No pointer flashes on the stream:** no timed check-in clicks, and our own presses hide the game's pointer.
+- **Auction house:** sell from a grid with fold-up bags (Start posts, A confirms, Y/X set the quantity, the cursor stays put); the red Search uses what you typed, categories close on a second press, Reset, stats on every item; Select stars Favorites and the AH opens on them.
+- **Mailbox Open all:** fills profession bags, skips COD, never deletes.
+- **Pets:** Abandon Pet (asks in a real Yes/No pop-up), Rename with a keyboard pop-up, and a pet trainer that trains the right skill, hides known ones and scrolls the game's list.
+- **Home:** bigger clock, battery and gold that shrink during casts or L+R; bags as used/total; ammo even at 0. The LB party picture shows only on Home, and the cast bar stays blank for "Opening - No Text".
+- **Settings › General:** a Reset group (settings, layouts, skills, everything) and a Support the Project (Ko-fi) button. Filters and Send show your controller's buttons.
+- **Desktop 0.2.46:** never closes a WoW you started yourself; the stream's WoW closes 5 minutes after the stream, even across a restart; self-updates wait for WoW to close.
+
 ## 1.0.36
 
 - **Power button** in the pause menu closes DS Forever cleanly (while streaming: closes WoW on the PC, puts the PC back, disconnects); bigger button and wheel.
