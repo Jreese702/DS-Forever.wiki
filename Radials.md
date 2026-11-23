@@ -134,7 +134,7 @@ There are two pairs of settings: one for the pause wheel, one shared by the cons
 |---|---|---|---|
 | **Pause menu: open** | **Tap** (Start opens it, it stays until B) / **Hold** (hold Start; letting go closes it) | Tap | Settings → Controller |
 | **Pause menu: pick** | **A** (aim, A picks) / **Release** (aim, let the stick go to pick) | A | Settings → Controller |
-| **Item wheel: open**, **Spell wheel: open** | **Tap** / **Hold** | Tap | Settings → Controller, or Controller → DS → Radial |
-| **Item wheel: pick**, **Spell wheel: pick** | **A** / **Release** | A | Settings → Controller, or Controller → DS → Radial |
+| **Item wheel: open**, **Spell wheel: open** | **Tap** / **Hold** | Tap | Settings → Controller |
+| **Item wheel: pick**, **Spell wheel: pick** | **A** / **Release** | A | Settings → Controller |
 
 In *Release* mode, a stick that's already pushed when the wheel opens never picks anything by itself.

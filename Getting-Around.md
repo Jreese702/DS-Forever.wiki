@@ -48,7 +48,7 @@ Hold the chat or the map, press **Y** on the Home disc, or pick **Settings › B
 - **Tap-to-cast bar:** above or under the chat or the map, across, or split. **Party mode's party list:** at the top or the bottom of either column. **Quest card:** on the map or above the chat.
 - **Room icons:** drag to reorder; **-** hides a room, **+** brings it back from a tray. Home and Settings always stay.
 - **Top bar:** its pencils open its settings; the clock's extras hide (**-**) and come back (**+**); the Look chip flips Thin row / Diamonds; **Fight** previews its fight look.
-- **Done:** changes save as you go. Tap **Done** (or press **B** or **Start**) to finish; hold **Done** (or hold **B**) to throw the session's changes away.
+- **Done:** changes save as you go. Tap **Done** (or press **B** or **Start**) to finish; hold **Done** (or hold **B**) to undo the session's moves (the top bar's settings stay as you set them).
 
 Each character keeps its own Home. **Settings › Bottom screen › Reset Home** has **Reset Home to Classic** and **Use this Home for all characters**. You can't start editing in a fight, and a fight pauses an open edit.
 

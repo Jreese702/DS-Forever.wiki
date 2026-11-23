@@ -21,7 +21,7 @@ Yes. See [Streaming](Streaming). Setup still has to finish on the Thor, because 
 No. Every icon, map and picture in the companion is built **on your Thor from your own game files**. QuestieDB is downloaded from its own project, not bundled.
 
 **Will it change my character's setup on my PC?**
-No. The controller layer is an overlay: no macros, no saved key bindings, no game-setting changes unless you switch on a map feature that needs one (Auto-switch, Sparkles), and your bars change only when you place a spell yourself. Old DS macros from test builds are removed quietly; your own macros are never touched. See [Privacy and Data](Privacy-and-Data).
+No. The controller layer is an overlay: no macros, no saved key bindings, no game-setting changes unless you switch on a map feature that needs one (Sparkles), and your bars change only when you place a spell or one of your macros yourself. Old DS macros from test builds are removed quietly; your own macros are never touched. See [Privacy and Data](Privacy-and-Data).
 
 **Is my password safe?**
 It's encrypted with a key in Android's secure Keystore, is never shown or logged, and is never typed into the game. The game reads it from a private file that's deleted 20 seconds after the game reads it (5 minutes at most). When you stream, it goes to your PC over the paired, encrypted link for sign-in only. See [Privacy and Data](Privacy-and-Data#your-battlenet-login).

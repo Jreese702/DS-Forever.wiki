@@ -15,18 +15,17 @@ The controller layer is an **overlay**:
 | creates or edits macros | uses its own buttons inside its own add-on |
 | saves key bindings | uses temporary bindings on its own frames, cleared when you log out |
 | changes game settings (CVars) | keeps its settings in its own add-on save file |
-| writes to your action bars | only places a spell on a toolbar when **you** do it yourself |
+| writes to your action bars | only places a spell or one of your macros on a toolbar when **you** do it yourself |
 
 ### The exceptions you choose
 
-A few features need to change a game setting. They are **off by default** and you switch them on yourself:
+One feature needs to change a game setting. It is **off by default** and you switch it on yourself:
 
 | Feature | What it changes | When you switch it off |
 |---|---|---|
-| **Tracking auto-switch** (Map filter) | Switches the game's tracking between Find Herbs and Find Minerals | Your previous tracking is put back. |
 | **Sparkles** (Map filter) | Turns on the game's soft-target highlight settings | Your previous settings are put back. |
 
-These changes are also put back when you log out. See [Map and Indoor Maps](Map-and-Indoor-Maps#filters).
+It is also put back when you log out. See [Map and Indoor Maps](Map-and-Indoor-Maps#filters).
 
 ### Old DS Forever macros
 
@@ -107,7 +106,7 @@ The game art, icons and indoor maps are **not** in shared storage; they're built
 | DS Forever's add-ons in `_forever_/Interface/AddOns/WowCompanion*` | Installed and kept up to date with the first start of each version. |
 | **QuestieDB** in `Interface/AddOns/QuestieDB` | Downloaded, optional. Older copies are moved to `AddOns-backup-dsforever`, never deleted. |
 | DS Forever's own add-on save files under `WTF/Account/…/SavedVariables/WowCompanion*.lua` | Written only for DS Forever's own add-ons. Nothing of the game's own (bars, bindings, other add-ons' files) is touched. |
-| `WTF/Config.wtf` | The WoW Forever launcher sets a few graphics and controller values it needs (for example the D3D11 renderer and gamepad mode). |
+| `WTF/Config.wtf` | The WoW Forever launcher sets a few graphics and controller values it needs (for example the D3D11 renderer and gamepad mode), and, where the file has none, the graphics value the game would otherwise set at the first login, so it skips a graphics restart there. |
 
 ---
 
