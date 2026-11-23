@@ -44,7 +44,7 @@ Press **Back** or **B** to return to the chooser.
 | Control | What it does |
 |---|---|
 | **Auto login** | Tick to let the game sign in by itself with your saved login. |
-| **Change login** | Save a new Battle.net login. If the game waits at its login screen, it restarts and signs in with it; while the game downloads it asks first. |
+| **Change login** | Save a new Battle.net login. With the game running and Auto login on, the game restarts and signs in with it; while the game downloads it asks first. |
 | **Forget login** | Removes the saved login. Press it, then **Tap again** to confirm. |
 | **Report issue** | Sends a problem report. See [Reporting a problem](Troubleshooting#reporting-a-problem). |
 | **ABXY** and **Glyphs** | Your controller's button layout and button pictures. The picture beside them shows the result. |

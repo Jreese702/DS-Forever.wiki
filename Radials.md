@@ -128,7 +128,7 @@ Hold **LB + LT** or **RB + RT**, and the game's own radial is mirrored on the bo
 
 ## Wheel settings
 
-There are two pairs of settings: one for the pause wheel, one shared by the consumables wheel and the Spell Radial.
+The pause wheel has its own settings; the consumables wheel and the Spell Radial share a pair.
 
 | Setting | Options | Default | Where |
 |---|---|---|---|

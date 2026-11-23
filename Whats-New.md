@@ -8,10 +8,10 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 - **Start with the DS WoW toolbar off** opens DS Forever's pause wheel too, by your Pause menu settings (#588).
 - **Indoor maps finish building** after you play: 1.0.38 let them start, but Android stopped them after about 5 minutes. A quiet *Building indoor maps* notification shows the progress (#568).
-- **Sign-in:** a login saved on the start screen restarts the game and signs in right away, asking first while the game downloads (#585); *Sign in with Blizzard's page* is offered during downloads and after a captcha timeout (325) too (#237, #569); *patch server did not answer* says why and tries 3 times (#150).
+- **Sign-in:** a login saved on the start screen restarts the game and signs in right away, asking first while the game downloads (#585); *Sign in with Blizzard's page* is offered during downloads and after a captcha timeout (325) too (#237, #569); when installing the game directly, *patch server did not answer* says why and tries 3 times (#150).
 - **Auction house Sell:** a scroll bar, and items the auction house won't take shown greyed with the reason (#590).
 - **Fewer freezes** while frame generation is set up (#153); not all are gone yet.
-- **Also:** crate and supply box picks list trade goods (#368), no false *add-ons aren't running* after a reconnect (#560), a dimmed Tap to cast tab with *Desktop's add-ons are older* while streaming from an older Desktop (#453), and better problem reports.
+- **Also:** crate and supply box picks list trade goods (#368), no false *add-ons aren't running* after a reconnect (#560), the bind box's Tap to cast tab stays on show, dimmed, with *Desktop's add-ons are older* while streaming from an older Desktop (#453), and better problem reports.
 - **Desktop 0.2.48:** carries the 1.0.39 add-ons.
 
 ## 1.0.38

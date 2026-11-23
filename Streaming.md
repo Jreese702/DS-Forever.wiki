@@ -27,7 +27,7 @@ Pick **Streaming** on the chooser when you want PC graphics or want to save the 
 
 You only pair once. After that, picking **Streaming** connects by itself. Desktop starts WoW and signs in with the login saved on your Thor.
 
-Desktop also installs and updates DS Forever's add-ons in the PC game. It asks for the WoW folder once if it can't find it. If Desktop's add-ons are older than the Thor's, the Controller room's Tap to cast tab shows dimmed with *Desktop's add-ons are older: update DS Forever Desktop*.
+Desktop also installs and updates DS Forever's add-ons in the PC game. It asks for the WoW folder once if it can't find it. If Desktop's add-ons are older than the Thor's, binding a spell, macro or item keeps the bind box's **Tap to cast** tab on show, dimmed, with *Desktop's add-ons are older: update DS Forever Desktop*. Update Desktop to clear it.
 
 ---
 
