@@ -120,7 +120,7 @@ Every room is driven by a **gold box cursor**.
 
 ## Start is the pause wheel
 
-**Start** opens the [pause wheel](Radials#pause-wheel) from Home and from every room (with the DS toolbar on). Room actions never use Start, except **Send** on the chat keyboard and **Search** on the search keyboard.
+**Start** opens the [pause wheel](Radials#pause-wheel) from Home and from every room, with the DS toolbar on or off. Room actions never use Start, except **Send** on the chat keyboard and **Search** on the search keyboard.
 
 ## Touch
 

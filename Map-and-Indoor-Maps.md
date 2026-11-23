@@ -132,6 +132,7 @@ Indoor maps are made **on your Thor**, from your own game files, in the backgrou
   - on loading screens,
   - when the Thor is warm (or in battery saver),
   - when memory is low (it waits 60 seconds and tries again).
+- **After you play:** minimize DS Forever or turn the screen off and they keep building until they're done. A quiet **Building indoor maps** notification shows the progress (for example *120/1853 ready*) and goes away when they're done, when DS Forever is back on screen or when a game starts. On Android 13 and newer it shows only if DS Forever may post notifications; the building goes on either way. **Settings → Performance → Indoor maps → Build in the background** Off stops it.
 - **It keeps its work.** Close the app mid-build and it picks up where it left off. Finished buildings are never rebuilt.
 - **Game updates** rebuild only the buildings that changed.
 - Progress is on the top screen during setup: **Indoor maps (optional): n / total ready**, with *paused (…)* or *n to retry* when that applies.

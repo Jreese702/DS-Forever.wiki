@@ -41,7 +41,7 @@ Special slices:
 - **Game Menu** opens the game's menu on the bottom screen. Camp and Quit countdowns show only **Cancel**.
 - **View Buffs** opens Home's buff list.
 
-With the DS toolbar **off**, Start opens the game's own wheel instead.
+Start opens it with the DS toolbar on or off. An open Game Menu or game radial keeps Start the game's. While streaming from a Desktop older than 0.2.48, Start with the toolbar off stays the game's.
 
 ---
 
@@ -134,6 +134,7 @@ There are two pairs of settings: one for the pause wheel, one shared by the cons
 |---|---|---|---|
 | **Pause menu: open** | **Tap** (Start opens it, it stays until B) / **Hold** (hold Start; letting go closes it) | Tap | Settings → Controller |
 | **Pause menu: pick** | **A** (aim, A picks) / **Release** (aim, let the stick go to pick) | A | Settings → Controller |
+| **Start over game windows** | **Our wheel** / **Game's wheel** (with a game window open, Start opens the game's own wheel) | Our wheel | Settings → Controller |
 | **Item wheel: open**, **Spell wheel: open** | **Tap** / **Hold** | Tap | Settings → Controller |
 | **Item wheel: pick**, **Spell wheel: pick** | **A** / **Release** | A | Settings → Controller |
 

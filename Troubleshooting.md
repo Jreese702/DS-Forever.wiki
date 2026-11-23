@@ -18,6 +18,10 @@ Find your problem below. If nothing here helps, open an issue on the [GitHub pag
 
 **Install directly** checks both before it starts. Free up space or join Wi-Fi, then press it again.
 
+### "Blizzard's patch server did not answer"
+
+The install tries 3 times, then says why: the server's name wasn't found, the connection was blocked, the secure connection failed, it took too long, or the server's own error code, each with what to try. Check your Wi-Fi (or the network's filter), then press **Install directly** again.
+
 ### "Storage is low"
 
 The game keeps what it streams, so a direct install needs room as you play. Press **OK** to carry on, and free up some storage soon. The warning shows when under 5 GB is free.
@@ -75,6 +79,10 @@ Battle.net refused the saved login. The bottom offers:
 - **Keyboard:** type on the game's own login screen. The Android keyboard opens on the **top** screen; press **Keyboard** again or **B** to close it.
 
 The same message appears for a wrong password and for Blizzard's **security check**: after many wrong tries Battle.net can ask for a captcha or slow you down. That's on Blizzard's side. Wait a while, or sign in once on your PC.
+
+### "Sign-in refused (BLZ51914400)" or "Captcha timed out (325)"
+
+The start screen offers **Sign in with Blizzard's page**: Browser login, where you sign in on Blizzard's own page on the bottom screen (it takes a captcha by touch). It's opt-in and only offered after these refusals, also while the game downloads. Pressing it restarts the game; while the game downloads it asks first (**Wait** / **Restart anyway**).
 
 ### "The game didn't restart"
 

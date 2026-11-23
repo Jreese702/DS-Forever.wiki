@@ -55,6 +55,8 @@ The bottom screen's mailbox looks like the game's. **Send Mail** has to, subject
 
 Search with filters, and sort by name, price, level and time left. You can sell from your bags, with the deposit shown first, and cancel your own auctions.
 
+On the **Sell** tab the bag grid scrolls (with a scroll bar). Items the auction house won't take show greyed after the rest of their bag with a short word (**Bound**, **Quest**, **Damaged**, **Can't sell**); touch one to see why. Each bag's header counts them (*5 · 2 can't sell*). They can't be picked, and the cursor brings them into view as it reaches the bag's last row.
+
 ---
 
 ## Loot and loot rolls

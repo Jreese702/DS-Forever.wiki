@@ -37,7 +37,7 @@ With the **DS WoW toolbar** on, the plain D-pad drives the companion:
 
 The first time a character enters the world, the bottom asks **"Keep the DS WoW toolbar on your D-pad?"** **Yes** keeps it; **No** gives the plain D-pad back to the game. It's remembered per character, and you can change it any time: **Controller → Out of combat** tab, or **Settings → Bottom screen → DS WoW toolbar**.
 
-With the toolbar **off**, the plain D-pad and Start are the game's own again (set them on the **Out of combat** tab).
+With the toolbar **off**, the plain D-pad is the game's own again (set it on the **Out of combat** tab). Start still opens the [pause wheel](Radials#pause-wheel).
 
 !["Keep the DS WoW toolbar on your D-pad?": Left Chat, Right Map, Up the radial, Down the Home bar, works in fights too; Yes / No](images/dpad-toolbar-prompt.png)
 

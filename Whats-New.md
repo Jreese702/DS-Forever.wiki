@@ -4,6 +4,16 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.39
+
+- **Start with the DS WoW toolbar off** opens DS Forever's pause wheel too, by your Pause menu settings (#588).
+- **Indoor maps finish building** after you play: 1.0.38 let them start, but Android stopped them after about 5 minutes. A quiet *Building indoor maps* notification shows the progress (#568).
+- **Sign-in:** a login saved on the start screen restarts the game and signs in right away, asking first while the game downloads (#585); *Sign in with Blizzard's page* is offered during downloads and after a captcha timeout (325) too (#237, #569); *patch server did not answer* says why and tries 3 times (#150).
+- **Auction house Sell:** a scroll bar, and items the auction house won't take shown greyed with the reason (#590).
+- **Fewer freezes** while frame generation is set up (#153); not all are gone yet.
+- **Also:** crate and supply box picks list trade goods (#368), no false *add-ons aren't running* after a reconnect (#560), a dimmed Tap to cast tab with *Desktop's add-ons are older* while streaming from an older Desktop (#453), and better problem reports.
+- **Desktop 0.2.48:** carries the 1.0.39 add-ons.
+
 ## 1.0.38
 
 - **Edit Home:** hold the chat or the map (or Y on the Home disc, or Settings › Bottom screen › Edit Home) and Home's parts wiggle like apps: swap the chat and the map, change the width, place the quest card, put the tap-to-cast bar and Party mode's party list at the top or bottom of a column, reorder or hide rooms (- / + tray). The top bar's pencils open its settings, the clock's extras hide and come back, the Look chip flips Thin row / Diamonds. Changes save as you go; hold Done or B to undo the session's moves. Each character keeps its own Home (Reset Home to Classic, Use this Home for all characters).
