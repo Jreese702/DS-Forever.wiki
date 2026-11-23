@@ -20,11 +20,11 @@ DS Forever is a fork of [jaredgei/wow-forever-android](https://github.com/jaredg
 | **Menu and Shortcuts** | Auto login, login changes, reports, controller options and home-screen icons. See [Start Screen and Menu](Start-Screen-and-Menu). |
 | **Sign-in** | Save your Battle.net login once (encrypted on the device). The game signs you in by itself. If a sign-in is refused, the bottom offers **Update login** or **Keyboard**. |
 | **Art from your own game** | DS Forever builds its icons and maps from **your own** game files on the device. Nothing of Blizzard's ships in the app. |
-| **Home** | The bottom screen's main page, with the map, your focused quest and quick actions. See [Getting Around](Getting-Around). |
+| **Home** | The bottom screen's main page, with the map, your focused quest and quick actions. Rearrange it per character in [Edit Home](Getting-Around#edit-home). |
 | **Rooms** | Map, Quests, Spellbook, Talents, Professions, Group Finder, Character (with your PvP rank), Bags, Controller, Social, Calendar and Settings on the bottom bar, plus Chat one press away. The game's NPC windows (vendors, quests, trainers, loot…) appear on the bottom screen too. |
 | **Controller first** | A gold box cursor, a D-pad toolbar (chat / wheel / map / Home), fight spells on A / X / Y and the D-pad, and ZL / ZR layers. Touch works everywhere too. See [Controller and Combat](Controller-and-Combat). |
 | **Wheels** | The pause wheel (Start on Home), a consumables wheel (food, potions, Hearthstone) and a Spell Radial you can put on any button. See [Radials](Radials). |
-| **Map** | A seamless world map from the game's own art, SafePath routes to your quest, your party, travel routes, and the game's icons for NPCs you have actually seen. Live herb and ore dots, a quest arrow and quest areas. See [Map and Indoor Maps](Map-and-Indoor-Maps). |
+| **Map** | A seamless world map from the game's own art, SafePath routes to your quest, your party, travel routes, and the game's icons for NPCs you have actually seen. A quest arrow and quest areas. See [Map and Indoor Maps](Map-and-Indoor-Maps). |
 | **Indoor maps** | Built on the device in the background, nearest buildings first. They show floors, exits and stairs. They are optional and never block Play. |
 | **QuestieDB** | Quest givers and quest areas come from QuestieDB. It is downloaded from its own GitHub releases, never bundled, and it is optional. |
 | **Leave no trace** | The controller layer is an overlay: no macros, no saved key bindings, no game-setting changes unless you switch a feature on. Your PC setup stays as you left it. See [Privacy and Data](Privacy-and-Data). |

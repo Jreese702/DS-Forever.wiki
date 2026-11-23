@@ -4,6 +4,16 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.38
+
+- **Edit Home:** hold the chat or the map (or Y on the Home disc, or Settings › Bottom screen › Edit Home) and Home's parts wiggle like apps: swap the chat and the map, change the width, place the quest card, put the tap-to-cast bar and Party mode's party list at the top or bottom of a column, reorder or hide rooms (- / + tray). The top bar's pencils open its settings, the clock's extras hide and come back, the Look chip flips Thin row / Diamonds. Done saves as you go; hold Done or B to discard. Each character keeps its own Home (Reset Home to Classic, Use this Home for all characters).
+- **In fights: Top screen:** your buttons slide up to the top screen in a fight (ring buttons with L / R plates, never over your HUD) while the chat and the map grow; tap-to-cast stays on the bottom, and Party mode's list fills the space.
+- **Controller room:** Out of combat / In combat / Party mode / Spell radial tabs with the controller and the tap-to-cast bar on one page; an icon-grid chooser with a Macros tab and a folding Extra; your macros on buttons and the tap-to-cast bar (#553); In combat and Party mode tap-to-cast slots.
+- **Spell rank badges** (#471, off by default), a **voice language** of its own (#477), buffs and debuffs kept on the top screen in fights (#558), and Polestar hidden on the top screen by default.
+- **Memory and stability:** a video memory cap, lighter caches and an automatic 8 GB mode (#56); input that no longer waits on the game (#153); HTTPS game updates, the BLZ51914400 host-name fix, keyboard repeat and Shift fixes and a 61 MB smaller APK from WoW Forever for Android.
+- **Fixes:** the map cursor moves only while the map has the controller (#584), Repair for damaged game files (#577), voice-pack installs that resume (#556), a downloading notice (#579, #576), Enchanting (#541), the keyboard on smaller screens (#557), the Undercity's elevators (#578), combat bars when the game reports no realm (#583), switches at any resolution (#550), fresh installs (#571). Live herb and ore dots are gone (#87).
+- **Desktop 0.2.47:** checks and patches the PC's game over HTTPS.
+
 ## 1.0.37
 
 - **No pointer flashes on the stream:** no timed check-in clicks, and our own presses hide the game's pointer.

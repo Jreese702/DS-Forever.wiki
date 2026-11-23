@@ -31,13 +31,26 @@ The companion takes clutter **off** the top screen. By default, the game's own m
 
 | Part | What it is |
 |---|---|
-| **Controller bars** (top) | Your controller bars, as a **thin row** or as **diamonds** (see [Settings](Settings#home)). In a fight they grow into the diamonds. Tap them to see the controller full screen. |
+| **Controller bars** (top) | Your controller bars, as a **thin row** or as **diamonds** (see [Settings](Settings#home)). In a fight they grow into the diamonds, stay the same size, or slide up to the top screen (**In fights** in [Settings](Settings#home)). Tap them to see the controller full screen. |
 | **Clock and battery** | Top centre. |
 | **Focused quest** | The quest you focus, with its objectives. Tap it to fold it to one line; tap again to unfold. It sits above the minimap or above chat (your choice in Settings). |
 | **Chat panel** | The latest chat. Tap it to open the [Chat](Chat) room. |
 | **Small map** | Your surroundings, tracked quests, NPCs you've seen and the quest arrow. Tap it for the full-screen map. **+ / −** zoom it. See [Map and Indoor Maps](Map-and-Indoor-Maps). |
 | **Buffs and debuffs** | On the map's edge. Tap them to open the list; out of combat you can **Remove** a buff from there. |
 | **Home disc** | The swirl in the middle of the bottom bar. Tap it from anywhere to come back to Home. |
+
+### Edit Home
+
+Hold the chat or the map, press **Y** on the Home disc, or pick **Settings › Bottom screen › Edit Home**. Home's parts wiggle like apps.
+
+- **Move a part:** drag it, or put the gold cursor on it, press **A**, move it with the D-pad and press **A** again (**B** puts it back). **X** opens its options.
+- **Chat and map:** swap them, or move the line between them to change the width. The DS toolbar's Chat and Map follow a swap.
+- **Tap-to-cast bar:** above or under the chat or the map, across, or split. **Party mode's party list:** at the top or the bottom of either column. **Quest card:** on the map or above the chat.
+- **Room icons:** drag to reorder; **-** hides a room, **+** brings it back from a tray. Home and Settings always stay.
+- **Top bar:** its pencils open its settings; the clock's extras hide (**-**) and come back (**+**); the Look chip flips Thin row / Diamonds; **Fight** previews its fight look.
+- **Done:** changes save as you go. Tap **Done** (or press **B** or **Start**) to finish; hold **Done** (or hold **B**) to throw the session's changes away.
+
+Each character keeps its own Home. **Settings › Bottom screen › Reset Home** has **Reset Home to Classic** and **Use this Home for all characters**. You can't start editing in a fight, and a fight pauses an open edit.
 
 ---
 

@@ -11,14 +11,20 @@ The tabs are [Home](#home), [Controller](#controller), [QOL](#qol), [Top screen]
 
 ## Home
 
+These are on the **Bottom screen** tab.
+
 | Setting | What it does |
 |---|---|
+| **Edit Home** | Opens Home's edit mode: move, hide and resize Home's parts. See [Edit Home](Getting-Around#edit-home). |
 | **Controller on Home** | How Home shows your controller bars out of combat: Thin row or Diamonds. In combat the diamonds always take over. |
-| **Combat layout** | Grow: the controls grow when a fight starts. Same size: they switch at the same size. |
+| **In fights** | Grow: the controls grow when a fight starts. Same size: they switch at the same size. Top screen: they slide up to the top screen while the chat and the map grow; the tap-to-cast bar stays. Per character. |
 | **Swing timer** | Shows your swing timer on Home. |
 | **Focused quest** | Where Home shows the quest you focus: Above Chat or Above Minimap. Tap the card to fold it. |
 | **Start the attack when a spell is cast** | Harmful spells on your controller also start your attack. It creates no macros and changes nothing on your character. |
 | **DS WoW toolbar** | The plain D-pad opens the map, chat, the bar and the radial. Off: your own D-pad slots. See [Controller and Combat](Controller-and-Combat#the-ds-toolbar-the-plain-d-pad). |
+| **Spell rank badges** | A small "R3" chip on ranked spells. Off by default. |
+| **XP bar** | Shows or hides the XP bar under Home. |
+| **Reset Home** | **Reset Home to Classic** (this character) or **Use this Home for all characters**. |
 
 ### Home module settings: Map
 
@@ -113,7 +119,7 @@ Install or remove optional add-ons, downloaded only when you ask, on Wi-Fi.
 | Add-on | What it does |
 |---|---|
 | **Spoken** | AI voiceover for quests, NPCs, lore and books, with its voice packs. |
-| **Polestar** | A Quest tracking choice. |
+| **Polestar** | A Quest tracking choice. Its window is hidden on the top screen by default (Settings › Top screen › Navigation). |
 | **QuestTrail** | A Quest tracking choice. |
 
 ---

@@ -4,7 +4,7 @@ DS Forever has **two** maps:
 
 | Map | Where | What it's for |
 |---|---|---|
-| **Home's map** | The small map on Home, and its full-screen view (tap it, or **D-pad Right**) | Getting around: your tracked quests, the quest arrow, NPCs you've seen, live herbs and ore, indoor maps. |
+| **Home's map** | The small map on Home, and its full-screen view (tap it, or **D-pad Right**) | Getting around: your tracked quests, the quest arrow, NPCs you've seen, indoor maps. |
 | **The Map room** | **Map** on the bottom bar (or the game's map key) | The game-style world map: browse zones, see quests and flight points, manage your quest list. |
 
 ---
@@ -31,8 +31,7 @@ DS Forever has **two** maps:
 | The game's icons | Mailbox, banker, auctioneer, flight master, innkeeper, stable master, battlemaster |
 | Gold dot | Anything else |
 
-- **Only NPCs you've actually seen in the game** are drawn: no "ghost" icons for NPCs that aren't there. An NPC counts as seen when you've targeted it, opened its window, or the minimap showed it (see *Live dots* below).
-- **Live dots:** herb and ore nodes (and tracked town NPCs) read live from the game's minimap.
+- **Only NPCs you've actually seen in the game** are drawn: no "ghost" icons for NPCs that aren't there. An NPC counts as seen when you've targeted it or opened its window.
 - **The quest arrow** (see below).
 
 ### The quest arrow
@@ -71,26 +70,23 @@ Press **Select** on the full-screen map, or tap the funnel. The **Show** grid li
 | Vendor, Repair, Class trainer, Profession trainer | On |
 | Bank, Auction house, Mailbox, Innkeeper, Flight master, Stable master | On |
 | Tabard designer, Spirit healer, Guild master, Battlemaster | On |
-| Chests, Rares | On |
+| Rares | On |
 | Trainer (the generic kind, not class or profession trainers) | Off |
 | Reagents, Food & drink, Ammo, Poisons | Off |
 | **Anvil**, **Forge** | **Off** |
-| **Live dots** (the minimap reading) | **On** |
-| **Auto-switch** | **Off** |
 | **Sparkles** | **Off** |
 
 Your filter choices are remembered.
 
-Herbs and ore follow the game's own **Find Herbs** / **Find Minerals** tracking.
+Herbs and ore: use the game's own minimap tracking (**Find Herbs** / **Find Minerals**). The game no longer lets add-ons read the minimap's nodes, so live dots are gone.
 
-**The two switches that change game settings** (both off unless you turn them on):
+**The switch that changes game settings** (off unless you turn it on):
 
 | Switch | What it does | When turned off |
 |---|---|---|
-| **Auto-switch** | Switches the game's tracking between **Find Herbs** and **Find Minerals** as you travel, so both kinds of node show up. | Your previous tracking is restored. |
 | **Sparkles** | Turns on the game's soft-target highlights on nearby nodes and objects. | Your previous settings are restored. |
 
-They're also restored when you log out. Live dots are never read during a fight.
+It's also restored when you log out.
 
 ### Minimap zoom
 
@@ -216,7 +212,6 @@ It shows:
 | Vendors and trainers (only those you've seen, same icons) | Off |
 | Herbs | Off |
 | Ore | Off |
-| Chests | Off |
 | Rares | Off |
 | QuestieDB guesses | Off |
 

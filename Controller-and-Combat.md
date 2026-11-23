@@ -35,9 +35,9 @@ With the **DS WoW toolbar** on, the plain D-pad drives the companion:
 | **Right** | Home's full-screen map |
 | **Down** | The bar cursor, on the Home swirl: pick a room, **A** opens it |
 
-The first time a character enters the world, the bottom asks **"Keep the DS WoW toolbar on your D-pad?"** **Yes** keeps it; **No** gives the plain D-pad back to the game. It's remembered per character, and you can change it any time: **Controller → DS** tab, or **Settings → Home → DS WoW toolbar**.
+The first time a character enters the world, the bottom asks **"Keep the DS WoW toolbar on your D-pad?"** **Yes** keeps it; **No** gives the plain D-pad back to the game. It's remembered per character, and you can change it any time: **Controller → Out of combat** tab, or **Settings → Bottom screen → DS WoW toolbar**.
 
-With the toolbar **off**, the plain D-pad and Start are the game's own again (set them on the **WoW Defaults** tab).
+With the toolbar **off**, the plain D-pad and Start are the game's own again (set them on the **Out of combat** tab).
 
 !["Keep the DS WoW toolbar on your D-pad?": Left Chat, Right Map, Up the radial, Down the Home bar, works in fights too; Yes / No](images/dpad-toolbar-prompt.png)
 
@@ -81,18 +81,20 @@ Holding **ZL**, **ZR** or **both** switches A / B / X / Y and the D-pad to your 
 
 ## The Controller room
 
-The **Controller** room on the bottom bar is where you set all this up. It has four tabs: **WoW Defaults**, **DS**, **In combat** and **Spell radial**. It opens on WoW Defaults. Switch tabs with **L / R** or the D-pad on the tab row.
+The **Controller** room on the bottom bar is where you set all this up. It has four tabs, one per situation: **Out of combat**, **In combat**, **Party mode** and **Spell radial**. It opens on Out of combat. Switch tabs with **L / R** or the D-pad on the tab row.
+
+Each tab shows its switches as a row of chips, then the controller, then that situation's [tap-to-cast bar](#the-tap-to-cast-bar). One cursor walks all three: **Down** off the controller's bottom row reaches the bar's slot under it.
 
 ![The Controller room on WoW Defaults: the ZL / ZR / ZL+ZR layer plates, the D-pad and face buttons, and Earthbind Totem chosen (Left, out of combat) with its In combat spell Healing Wave, X Move and A Change](images/room-controller.png)
 
-### WoW Defaults
+### Out of combat
 
-Your game controller bars, layer by layer.
+Your game controller bars, layer by layer. The **DS WoW toolbar** switch is its chip.
 
 1. Pick a layer: **ZL**, **ZR** or **ZL + ZR** (pick the lit one again for the plain layer). Holding a real trigger also shows that layer.
 2. Each layer has eight buttons: the four D-pad directions and A / B / X / Y. On the plain layer, A / B / X / Y are the game's own and can't be changed.
 3. On an empty button press **A — Choose**; on a filled one **A — Change** or **X — Move** (then **A — Place** or **Swap**, **B — Cancel**).
-4. The chooser has four icon tabs: **Spells**, **General**, **Professions** and **Extra**. **Extra** lists **Commands** (DS Forever's first: **Spell Radial**, **Consumables Radial**, **Open Map**, **Open Chat**, **Home Bar**, then the game's commands such as targeting, Start Attack, Dismount and pet commands), **Controller** actions (Jump, Interact With Target, Auto Run, Walk / Run), **Mounts** and **Items**.
+4. The chooser has five tabs: **Spells**, **General**, **Professions**, **Extra** and **Macros**. Spells, General, Professions and Macros are icon grids; the highlighted thing's name shows above the tabs. **Extra** folds into categories (open one with **A** or a tap): **Commands** (the game's commands such as targeting, Start Attack, Dismount and pet commands), **DS Forever** (**Spell Radial**, **Consumables Radial**, **Open Map**, **Open Chat**, **Home Bar**), **Controller** actions (Jump, Interact With Target, Auto Run, Walk / Run), **Mounts** and **Items**. **Macros** lists your own saved macros.
 5. **Clear this button** is at the foot of the list.
 
 Rules:
@@ -100,12 +102,6 @@ Rules:
 - Jump / Interact / Auto Run / Walk go only on a plain D-pad direction (with the toolbar off) or a ZL button. The game keeps ZR to itself.
 - While the DS toolbar is on, the plain D-pad is the toolbar's: hold a trigger, or turn the toolbar off.
 - Placing a spell here is the one time DS Forever writes to your bars, because **you** chose it.
-
-### DS
-
-- The **DS WoW toolbar** switch.
-- The four D-pad places (**Chat**, **Radial**, **Map**, **Home bar**) with what each does.
-- On the **Radial** place: the **Item and spell wheels** settings (**Wheels: open** Tap / Hold, **Wheels: pick** Press A / Release). See [Radials](Radials#wheel-settings).
 
 ### In combat
 
@@ -117,10 +113,19 @@ The spells your buttons cast **in a fight**. It starts **empty**: DS Forever nev
 2. **A — Change combat spell** and choose a spell. For a plain A / X / Y it confirms, for example: *In a fight, A will cast Frostbolt instead of Jump. Out of combat it stays Jump.*
 3. The right page shows both: **In combat** and **Otherwise**.
 
-Two switches sit at the top:
+Three switches sit at the top:
 
 - **Combat controls** turns fight spells off: A / X / Y stay the game's own even in fights. Your choices are kept for when you switch it back on.
 - **Start attack on cast**: harmful spells on your controller also start your attack (the same setting as in [Settings → Home](Settings#home)).
+- **Show tap-to-cast**: keeps the tap-to-cast bar on Home in fights, with its In combat slots (the same setting as Settings' **Show in combat**).
+
+### Party mode
+
+Party mode's controller, and its tap-to-cast slots: a party spell there casts on the party member you picked (on you with no pick). The **Bar in Party mode** chip shows or hides the bar while Party mode is on.
+
+### The tap-to-cast bar
+
+Each situation has its own row of slots: **Out of combat** (the bar's own), **In combat** and **Party mode**. An empty In combat or Party mode slot shows the one it falls back to, faded. A slot takes a spell, an item, a mount, a command or one of your macros.
 
 ### Spell radial
 

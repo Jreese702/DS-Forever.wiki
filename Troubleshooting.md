@@ -130,15 +130,15 @@ Desktop keeps trying for a minute. If it's still behind another window, click Wo
 
 ### The D-pad doesn't open chat / the map
 
-The **DS WoW toolbar** is off. Turn it on in **Controller → DS** (or Settings → Home). In a fight, directions with an In combat spell cast that spell instead.
+The **DS WoW toolbar** is off. Turn it on in **Controller → Out of combat** (or Settings → Bottom screen → DS WoW toolbar). In a fight, directions with an In combat spell cast that spell instead.
 
 ### The map shows few NPCs
 
-That's by design: only NPCs **you've seen** are shown. Walk around town, target NPCs or open their windows, and keep **Live dots** on.
+That's by design: only NPCs **you've seen** are shown. Walk around town, target NPCs or open their windows.
 
 ### Herbs or ore don't show
 
-Use the game's **Find Herbs** / **Find Minerals** tracking, keep **Live dots** on, or switch on **Auto-switch** in the map filter.
+Use the game's **Find Herbs** / **Find Minerals** minimap tracking. The game no longer lets add-ons read the minimap's nodes, so DS Forever's map can't show them.
 
 ### The indoor map shows the outdoor map
 
