@@ -20,7 +20,7 @@ The first side tab (the book) is the overview:
 
 - Two cards for your **main professions**, then small cards for **Cooking**, **Fishing** and **First Aid**.
 - Each card has a **skill bar** (rank / max, plus any bonus) and how many recipes you know.
-- Cards carry the game's own profession buttons. Only the button that **opens the recipes** works here; the others (for example *Find Minerals*) are shown dimmed.
+- Cards carry the game's own profession buttons. The button that **opens the recipes** works here, and so do **Find Herbs** and **Find Minerals**: they switch the game's tracking on and off (they show checked while it's on; in a fight they say *After the fight*). The dots show on the top screen's minimap (**Settings › Top screen › Minimap: On or Tracking**), not on DS Forever's map. The other buttons are shown dimmed.
 
 ## A profession's crafting page
 

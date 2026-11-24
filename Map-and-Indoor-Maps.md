@@ -120,7 +120,8 @@ Inside buildings and dungeons, Home's map shows a **floor plan** instead of the 
 
 - The map **switches floor** as you take the stairs.
 - On the full-screen map, a column of **floor slabs** shows each storey (highest at the top) with a dot on yours. Tap a slab to stay on that floor; tap it again to go back to automatic. The slabs are on the full-screen map only; Home's small map shows the floor plan without them.
-- Until a building's map is ready, you see the **outdoor map** there, as before.
+- Until a building's map is ready, you see the **outdoor map** there, with *No indoor map here yet*.
+- **The capitals:** in Ironforge, the Undercity, Stormwind and Orgrimmar the indoor map shows the game's own indoor map art around you, over the city's painted map, with the built rooms on top. Ironforge and the Undercity show it wherever you are in the city, even where the game doesn't count you as indoors; out of Ironforge's gates and on the Ruins of Lordaeron you get the outdoor map.
 
 ### How they're built
 
@@ -133,8 +134,9 @@ Indoor maps are made **on your Thor**, from your own game files, in the backgrou
   - when the Thor is warm (or in battery saver),
   - when memory is low (it waits 60 seconds and tries again).
 - **After you play:** minimize DS Forever or turn the screen off and they keep building until they're done. A quiet **Building indoor maps** notification shows the progress (for example *120/1853 ready*) and goes away when they're done, when DS Forever is back on screen or when a game starts. On Android 13 and newer it shows only if DS Forever may post notifications; the building goes on either way. **Settings → Performance → Indoor maps → Build in the background** Off stops it.
-- **It keeps its work.** Close the app mid-build and it picks up where it left off. Finished buildings are never rebuilt.
-- **Game updates** rebuild only the buildings that changed.
+- **It keeps its work.** Close the app mid-build and it picks up where it left off. Finished buildings are never rebuilt. The Thor stays awake while a building is made (never while the game runs).
+- **Game updates:** every unchanged building is back at once and only the changed ones are built again (*Updated for the new game build: N kept, M to rebuild*).
+- **It finishes.** Once every building is built or can't be mapped it says *Finished: N maps, M places can't be mapped*. A building that fails on 3 runs counts as can't be mapped; it's tried again after a game update or when DS Forever's map builder changes. **Dungeons and raids** build last and aren't counted (*+ dungeons building*).
 - Progress is on the top screen during setup: **Indoor maps (optional): n / total ready**, with *paused (…)* or *n to retry* when that applies.
 
 ### How long it takes
@@ -147,8 +149,8 @@ Indoor maps are made **on your Thor**, from your own game files, in the backgrou
 ### What to expect
 
 - There are about **1,850** buildings. About **1,630** of them get a map.
-- Some unusual buildings, and **7 very large dungeon sections**, are skipped for now: you'll see the outdoor map there.
-- The big capital cities are not fully covered yet.
+- Some unusual buildings, and **7 very large dungeon sections**, can't be mapped for now: you'll see the outdoor map there.
+- In the four capitals the game's own indoor art shows even where no floor plan is built (see above).
 - The finished maps take about 90 MB.
 - Indoor maps are **optional**. They never block Play.
 

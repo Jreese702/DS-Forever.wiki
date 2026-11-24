@@ -84,8 +84,8 @@ Use the game's own **Exit Game**: press **Start** on Home for the pause wheel â†
 
 ### Indoor maps
 
-- About 1,630 of about 1,850 buildings get a map. Some unusual buildings and 7 very large dungeon sections are skipped for now; the outdoor map shows there.
-- The capital cities are not fully covered yet.
+- About 1,630 of about 1,850 buildings get a map. Some unusual buildings and 7 very large dungeon sections can't be mapped for now; the outdoor map shows there. When everything that can be mapped is built, the **Indoor maps** line says *Finished*.
+- The four capitals show the game's own indoor map art, over the city's painted map.
 - An indoor map can show an incomplete bar or diamond.
 - They build in the background on the Thor, while you play and after (with a quiet *Building indoor maps* notification), so it can take a few sessions to finish them all.
 

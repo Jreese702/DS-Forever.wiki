@@ -84,6 +84,10 @@ The same message appears for a wrong password and for Blizzard's **security chec
 
 The start screen offers **Sign in with Blizzard's page**: Browser login, where you sign in on Blizzard's own page on the bottom screen (it takes a captcha by touch). It's opt-in and only offered after these refusals, also while the game downloads. Pressing it restarts the game; while the game downloads it asks first (**Wait** / **Restart anyway**).
 
+### The game asks which account to use
+
+A Battle.net login with more than one game account (WoW1, WoW2…) shows the game's account list. With **Browser login** and **Settings › General › Game account: Skip (Browser login)**, DS Forever hands the game account you last used to the game, so it can skip the list. If the list shows anyway, or the game doesn't take that account, DS Forever stops handing it over and you pick in the list as before. The saved login, and **Ask each time**, always show the list.
+
 ### "The game didn't restart"
 
 After **Update login**, the game should close and start again by itself. If it doesn't, press **Restart the game to sign in**.
@@ -146,11 +150,11 @@ That's by design: only NPCs **you've seen** are shown. Walk around town, target 
 
 ### Herbs or ore don't show
 
-Use the game's **Find Herbs** / **Find Minerals** minimap tracking. The game no longer lets add-ons read the minimap's nodes, so DS Forever's map can't show them.
+Use the game's **Find Herbs** / **Find Minerals** minimap tracking: switch it on from the gathering card in the [Professions](Professions) room, and show the top screen's minimap (**Settings › Top screen › Minimap: On or Tracking**). The game no longer lets add-ons read the minimap's nodes, so DS Forever's map can't show them.
 
 ### The indoor map shows the outdoor map
 
-That building isn't built yet, or it's one of those skipped for now. The top screen's **Indoor maps** line shows progress. Building pauses in fights, on loading screens, when the Thor is warm or in battery saver, and when memory is low.
+That building isn't built yet (the map says *No indoor map here yet*), or it's one of those that can't be mapped. The top screen's **Indoor maps** line shows progress. After a game update, unchanged buildings come back at once; only the changed ones are built again. Building pauses in fights, on loading screens, when the Thor is warm or in battery saver, and when memory is low.
 
 ### Icons look blank
 

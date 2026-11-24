@@ -32,7 +32,7 @@ The companion takes clutter **off** the top screen. By default, the game's own m
 | Part | What it is |
 |---|---|
 | **Controller bars** (top) | Your controller bars, as a **thin row** or as **diamonds** (see [Settings](Settings#home)). In a fight they grow into the diamonds, stay the same size, or slide up to the top screen (**In fights** in [Settings](Settings#home)). Tap them to see the controller full screen. |
-| **Clock and battery** | Top centre. |
+| **Clock and battery** | Top centre, with its extras under it (Hearthstone, class teleport, bag slots, ammo, pet happiness), evenly spaced. During a cast they get smaller and move clear of the cast's name. |
 | **Focused quest** | The quest you focus, with its objectives. Tap it to fold it to one line; tap again to unfold. It sits above the minimap or above chat (your choice in Settings). |
 | **Chat panel** | The latest chat. Tap it to open the [Chat](Chat) room. |
 | **Small map** | Your surroundings, tracked quests, NPCs you've seen and the quest arrow. Tap it for the full-screen map. **+ / −** zoom it. See [Map and Indoor Maps](Map-and-Indoor-Maps). |
@@ -47,7 +47,8 @@ Hold the chat or the map, press **Y** on the Home disc, or pick **Settings › B
 - **Chat and map:** swap them, or move the line between them to change the width. The DS toolbar's Chat and Map follow a swap.
 - **Tap-to-cast bar:** above or under the chat or the map, across, or split. **Party mode's party list:** at the top or the bottom of either column. **Quest card:** on the map or above the chat.
 - **Room icons:** drag to reorder; **-** hides a room, **+** brings it back from a tray. Home and Settings always stay.
-- **Top bar:** its pencils open its settings; the clock's extras hide (**-**) and come back (**+**); the Look chip flips Thin row / Diamonds; **Fight** previews its fight look.
+- **Party list:** its pencil opens **Grows**, **Size in fights** and a **Preview** (Rest / Fight). See [Settings](Settings#party-list).
+- **Top bar:** its pencils open its settings; the clock's extras hide (**-**), come back (**+**) and reorder like the room icons (**A** lifts one, **Left / Right** moves it, **A** drops it, **B** puts it back; or drag it); the Look chip flips Thin row / Diamonds; **Fight** previews its fight look. In a Top screen fight preview the fight pencil sits on the left end of the cast bar strip and stays put while its bubble is open. The L / R plates and the ZL / ZR chips hide while you edit.
 - **Done:** changes save as you go. Tap **Done** (or press **B** or **Start**) to finish; hold **Done** (or hold **B**) to undo the session's moves (the top bar's settings stay as you set them).
 
 Each character keeps its own Home. **Settings › Bottom screen › Reset Home** has **Reset Home to Classic** and **Use this Home for all characters**. You can't start editing in a fight, and a fight pauses an open edit.

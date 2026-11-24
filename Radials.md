@@ -10,6 +10,8 @@ DS Forever has three wheels ("radials") on the bottom screen:
 
 All three open in fights too. **B** always closes a wheel at once.
 
+A tap-to-cast bar set **across** both columns drops below the screen while a wheel is open, so the wheel opens at full size, and comes back when it closes; the LB party picture leaves it where it fits. A bar under or above one column moves away with its column. Party mode's party list at the bottom goes down with the bar (over a split bar too).
+
 ---
 
 ## Pause wheel
@@ -123,6 +125,8 @@ Hold **LB + LT** or **RB + RT**, and the game's own radial is mirrored on the bo
 - Long-press a pet spell to toggle its autocast.
 - Set **Tap** or **Hold**, and **A** or **Release**, for each side in **Settings → Controller**.
 - Holding a trigger or bumper shows your form or stance icon on its partner.
+- **Settings → Controller → Wheels** shows a class radial's settings only for classes that have it (druid and paladin left, warrior right, hunter and warlock both).
+- With the game's target bumpers swapped, the LB party picture opens on your friendly bumper (RB).
 
 ---
 

@@ -4,6 +4,20 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.40
+
+- **Indoor maps finish:** *Finished: N maps, M places can't be mapped* once every building is built or can't be mapped (3 failed runs count as can't be mapped; dungeons and raids build last, out of the count). After a game update, unchanged buildings are back at once and only changed ones are rebuilt.
+- **Indoor maps in the capitals:** Ironforge, the Undercity, Stormwind and Orgrimmar show the game's own indoor map art over the city's painted map; *No indoor map here yet* where none is built.
+- **Top-screen fights:** a cast bar strip across the top of the bottom screen, or the game's own casting bar on the top screen (**Cast bar** setting); the controller bars on the top screen match the bottom ones, slide with them, and **B** brings them back down mid-fight; Party mode centres the HUD between them.
+- **Party mode's party list** spans the whole bottom screen at the top or bottom of a column, with **Grows** and **Size in fights** (Grow / Same size) settings, also on its Edit Home pencil.
+- **Home:** the clock's badges are centred, reorder in Edit Home, and a **Pet happiness** badge replaces the top screen HUD's happiness face; the badges keep clear of a cast's name. Edit Home hides the L / R plates and ZL / ZR chips.
+- **Browser login** hands the game account you last used to the game (**Game account: Skip (Browser login)**), so the game can skip its account list; if it doesn't take, you pick as before (#575, #572, #591).
+- **Find Herbs / Find Minerals** work again from the Professions cards (#87).
+- **Compress idle memory** (on by default on the 8 GB Thors) and an opt-in **Test: Mesa 26.3.1** graphics driver.
+- **Also:** LT / RT macros follow the game's Stance and Possess Bar settings, with *over your macro* marks; the party picture follows swapped bumpers; wheels drop the Across tap-to-cast bar to open full size; empty In combat and Party mode slots are blank; no small hitch every 5 seconds from the add-ons.
+- **Streaming:** smoother (Wi-Fi low-latency mode, faster recovery from a lost picture), bit rate up to 150 Mbps.
+- **Desktop 0.2.49:** carries the 1.0.40 add-ons; **Match PC screen to stream** keeps your monitor's refresh rate; no game account mark written into the PC game's settings.
+
 ## 1.0.39
 
 - **Start with the DS WoW toolbar off** opens DS Forever's pause wheel too, by your Pause menu settings (#588).

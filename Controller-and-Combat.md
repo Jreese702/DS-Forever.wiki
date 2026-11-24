@@ -66,6 +66,14 @@ So a direction you leave empty keeps opening chat, the map and so on, even mid-f
 
 Pressing **B** in a fight hands **A / X / Y and the D-pad** back to their normal actions (Jump / Interact / Inspect, and the toolbar). Start attacking again (for example **X** on a hostile target) and the fight spells come straight back.
 
+### Top screen in fights
+
+With **In fights** on **Top screen** ([Settings](Settings#home)), your controller bars slide up to the top screen when a fight starts. There they have the bottom bars' size, shape and L / R plates, and slide up together with them. **B** slides them back down to the bottom screen mid-fight.
+
+- **Cast bar in fights: Bottom screen** (the default): the cast bar and swing timer show in a strip across the top of the bottom screen.
+- **Cast bar in fights: Top screen**: the game's own casting bar shows on the top screen for the fight.
+- In **Party mode** the HUD and the party rows move to the middle of the top screen, with the controller bars either side.
+
 ### Rooms during a fight
 
 - A room that's open when a fight starts **keeps the controller**. The screen flashes red and keeps a faint red edge so you know.
@@ -76,6 +84,10 @@ Pressing **B** in a fight hands **A / X / Y and the D-pad** back to their normal
 ### ZL / ZR layers
 
 Holding **ZL**, **ZR** or **both** switches A / B / X / Y and the D-pad to your game controller bars (four sets in all: plain, ZL, ZR, ZL + ZR). Inside a room, ZL / ZR + A / X / Y belong to the room.
+
+The game's own Gamepad settings **Stance Bar** and **Possess Bar** can put your stance bar or your pet bar on one of these layers; DS Forever follows them, and a short note on Home says when they do. It reads the controller again when it connects or its settings change (after the fight, if you're in one).
+
+A slot where an **In combat** spell or a DS Forever command sits over one of your own macros is marked *over your macro* on Home and in the Controller room. In a fight the In combat spell wins.
 
 ---
 
@@ -125,7 +137,7 @@ Party mode's controller, and its tap-to-cast slots: a party spell there casts on
 
 ### The tap-to-cast bar
 
-Each situation has its own row of slots: **Out of combat** (the bar's own), **In combat** and **Party mode**. An empty In combat or Party mode slot shows the one it falls back to, faded. A slot takes a spell, an item, a mount, a command or one of your macros.
+Each situation has its own row of slots: **Out of combat** (the bar's own), **In combat** and **Party mode**. An empty In combat or Party mode slot is blank, like an empty Out of combat slot; a press on it still uses the slot it falls back to. A slot takes a spell, an item, a mount, a command or one of your macros.
 
 ### Spell radial
 

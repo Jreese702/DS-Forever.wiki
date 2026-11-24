@@ -35,11 +35,13 @@ Desktop also installs and updates DS Forever's add-ons in the PC game. It asks f
 
 Open them from the [Menu](Start-Screen-and-Menu#the-menu) on the waiting screen, or from **Settings → System → Streaming**.
 
-You can change the **resolution**, **frame rate**, **bit rate**, **codec** and **sound**.
+You can change the **resolution**, **frame rate**, **bit rate**, **codec** and **sound**. The bit rate goes up to **150 Mbps**; above 50 it says *Needs strong 5/6 GHz Wi-Fi*.
+
+While a stream runs, the Thor keeps its Wi-Fi in low-latency mode and stops searching for PCs. HEVC and AV1 streams recover from a lost picture without waiting for a whole new one.
 
 ### Match PC screen to stream
 
-If your PC's screen is bigger than the stream, the game's interface looks tiny on the Thor. With **Match PC screen to stream** on, the PC switches its screen to the stream's resolution, and switches back when the Thor disconnects.
+If your PC's screen is bigger than the stream, the game's interface looks tiny on the Thor. With **Match PC screen to stream** on, the PC switches its screen to the stream's resolution, and switches back when the Thor disconnects. It changes only the resolution: your monitor keeps its own refresh rate (from Desktop 0.2.49; before, a 120 Hz screen dropped to the stream's 60, so the game ran at half its frame rate).
 
 It's on by default. Turn it off in Desktop if you don't want your PC's screen to change.
 
