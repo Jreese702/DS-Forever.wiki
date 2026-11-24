@@ -18,14 +18,14 @@ These are on the **Bottom screen** tab.
 | **Edit Home** | Opens Home's edit mode: move, hide and resize Home's parts. See [Edit Home](Getting-Around#edit-home). |
 | **Controller on Home** | How Home shows your controller bars out of combat: Thin row or Diamonds. In combat the diamonds always take over. |
 | **In fights** | Grow: the controls grow when a fight starts. Same size: they switch at the same size. Top screen: they slide up to the top screen while the chat and the map grow; the tap-to-cast bar stays, and **B** slides them back down mid-fight. Per character. |
-| **Cast bar in fights** | With In fights on Top screen only. **Bottom screen** (the default): the cast bar and swing timer in a strip across the top of the bottom screen. **Top screen**: the game's own casting bar shows on the top screen for the fight (with the game's own swing timer off, the swing stays in the strip). Per character; also in Edit Home's fight bubble. |
+| **Cast bar** | A second line of **In fights**, with Top screen only. **Bottom screen** (the default): the cast bar and swing timer in a strip across the top of the bottom screen. **Top screen**: the game's own casting bar shows on the top screen for the fight (with the game's own swing timer off, the swing stays in the strip). Per character; also in Edit Home's fight bubble. |
 | **Swing timer** | Shows your swing timer on Home. |
 | **Focused quest** | Where Home shows the quest you focus: Above Chat or Above Minimap. Tap the card to fold it. |
 | **Start the attack when a spell is cast** | Harmful spells on your controller also start your attack. It creates no macros and changes nothing on your character. |
 | **DS WoW toolbar** | The plain D-pad opens the map, chat, the bar and the radial. Off: your own D-pad slots. See [Controller and Combat](Controller-and-Combat#the-ds-toolbar-the-plain-d-pad). |
 | **Spell rank badges** | A small "R3" chip on ranked spells. Off by default. |
 | **XP bar** | Shows or hides the XP bar under Home. |
-| **Clock extras** | The badges under the clock: Hearthstone, Class teleport, Free bag slots, Ammo and **Pet happiness** (while your pet is out; on by default). They are evenly spaced, and you can reorder them in [Edit Home](Getting-Around#edit-home). |
+| **Clock band** | The badges under the clock, each on or off: Hearthstone, Class teleport, Free bag slots, Ammo and **Pet happiness** (while your pet is out; on by default). They are evenly spaced, and you can reorder them in [Edit Home](Getting-Around#edit-home). |
 | **Reset Home** | **Reset Home to Classic** (this character) or **Use this Home for all characters**. |
 
 ### Party list
@@ -152,4 +152,4 @@ Install or remove optional add-ons, downloaded only when you ask, on Wi-Fi.
 
 > **Performance** tab: the frame limit, Lossless frame generation (your own Lossless.dll, multiplier, flow scale, performance mode), memory and the indoor-map build settings.
 
-**Compress idle memory** (Performance › Memory): when memory runs low, memory nothing is using (the game's helper programs, DS Forever's own, and the game's idle memory at character select or when memory is nearly out) is compressed in the Thor's swap, so Android is less likely to close the game. It never reads or changes what is in the game's memory. On by default on the 8 GB Thors; a change applies from the next game start.
+**Compress idle memory** (Performance › Memory): when memory runs low, memory nothing is using (the game's helper programs, DS Forever's own, and the game's idle memory at character select or when memory is nearly out) is compressed in the Thor's swap, so Android is less likely to close the game. It never reads or changes what is in the game's memory. On by default on the 8 GB Thors; a change applies to the game from its next start.

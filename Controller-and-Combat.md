@@ -70,8 +70,8 @@ Pressing **B** in a fight hands **A / X / Y and the D-pad** back to their normal
 
 With **In fights** on **Top screen** ([Settings](Settings#home)), your controller bars slide up to the top screen when a fight starts. There they have the bottom bars' size, shape and L / R plates, and slide up together with them. **B** slides them back down to the bottom screen mid-fight.
 
-- **Cast bar in fights: Bottom screen** (the default): the cast bar and swing timer show in a strip across the top of the bottom screen.
-- **Cast bar in fights: Top screen**: the game's own casting bar shows on the top screen for the fight.
+- **Cast bar: Bottom screen** (the default): the cast bar and swing timer show in a strip across the top of the bottom screen.
+- **Cast bar: Top screen**: the game's own casting bar shows on the top screen for the fight.
 - In **Party mode** the HUD and the party rows move to the middle of the top screen, with the controller bars either side.
 
 ### Rooms during a fight

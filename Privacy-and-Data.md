@@ -61,7 +61,7 @@ Desktop also turns on two game settings on the PC's WoW Forever that the control
 
 ### Changing or removing it
 
-- **Change it:** **Change login** in the [Menu](Start-Screen-and-Menu#the-menu), **Settings → System → Battle.net login → Change**, or **Update login** on the bottom screen after a refused sign-in.
+- **Change it:** **Change login** in the [Menu](Start-Screen-and-Menu#the-menu), **Settings → General → Battle.net login → Change**, or **Update login** on the bottom screen after a refused sign-in.
 - **Remove it:** **Forget login** in the Menu, then **Tap again**.
 - **Stop automatic sign-in:** untick **Auto login** in the Menu.
 

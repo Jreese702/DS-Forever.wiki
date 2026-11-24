@@ -33,7 +33,7 @@ Desktop also installs and updates DS Forever's add-ons in the PC game. It asks f
 
 ## Stream settings
 
-Open them from the [Menu](Start-Screen-and-Menu#the-menu) on the waiting screen, or from **Settings → System → Streaming**.
+Open them from the [Menu](Start-Screen-and-Menu#the-menu) on the waiting screen, or from **Settings → Performance → Stream settings**.
 
 You can change the **resolution**, **frame rate**, **bit rate**, **codec** and **sound**. The bit rate goes up to **150 Mbps**; above 50 it says *Needs strong 5/6 GHz Wi-Fi*.
 

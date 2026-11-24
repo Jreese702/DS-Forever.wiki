@@ -180,7 +180,7 @@ Your game client is out of date. Start DS Forever with Wi-Fi on and accept the *
 
 ## Reporting a problem
 
-Press **Report issue** in the [Menu](Start-Screen-and-Menu#the-menu), or use **Settings → System → Problem report** in the game.
+Press **Report issue** in the [Menu](Start-Screen-and-Menu#the-menu), or use **Settings → General → Problem report** in the game.
 
 1. Describe what happened.
 2. Optionally press **Record 5 minutes**, then repeat the problem.
