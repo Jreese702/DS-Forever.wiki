@@ -96,7 +96,7 @@ A wheel of your own spells, on any button you like.
 
 ### Set it up
 
-1. **Fill it:** open **Controller → Spell radial**. Pick **Page 1 / 2 / 3**, choose a slice, **A — Choose** a spell. Spells only, eight slices a page.
+1. **Fill it:** open **Controller → Spell radial**. Pick **Page 1 / 2 / 3**, choose a slice, **A — Bind** a spell. Spells only, eight slices a page.
 
    ![The Controller room's Spell radial tab with Page 1 / 2 / 3, Flametongue Weapon on slice 1, and the help text "Put the Spell Radial command on a button (WoW Defaults: Change, Extra). Tap it to open the wheel; A casts."](images/radial-spell-tab.png)
 

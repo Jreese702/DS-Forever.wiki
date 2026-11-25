@@ -86,7 +86,7 @@ The start screen offers **Sign in with Blizzard's page**, where you sign in on B
 
 ### "Sign-in failed" with another reason
 
-After another refusal (not a wrong login, and not an account that can't play), the start screen shows *Sign-in failed: (the reason)* and under it *Try Battle.net sign-in: Blizzard's page (Menu)*. Nothing switches by itself: open the Menu, set **Battle.net sign-in** to **Blizzard's page**, and restart the game from the Menu.
+After another refusal with the saved login (not a wrong login, and not an account that can't play), the start screen shows *Sign-in failed: (the reason)* and under it *Try Battle.net sign-in: Blizzard's page (Menu)*. Nothing switches by itself: open the Menu, set **Battle.net sign-in** to **Blizzard's page**, and restart the game from the Menu.
 
 ### The game asks which account to use
 
