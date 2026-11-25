@@ -68,10 +68,11 @@ Pressing **B** in a fight hands **A / X / Y and the D-pad** back to their normal
 
 ### Top screen in fights
 
-With **In fights** on **Top screen** ([Settings](Settings#home)), your controller bars slide up to the top screen when a fight starts. There they have the bottom bars' size, shape and L / R plates, and slide up together with them. **B** slides them back down to the bottom screen mid-fight.
+With **Combat bars** on **Top screen** (the fight pencil on [Edit Home](Getting-Around#edit-home)'s In combat and Party mode tabs), your controller bars slide up to the top screen when a fight starts. There they have the bottom bars' size, shape and L / R plates (the plates and the ZL / ZR chips a quarter smaller since 1.0.41), and slide up together with them. **B** slides them back down to the bottom screen mid-fight.
 
 - **Cast bar: Bottom screen** (the default): the cast bar and swing timer show in a strip across the top of the bottom screen.
-- **Cast bar: Top screen**: the game's own casting bar shows on the top screen for the fight.
+- **Cast bar: Top screen**: DS Forever's own cast bar shows right above your HUD on the top screen for the fight, in the game's casting bar look with the spell's name under it, and the swing timer just above it (with **Swing timer** on). Casts out of a fight (Disenchant, opening, the Hearthstone) stay on the bottom screen.
+- The game's own casting bar doesn't come up in fights; it follows **Settings › Top screen › Game windows › Cast bar**.
 - In **Party mode** the HUD and the party rows move to the middle of the top screen, with the controller bars either side.
 
 ### Rooms during a fight
@@ -105,7 +106,7 @@ Your game controller bars, layer by layer. The **DS WoW toolbar** switch is its 
 
 1. Pick a layer: **ZL**, **ZR** or **ZL + ZR** (pick the lit one again for the plain layer). Holding a real trigger also shows that layer.
 2. Each layer has eight buttons: the four D-pad directions and A / B / X / Y. On the plain layer, A / B / X / Y are the game's own and can't be changed.
-3. On an empty button press **A — Choose**; on a filled one **A — Change** or **X — Move** (then **A — Place** or **Swap**, **B — Cancel**).
+3. Press **A — Bind** to put something on the button; on a filled one also **X — Move** (then **A — Place** or **Swap**, **B — Cancel**) and **Y — Bind hold** ([hold to cast](#hold-to-cast)). The button's pane shows two rows: **Press** (what it casts on this tab) and **Hold** (its hold spell).
 4. The chooser has five tabs: **Spells**, **General**, **Professions**, **Extra** and **Macros**. Spells, General, Professions and Macros are icon grids; the highlighted thing's name shows above the tabs. **Extra** folds into categories (open one with **A** or a tap): **Commands** (the game's commands such as targeting, Start Attack, Dismount and pet commands), **DS Forever** (**Spell Radial**, **Consumables Radial**, **Open Map**, **Open Chat**, **Home Bar**), **Controller** actions (Jump, Interact With Target, Auto Run, Walk / Run), **Mounts** and **Items**. **Macros** lists your own saved macros.
 5. **Clear this button** is at the foot of the list.
 
@@ -122,18 +123,30 @@ The spells your buttons cast **in a fight**. It starts **empty**: DS Forever nev
 ![The Controller room's In combat tab: the Combat controls and Start attack on cast switches, the layer plates, and D-pad Left chosen with Healing Wave "In combat" and Earthbind Totem "Otherwise", with X Move and A Change combat spell](images/controller-in-combat.png)
 
 1. Pick a layer and a button. **Any** button can take a fight spell here, including the plain A / X / Y.
-2. **A — Change combat spell** and choose a spell. For a plain A / X / Y it confirms, for example: *In a fight, A will cast Frostbolt instead of Jump. Out of combat it stays Jump.*
-3. The right page shows both: **In combat** and **Otherwise**.
+2. **A — Bind combat spell** and choose a spell. For a plain A / X / Y it confirms, for example: *In a fight, A will cast Frostbolt instead of Jump. Out of combat it stays Jump.*
+3. The button's **Press** row shows its In combat spell, and the controller marks the slot with swords.
 
 Three switches sit at the top:
 
 - **Combat controls** turns fight spells off: A / X / Y stay the game's own even in fights. Your choices are kept for when you switch it back on.
 - **Start attack on cast**: harmful spells on your controller also start your attack (the same setting as in [Settings → Home](Settings#home)).
-- **Show tap-to-cast**: keeps the tap-to-cast bar on Home in fights, with its In combat slots (the same setting as Settings' **Show in combat**).
+- **Show tap-to-cast**: keeps the tap-to-cast bar on Home in fights, with its In combat slots (the same as the In combat tab's bar in [Edit Home](Getting-Around#edit-home)).
 
 ### Party mode
 
-Party mode's controller, and its tap-to-cast slots: a party spell there casts on the party member you picked (on you with no pick). The **Bar in Party mode** chip shows or hides the bar while Party mode is on.
+Party mode's controller, and its tap-to-cast slots: a party spell there casts on the party member you picked (on you with no pick). The **Bar in Party mode** chip shows or hides the bar while Party mode is on (the same as the Party mode tab's bar in [Edit Home](Getting-Around#edit-home)).
+
+### Hold to cast
+
+A button can carry a second spell for a **hold**. Tap it for its spell; hold it past the hold time and its hold spell casts while you're still holding.
+
+- Pick a button and press **Y — Bind hold**, or in the Bind box **hold** the button to place a spell as its hold spell. **Clear** is in the hold chooser.
+- The hold time is **Settings › Controller › Hold time**: Short (0.3 s), Normal (0.4 s, the default) or Long (0.55 s).
+- Holds are kept separately for **Out of combat** and **In combat** (the one that fires is the tab the press uses), and go only on a button that already does something. Never on **B**, and not in Party mode or the wheels.
+- Home's buttons and the top bar show a corner badge with the hold spell's cooldown.
+- On a button with a hold spell, its tap spell casts when you let go; other buttons are unchanged.
+- DS Forever uses the controller's **Guide** button as its signal to the game. Once each game session, out of combat, it checks that the Guide button isn't bound in the game; until then, or if it is bound, the room says *Hold to cast isn't available yet*.
+- Not while streaming.
 
 ### The tap-to-cast bar
 
@@ -141,7 +154,7 @@ Each situation has its own row of slots: **Out of combat** (the bar's own), **In
 
 ### Spell radial
 
-Fill the [Spell Radial](Radials#spell-radial): **Page 1 / 2 / 3**, eight slices each, spells only. **A — Choose / Change**, **X — Move**, **Clear this slice**.
+Fill the [Spell Radial](Radials#spell-radial): **Page 1 / 2 / 3**, eight slices each, spells only. **A — Bind**, **X — Move**, **Clear this slice**.
 
 ![The Controller room's Spell radial tab: Page 1 / 2 / 3, a wheel preview with Flametongue Weapon on slice 1, and the help text "Put the Spell Radial command on a button (WoW Defaults: Change, Extra). Tap it to open the wheel; A casts."](images/radial-spell-tab.png)
 

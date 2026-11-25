@@ -35,6 +35,8 @@ It has three pages; it opens on the middle one (**Main Menu**):
 | **L / R** | Turn the page |
 | **D-pad Up** | The **Emotes** page: Dance, Point, Wave, Kneel, Train, Chicken, Angry, Cheer (**B** goes back) |
 | **D-pad Down** | Sit / Stand (the wheel stays open) |
+| **Select** (Minus / View / Share) | The **power** button, top left: *Close DS Forever?* **A** closes the game and DS Forever at once, in fights too; **B** goes back to the wheel. The game doesn't get its own clean exit, so for WoW to save its own settings use **Game Menu › Exit Game** instead. |
+| **X** | The **Edit** button, top right: opens [Edit Home](Getting-Around#edit-home) (from a room it goes Home first; not in fights) |
 | **B** | Close |
 
 Special slices:
@@ -98,7 +100,7 @@ A wheel of your own spells, on any button you like.
 
    ![The Controller room's Spell radial tab with Page 1 / 2 / 3, Flametongue Weapon on slice 1, and the help text "Put the Spell Radial command on a button (WoW Defaults: Change, Extra). Tap it to open the wheel; A casts."](images/radial-spell-tab.png)
 
-2. **Put it on a button:** open **Controller → Out of combat**, pick a button (for example ZR + Up), **A — Change**, go to the **Extra** tab and open its **DS Forever** category: **Spell Radial** is there.
+2. **Put it on a button:** open **Controller → Out of combat**, pick a button (for example ZR + Up), **A — Bind**, go to the **Extra** tab and open its **DS Forever** category: **Spell Radial** is there.
 
 ![The Controller room chooser on the Extra tab: under Commands, Spell Radial is the first row (highlighted), then Consumables Radial, Open Map, Open Chat, and Clear this button](images/radial-spell-assign.png)
 

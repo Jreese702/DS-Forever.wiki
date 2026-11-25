@@ -121,29 +121,27 @@ Inside buildings and dungeons, Home's map shows a **floor plan** instead of the 
 - The map **switches floor** as you take the stairs.
 - On the full-screen map, a column of **floor slabs** shows each storey (highest at the top) with a dot on yours. Tap a slab to stay on that floor; tap it again to go back to automatic. The slabs are on the full-screen map only; Home's small map shows the floor plan without them.
 - Until a building's map is ready, you see the **outdoor map** there, with *No indoor map here yet*.
-- **The capitals:** in Ironforge, the Undercity, Stormwind and Orgrimmar the indoor map shows the game's own indoor map art around you, over the city's painted map, with the built rooms on top. Ironforge and the Undercity show it wherever you are in the city, even where the game doesn't count you as indoors; out of Ironforge's gates and on the Ruins of Lordaeron you get the outdoor map.
+- **The capitals:** in Ironforge, the Undercity, Stormwind and Orgrimmar the indoor map shows the game's own indoor map art around you, set into the outdoor map around the city, with the built rooms on top; only gaps inside the city's own shape are dark. Zoomed out on the full-screen map the city's art still shows. Ironforge and the Undercity show it wherever you are in the city, even where the game doesn't count you as indoors; out of Ironforge's gates you get the outdoor map, and on the Ruins of Lordaeron the Ruins' own map, never the Undercity's.
 
 ### How they're built
 
 Indoor maps are made **on your Thor**, from your own game files, in the background. Nothing is downloaded.
 
 - **Nearest first:** buildings close to you are built first. Before your position is known, it starts with town buildings and inns, the smallest first, and leaves big dungeons for last.
-- **It gets out of your way.** It pauses:
-  - in fights,
-  - on loading screens,
-  - when the Thor is warm (or in battery saver),
-  - when memory is low (it waits 60 seconds and tries again).
+- **On the start screen:** they build while you wait there (the **Indoor maps (optional)** row shows the bar). **Play** stops the build at once; it never holds up the game.
+- **While the game runs** they don't build, unless you press **Build now** (Settings › Performance › Indoor maps › **During play**). Then they build only while you're idle: in the world, out of fights, not on a flight, standing still for 8 seconds, with enough free memory. A move, a fight, a loading screen or low memory pauses it (*Paused: moving*, *Paused: in a fight* …). **Stop**, or an app restart, ends it.
+- **It gets out of your way.** It also pauses when the Thor is warm (or in battery saver), and when memory is low (it waits 60 seconds and tries again).
 - **After you play:** minimize DS Forever or turn the screen off and they keep building until they're done. A quiet **Building indoor maps** notification shows the progress (for example *120/1853 ready*) and goes away when they're done, when DS Forever is back on screen or when a game starts. On Android 13 and newer it shows only if DS Forever may post notifications; the building goes on either way. **Settings → Performance → Indoor maps → Build in the background** Off stops it.
 - **It keeps its work.** Close the app mid-build and it picks up where it left off. Finished buildings are never rebuilt. The Thor stays awake while a building is made (never while the game runs).
 - **Game updates:** every unchanged building is back at once and only the changed ones are built again (*Updated for the new game build: N kept, M to rebuild*).
 - **It finishes.** Once every building is built or can't be mapped it says *Finished: N maps, M places can't be mapped*. A building that fails on 3 runs counts as can't be mapped; it's tried again after a game update or when DS Forever's map builder changes. **Dungeons and raids** build last and aren't counted (*+ dungeons building*).
-- Progress is on the top screen during setup: **Indoor maps (optional): n / total ready**, with *paused (…)* or *n to retry* when that applies.
+- Progress is on the start screen: **Indoor maps (optional): n / total ready**, with *paused (…)* or *n to retry* when that applies.
 
 ### How long it takes
 
 - **Each finished building appears on your map within about a minute.**
 - **The area around you always comes first**, so the places you're actually in get their maps early.
-- **The whole world (about 1,850 buildings) builds gradually over your first few play sessions.** On a fast PC the same work takes about 40 minutes, so on the Thor it takes noticeably longer. It's also spread across sessions, because it pauses in fights, on loading screens and when the Thor gets warm.
+- **The whole world (about 1,850 buildings) builds gradually over your first few play sessions.** On a fast PC the same work takes about 40 minutes, so on the Thor it takes noticeably longer. It's also spread across sessions, because it doesn't build while the game runs (unless you press **Build now**) and pauses when the Thor gets warm.
 - **You can play normally the whole time.**
 
 ### What to expect

@@ -100,7 +100,7 @@ On a fresh install, the top screen looks like this: the game folder isn't found 
 | **Battle.net login** | Saved, or not saved. |
 | **Game art** | DS Forever builds its pictures from your game files. Shows a percentage and what it's working on, then **ready**. Required. |
 | **Add-ons** | DS Forever's own add-ons: *installed*, or *installed with the first start*. After the art, the QuestieDB result joins this line. |
-| **Indoor maps (builds while playing)** | Built in the background. Shows *n / 1853 ready*, plus *n to retry* for buildings it will try again later. Never holds up the game. |
+| **Indoor maps (optional)** | Built on the Thor while you wait here and after you play, with a bar. Shows *n / 1853 ready*, plus *n to retry* for buildings it will try again later. **Play** stops it at once: it never holds up the game. |
 | **Client build** | Your game build, and whether it's up to date. |
 | **DS Forever** | Your app version and the update check. |
 | **Icons** | Every game icon, built in the background after the required art: *Icons: n / total (background)*, then **Icons: all icons ready**. Optional. |
@@ -175,7 +175,7 @@ As soon as the folder is found, the **game art builds by itself**. There's no bu
 
 - The top screen shows **Game art:** with a percentage, what it's working on (for example *the frames* or a zone name) and a progress bar. The bottom says **Preparing the game art: N%**.
 - There are seven required art steps: the interface kit, the controller pictures, the icons, the world maps, the map symbols, the NPC icons and the minimap. The chooser appears when all seven are ready.
-- **Indoor maps already start building now**, in the background. The top shows *Indoor maps (builds while playing): n / 1853 ready*.
+- **Indoor maps start building on this screen too**, in the background. The top shows *Indoor maps (optional): n / 1853 ready*.
 - The art only builds in full the first time, and again after a game update changes the files. Later starts just check quietly.
 
 ![Top screen while the art builds: game folder found, art at 5% ("the frames"), add-ons installed, indoor maps 0 / 1853, client build up to date](images/setup-top.png)
@@ -255,7 +255,7 @@ Some work carries on quietly after you start playing. You can play normally the 
 | What | Where you see it | Notes |
 |---|---|---|
 | **All icons** | Top screen: `Icons: n / total (background)`, then `Icons: all icons ready` | Every icon in the game, so nothing shows blank. About 51 MB. Resumes if interrupted. |
-| **Indoor maps** | Top screen: `Indoor maps (builds while playing): n / 1853 ready` | The area around you comes first, and each finished building reaches your map within about a minute. The whole world builds gradually over your first few play sessions. See [How long it takes](Map-and-Indoor-Maps#how-long-it-takes). |
+| **Indoor maps** | Top screen: `Indoor maps (optional): n / 1853 ready` | The area around you comes first, and each finished building reaches your map within about a minute. The whole world builds gradually over your first few play sessions. See [How long it takes](Map-and-Indoor-Maps#how-long-it-takes). |
 
 Until a building's indoor map is ready, the map simply shows the outdoor map there.
 

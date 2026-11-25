@@ -17,6 +17,10 @@ When setup is finished, DS Forever opens on the chooser on the bottom screen.
 
 Local and Streaming appear only when the required setup steps are done.
 
+After **Local**, DS Forever's swirl loading screen covers both screens, with the launch steps and a progress bar, until the game shows its first real picture; then the bottom screen keeps its own smaller swirl until Home is ready.
+
+While you wait here, the [indoor maps](Map-and-Indoor-Maps#how-theyre-built) build (the **Indoor maps (optional)** row shows the bar); Play stops the build at once.
+
 Use the **D-pad** and **A**, or touch.
 
 ---
@@ -46,6 +50,7 @@ Press **Back** or **B** to return to the chooser.
 | **Auto login** | Tick to let the game sign in by itself with your saved login. |
 | **Change login** | Save a new Battle.net login. With the game running and Auto login on, the game restarts and signs in with it; while the game downloads it asks first. |
 | **Forget login** | Removes the saved login. Press it, then **Tap again** to confirm. |
+| **Battle.net sign-in** | **Saved login** or **Blizzard's page** (sign in on Blizzard's own page on the bottom screen). The same setting as Settings › General; the Menu stays open. While the running game signed in the other way, the start screen says *Restart game (Menu) to use ...*. |
 | **Report issue** | Sends a problem report. See [Reporting a problem](Troubleshooting#reporting-a-problem). |
 | **ABXY** and **Glyphs** | Your controller's button layout and button pictures. The picture beside them shows the result. |
 
@@ -58,7 +63,7 @@ The waiting screen shows while the game starts. Its Menu has the same controls, 
 | **Stream settings** | Streaming only. See [Stream settings](Streaming#stream-settings). |
 | **Restart game** | Local only. Closes the game and starts it again. |
 | **Switch mode** | Moves between Local and Streaming. |
-| **Exit game** | Closes the game. |
+| **Exit game** | Closes the game and DS Forever on both screens at once (in about 2 seconds; while streaming, Desktop closes the PC's game). The game doesn't get its own clean exit, so WoW's own settings changed that session and other add-ons' saved settings can be lost; DS Forever's own add-on settings are kept. |
 
 ---
 

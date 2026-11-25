@@ -15,27 +15,17 @@ These are on the **Bottom screen** tab.
 
 | Setting | What it does |
 |---|---|
-| **Edit Home** | Opens Home's edit mode: move, hide and resize Home's parts. See [Edit Home](Getting-Around#edit-home). |
+| **Edit Home** | Opens Home's edit mode, with a tab each for Out of combat, In combat and Party mode: move, hide and resize Home's parts. See [Edit Home](Getting-Around#edit-home). |
 | **Controller on Home** | How Home shows your controller bars out of combat: Thin row or Diamonds. In combat the diamonds always take over. |
-| **In fights** | Grow: the controls grow when a fight starts. Same size: they switch at the same size. Top screen: they slide up to the top screen while the chat and the map grow; the tap-to-cast bar stays, and **B** slides them back down mid-fight. Per character. |
-| **Cast bar** | A second line of **In fights**, with Top screen only. **Bottom screen** (the default): the cast bar and swing timer in a strip across the top of the bottom screen. **Top screen**: the game's own casting bar shows on the top screen for the fight (with the game's own swing timer off, the swing stays in the strip). Per character; also in Edit Home's fight bubble. |
 | **Swing timer** | Shows your swing timer on Home. |
-| **Focused quest** | Where Home shows the quest you focus: Above Chat or Above Minimap. Tap the card to fold it. |
 | **Start the attack when a spell is cast** | Harmful spells on your controller also start your attack. It creates no macros and changes nothing on your character. |
 | **DS WoW toolbar** | The plain D-pad opens the map, chat, the bar and the radial. Off: your own D-pad slots. See [Controller and Combat](Controller-and-Combat#the-ds-toolbar-the-plain-d-pad). |
 | **Spell rank badges** | A small "R3" chip on ranked spells. Off by default. |
 | **XP bar** | Shows or hides the XP bar under Home. |
 | **Clock band** | The badges under the clock, each on or off: Hearthstone, Class teleport, Free bag slots, Ammo and **Pet happiness** (while your pet is out; on by default). They are evenly spaced, and you can reorder them in [Edit Home](Getting-Around#edit-home). |
-| **Reset Home** | **Reset Home to Classic** (this character) or **Use this Home for all characters**. |
+| **Reset Home** | **Reset Home to Classic** (this character, all three Edit Home tabs) or **Use this Home for all characters**. |
 
-### Party list
-
-Party mode's party list on Home, per character (also on the list's pencil in [Edit Home](Getting-Around#edit-home), with a fight preview). Docked at the top or the bottom of a column, the list spans the whole bottom screen; at the bottom it stays in its column when the tap-to-cast bar is under one column.
-
-| Setting | What it does |
-|---|---|
-| **Grows** | When the list gets bigger: **Off**, **In fights** or **Whenever Party mode is on**. |
-| **Size in fights** | **Grow** (with the controller on the top screen it fills the freed space; on the bottom it grows) or **Same size**. Dimmed while Grows is Off. |
+**In fights** (now **Combat bars**), **Cast bar**, **Focused quest**, the **tap-to-cast bar** and the **Party list** (**Grows**, **Size in fights**) are no longer in Settings: since 1.0.41 they are each [Edit Home tab](Getting-Around#edit-home)'s own.
 
 ### Home module settings: Map
 
@@ -62,6 +52,7 @@ The map's **filters** are on the map itself; see [Map and Indoor Maps](Map-and-I
 |---|---|
 | **ABXY location** | Which way round your face buttons sit. |
 | **Button glyphs** | The button pictures and names DS Forever shows. Separate from ABXY location, for button mods. |
+| **Hold time** | How long you hold a button for its [hold spell](Controller-and-Combat#hold-to-cast): Short (0.3 s), Normal (0.4 s, the default) or Long (0.55 s). |
 
 ABXY location and Button glyphs are also in the [Menu](Start-Screen-and-Menu#the-menu) on the start screen.
 
@@ -142,7 +133,8 @@ Install or remove optional add-ons, downloaded only when you ask, on Wi-Fi.
 | **Language** | Automatic (the Thor's language), English, Español or Français. Menus only. |
 | **Reload game UI** | Reloads the game's interface (like `/reload`). Press **Reload**, then **Tap again** within 3 seconds to confirm. |
 | **Battle.net login** | **Change** or **Save** opens the login form. See [Privacy and Data](Privacy-and-Data#your-battlenet-login). |
-| **Game account** | For a Battle.net login with more than one game account. **Skip (Browser login)**: Browser login hands the game account you last used to the game, so the game can skip its account list (if the game shows the list anyway, or doesn't take that account, you pick in the list as before). **Ask each time**: the list always shows. The saved login always shows the list. |
+| **Battle.net sign-in** | **Saved login** (the default) or **Blizzard's page** (sign in on Blizzard's own page on the bottom screen; it was called Browser login). Also in the start screen's [Menu](Start-Screen-and-Menu#the-menu). Applies from the next game start; a **Restart the game** row shows while the game runs with the other one. |
+| **Game account** | For a Battle.net login with more than one game account. **Skip (Blizzard's page)**: Blizzard's page hands the game account you last used to the game, so the game can skip its account list (if the game shows the list anyway, or doesn't take that account, you pick in the list as before). **Ask each time**: the list always shows. The saved login always shows the list. |
 | **Graphics driver** | **Recommended** (the default) or **Test: Mesa 26.3.1**, a newer graphics driver to try. Listed on Thors with an Adreno 740 or 650 GPU; it applies from the next Play (a **Restart the game** row shows while the game runs with the other one). Reset settings puts Recommended back. |
 | **Problem report** | See [Reporting a problem](Troubleshooting#reporting-a-problem). |
 | **Lighter mode** | The remaining game art and indoor maps build only while the game is closed, leaving the game more memory. Off by default; always on for the 8 GB and 12 GB Thors. |
@@ -152,4 +144,8 @@ Install or remove optional add-ons, downloaded only when you ask, on Wi-Fi.
 
 > **Performance** tab: the frame limit, Lossless frame generation (your own Lossless.dll, multiplier, flow scale, performance mode), memory and the indoor-map build settings.
 
-**Compress idle memory** (Performance › Memory): when memory runs low, memory nothing is using (the game's helper programs, DS Forever's own, and the game's idle memory at character select or when memory is nearly out) is compressed in the Thor's swap, so Android is less likely to close the game. It never reads or changes what is in the game's memory. On by default on the 8 GB Thors; a change applies to the game from its next start.
+**Frame limit** (Performance): 60 by default since 1.0.41. If you never changed it (it was 40 since 1.0.8), it went to 60 at your first game start on 1.0.41; a value you picked yourself stays.
+
+**Compress idle memory** (Performance › Memory): when memory runs low, memory nothing is using (the game's helper programs and DS Forever's own) is compressed in the Thor's swap, so Android is less likely to close the game. The game's own memory is not compressed (since 1.0.41, on every Thor), and it never reads or changes what is in the game's memory. On by default on the 8 GB Thors; a change applies to the game from its next start.
+
+**Indoor maps › During play** (Performance): **Build now** builds indoor maps beside the running game, only while you're idle (in the world, out of fights, not on a flight, standing still, with enough free memory); a move or a fight pauses it. **Stop**, or an app restart, ends it. See [Map and Indoor Maps](Map-and-Indoor-Maps#how-theyre-built).

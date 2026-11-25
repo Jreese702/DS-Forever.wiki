@@ -4,6 +4,19 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.41
+
+- **Edit Home tabs:** **Out of combat**, **In combat** and **Party mode**, each its own layout (chat side and width, quest card, tap-to-cast bar, party list, clock badges); the fight tabs' pencil has **Combat bars**, **Cast bar** and **Swing timer**, and the bar's **Slots** can **Grow**. Settings › Bottom screen's In fights, Focused quest, Tap-to-cast bar and Party list moved into these tabs; the bar's S / M / L sizes are gone.
+- **Hold to cast:** a second spell on a button for a hold (**Y Bind hold** in the Controller room; **Settings › Controller › Hold time**), separate for Out of combat and In combat, never on B, not while streaming. The Controller room's buttons read **X Move**, **Y Bind hold** and **A Bind**, and a button's pane shows **Press** and **Hold**.
+- **Top-screen fights:** with **Cast bar: Top screen**, DS Forever's own cast bar and swing timer sit right above your HUD; the game's casting bar no longer comes up in fights. The top screen's L / R plates and ZL / ZR chips are a quarter smaller.
+- **Exit game** (start screen Menu) and the pause wheel's power button (now top left on **Select**, in fights too) close DS Forever at once; WoW's own settings from that session can be lost, so use **Game Menu › Exit Game** to keep them. A new **Edit** button on the pause wheel (**X**) opens Edit Home.
+- **Battle.net sign-in** (Saved login / Blizzard's page, was Browser login) is on the start screen's Menu too, and other sign-in refusals suggest trying it.
+- **60 fps by default:** the frame limit goes from 40 to 60 if you never changed it; Home's animations redraw at about 30 a second while you move or fight; lighter add-ons and log in fights; Compress idle memory no longer compresses the game's own memory.
+- **Launch loading screen:** our swirl across both screens from Play until the game shows, painted pictures that stay painted.
+- **Indoor maps** build on the start screen (Play stops them at once), and **Build now** (Settings › Performance) builds while you're idle in game. The capitals' indoor art blends into the outdoor map, with no painted city map under it; the Ruins of Lordaeron get their own map.
+- **Also:** Beast Training no longer pins a trainer where you stand; an old Home is freed from memory when the bottom screen is set up again.
+- **Desktop 0.2.50:** carries the 1.0.41 add-ons.
+
 ## 1.0.40
 
 - **Indoor maps finish:** *Finished: N maps, M places can't be mapped* once every building is built or can't be mapped (3 failed runs count as can't be mapped; dungeons and raids build last, out of the count). After a game update, unchanged buildings are back at once and only changed ones are rebuilt.

@@ -31,9 +31,9 @@ The companion takes clutter **off** the top screen. By default, the game's own m
 
 | Part | What it is |
 |---|---|
-| **Controller bars** (top) | Your controller bars, as a **thin row** or as **diamonds** (see [Settings](Settings#home)). In a fight they grow into the diamonds, stay the same size, or slide up to the top screen (**In fights** in [Settings](Settings#home)). Tap them to see the controller full screen. |
+| **Controller bars** (top) | Your controller bars, as a **thin row** or as **diamonds** (see [Settings](Settings#home)). In a fight they grow into the diamonds, stay the same size, or slide up to the top screen (**Combat bars** on [Edit Home](#edit-home)'s In combat and Party mode tabs). Tap them to see the controller full screen. |
 | **Clock and battery** | Top centre, with its extras under it (Hearthstone, class teleport, bag slots, ammo, pet happiness), evenly spaced. During a cast they get smaller and move clear of the cast's name. |
-| **Focused quest** | The quest you focus, with its objectives. Tap it to fold it to one line; tap again to unfold. It sits above the minimap or above chat (your choice in Settings). |
+| **Focused quest** | The quest you focus, with its objectives. Tap it to fold it to one line; tap again to unfold. It sits above the minimap or above chat (your choice in [Edit Home](#edit-home)). |
 | **Chat panel** | The latest chat. Tap it to open the [Chat](Chat) room. |
 | **Small map** | Your surroundings, tracked quests, NPCs you've seen and the quest arrow. Tap it for the full-screen map. **+ / −** zoom it. See [Map and Indoor Maps](Map-and-Indoor-Maps). |
 | **Buffs and debuffs** | On the map's edge. Tap them to open the list; out of combat you can **Remove** a buff from there. |
@@ -41,17 +41,20 @@ The companion takes clutter **off** the top screen. By default, the game's own m
 
 ### Edit Home
 
-Hold the chat or the map, press **Y** on the Home disc, or pick **Settings › Bottom screen › Edit Home**. Home's parts wiggle like apps.
+Hold the chat or the map, press **Y** on the Home disc, press **X** on the [pause wheel](Radials#pause-wheel), or pick **Settings › Bottom screen › Edit Home**. Home's parts wiggle like apps.
+
+**Tabs:** **Out of combat**, **In combat** and **Party mode** along the top (**LB / RB** or a tap). Each tab is its own layout: the chat's side and width, the quest card, the tap-to-cast bar, the party list and the clock's badges. Home shows Out of combat's at rest, In combat's when a fight takes over Home (**B** gives Out of combat's back) and Party mode's whenever Party mode is on. In combat is always shown in its fight look; Party mode has a **Fight** toggle. The DS toolbar's D-pad Left / Right follow the chat and map sides of the layout Home shows at rest.
 
 - **Move a part:** drag it, or put the gold cursor on it, press **A**, move it with the D-pad and press **A** again (**B** puts it back). **X** opens its options.
 - **Chat and map:** swap them, or move the line between them to change the width. The DS toolbar's Chat and Map follow a swap.
-- **Tap-to-cast bar:** above or under the chat or the map, across, or split. **Party mode's party list:** at the top or the bottom of either column. **Quest card:** on the map or above the chat.
+- **Tap-to-cast bar:** above or under the chat or the map, across, or split; one size (the old S / M / L are gone). On the fight tabs its **Slots** can **Grow** (8 slots filling the width; **Y** flips it) or stay the **Same size**. **Party mode's party list:** at the top or the bottom of either column. **Quest card:** on the map or above the chat.
 - **Room icons:** drag to reorder; **-** hides a room, **+** brings it back from a tray. Home and Settings always stay.
-- **Party list:** its pencil opens **Grows**, **Size in fights** and a **Preview** (Rest / Fight). See [Settings](Settings#party-list).
+- **Party list:** its pencil opens **Grows** (Off / In fights / Whenever Party mode is on) and **Size in fights** (Grow / Same size). Docked at the top or the bottom of a column, the list spans the whole bottom screen.
+- **Fight pencil** (In combat and Party mode tabs): **Combat bars** (Top screen / Bottom screen / No grow), **Cast bar** (Bottom screen / Top screen, see [Top screen in fights](Controller-and-Combat#top-screen-in-fights)) and **Swing timer**, for that tab.
 - **Top bar:** its pencils open its settings; the clock's extras hide (**-**), come back (**+**) and reorder like the room icons (**A** lifts one, **Left / Right** moves it, **A** drops it, **B** puts it back; or drag it); the Look chip flips Thin row / Diamonds; **Fight** previews its fight look. In a Top screen fight preview the fight pencil sits on the left end of the cast bar strip and stays put while its bubble is open. The L / R plates and the ZL / ZR chips hide while you edit.
 - **Done:** changes save as you go. Tap **Done** (or press **B** or **Start**) to finish; hold **Done** (or hold **B**) to undo the session's moves (the top bar's settings stay as you set them).
 
-Each character keeps its own Home. **Settings › Bottom screen › Reset Home** has **Reset Home to Classic** and **Use this Home for all characters**. You can't start editing in a fight, and a fight pauses an open edit.
+Each character keeps its own Home. **Settings › Bottom screen › Reset Home** has **Reset Home to Classic** and **Use this Home for all characters** (both cover all three tabs). You can't start editing in a fight, and a fight pauses an open edit.
 
 ---
 

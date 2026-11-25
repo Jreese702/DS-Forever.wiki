@@ -82,11 +82,15 @@ The same message appears for a wrong password and for Blizzard's **security chec
 
 ### "Sign-in refused (BLZ51914400)" or "Captcha timed out (325)"
 
-The start screen offers **Sign in with Blizzard's page**: Browser login, where you sign in on Blizzard's own page on the bottom screen (it takes a captcha by touch). It's opt-in and only offered after these refusals, also while the game downloads. Pressing it restarts the game; while the game downloads it asks first (**Wait** / **Restart anyway**).
+The start screen offers **Sign in with Blizzard's page**, where you sign in on Blizzard's own page on the bottom screen (it takes a captcha by touch). It's opt-in and only offered after these refusals, also while the game downloads. Pressing it restarts the game; while the game downloads it asks first (**Wait** / **Restart anyway**). You can also pick it yourself any time: **Battle.net sign-in: Blizzard's page** in the start screen's [Menu](Start-Screen-and-Menu#the-menu) or in Settings › General.
+
+### "Sign-in failed" with another reason
+
+After another refusal (not a wrong login, and not an account that can't play), the start screen shows *Sign-in failed: (the reason)* and under it *Try Battle.net sign-in: Blizzard's page (Menu)*. Nothing switches by itself: open the Menu, set **Battle.net sign-in** to **Blizzard's page**, and restart the game from the Menu.
 
 ### The game asks which account to use
 
-A Battle.net login with more than one game account (WoW1, WoW2…) shows the game's account list. With **Browser login** and **Settings › General › Game account: Skip (Browser login)**, DS Forever hands the game account you last used to the game, so it can skip the list. If the list shows anyway, or the game doesn't take that account, DS Forever stops handing it over and you pick in the list as before. The saved login, and **Ask each time**, always show the list.
+A Battle.net login with more than one game account (WoW1, WoW2…) shows the game's account list. With **Battle.net sign-in: Blizzard's page** and **Settings › General › Game account: Skip (Blizzard's page)**, DS Forever hands the game account you last used to the game, so it can skip the list. If the list shows anyway, or the game doesn't take that account, DS Forever stops handing it over and you pick in the list as before. The saved login, and **Ask each time**, always show the list.
 
 ### "The game didn't restart"
 
