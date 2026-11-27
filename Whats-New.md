@@ -4,6 +4,16 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.42
+
+- **Single screen mode:** a new **One screen** button on the pause wheel (below **Edit**, on **Y**) puts the game and DS Forever together on the top screen; **Two screens** goes back (not in a fight). D-pad Down or the bottom-right swirl raises the **DS menu**'s room row; rooms unfold into a wide stage, **B** folds them away, **L / R** change tabs and **ZL / ZR** change rooms. Home's map, quest card, party list and chat sit over the game in see-through docks and zoom open; the bottom-left corner button slides out the tap-to-cast bar. Windows fade, one type size throughout, no dim while looting.
+- **The rooms' tabs on top:** Character, Group Finder, Professions, Social, the Spellbook, Talents and Macros; **L / R** step them and stop at the ends.
+- **Hold to cast, rebuilt:** normal presses go to the game at once; the hold spell casts the moment the yellow-gold ring fills (Normal about 0.5 s), then takes over the main spell circle until its cast and global cooldown end. The hold badge shows low mana, out of range and not usable.
+- **Bind box:** **Select** switches between the controller and the tap-to-cast bar (**L / R** only change tabs), hold spells show as badges, and a hold placed with a long press asks **Keep / Undo**.
+- **Edit Home** previews the top screen on the In combat and Party mode tabs (controller bars, our cast bar, a full party), with bigger pencils. Party mode's own picks stay its own (**Keep my pick**).
+- **Fixes:** the bottom screen comes straight back after a minimize or sleep; a memory leak when the bottom screen was set up again; druid and other forms keep their own In combat bindings on every layer; Auction House Buy Now no longer stays grey. Smart Y sits you by a camp's fire (**Campfire Nearby**).
+- **Desktop 0.2.51:** carries the 1.0.42 add-ons.
+
 ## 1.0.41
 
 - **Edit Home tabs:** **Out of combat**, **In combat** and **Party mode**, each its own layout (chat side and width, quest card, tap-to-cast bar, party list, clock badges); the fight tabs' pencil has **Combat bars**, **Cast bar** and **Swing timer**, and the bar's **Slots** can **Grow**. Settings › Bottom screen's In fights, Focused quest, Tap-to-cast bar and Party list moved into these tabs; the bar's S / M / L sizes are gone.
