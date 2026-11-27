@@ -52,7 +52,7 @@ The map's **filters** are on the map itself; see [Map and Indoor Maps](Map-and-I
 |---|---|
 | **ABXY location** | Which way round your face buttons sit. |
 | **Button glyphs** | The button pictures and names DS Forever shows. Separate from ABXY location, for button mods. |
-| **Hold time** | How long you hold a button for its [hold spell](Controller-and-Combat#hold-to-cast): Short (0.3 s), Normal (0.4 s, the default) or Long (0.55 s). |
+| **Hold time** | How long you hold a button for its [hold spell](Controller-and-Combat#hold-to-cast): Short (about 0.3 s), Normal (about 0.5 s, the default) or Long (about 0.7 s). |
 
 ABXY location and Button glyphs are also in the [Menu](Start-Screen-and-Menu#the-menu) on the start screen.
 

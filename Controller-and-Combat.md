@@ -138,10 +138,10 @@ Party mode's controller, and its tap-to-cast slots: a party spell there casts on
 
 ### Hold to cast
 
-A button can carry a second spell for a **hold**. Tap it for its spell; hold it past the hold time and its hold spell casts while you're still holding.
+A button can carry a second spell for a **hold**. Tap it for its spell; hold it until the gold ring round the button fills and its hold spell casts right then. Let go before the ring is full and you get the tap spell.
 
 - Pick a button and press **Y — Bind hold**, or in the Bind box **hold** the button to place a spell as its hold spell. **Clear** is in the hold chooser.
-- The hold time is **Settings › Controller › Hold time**: Short (0.3 s), Normal (0.4 s, the default) or Long (0.55 s).
+- The hold time is **Settings › Controller › Hold time**: Short (about 0.3 s), Normal (about 0.5 s, the default) or Long (about 0.7 s).
 - Holds are kept separately for **Out of combat** and **In combat** (the one that fires is the tab the press uses), and go only on a button that already does something. Never on **B**, and not in Party mode or the wheels.
 - Home's buttons and the top bar show a corner badge with the hold spell's cooldown.
 - On a button with a hold spell, its tap spell casts when you let go; other buttons are unchanged.
