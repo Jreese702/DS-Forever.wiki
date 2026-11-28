@@ -4,6 +4,14 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.43
+
+- **Render size** (Settings › Performance): **1080p**, **900p** or **720p**, the size the game draws at; **720p by default**, also if you never picked one. Your own pick stays; a change applies from the next game start.
+- **Frame limit:** a new **30 fps** choice (30 / 40 / 60 / Off), and the limit now works with frame generation on. No more picture freeze every 15 seconds from the add-on's regular update; the game's ResampleQuality is no longer forced. These performance changes come from a pull request by RenaeTheRaven.
+- **Hold to cast:** the hold badge grows into the main spell circle when its spell casts, and back when the cast ends.
+- **Fixes:** the start-screen crash (out of memory with the game closed); chat clears at a logout, a character switch or a game restart; Home's bar stays shut while a game window (such as transmog) has the D-pad; the report box is empty after a send; the D-pad casts its In combat spells from the attack's start with X; a swap moves only the spells of the tab it is done on; debuffs on the right of the top screen's bars again; **Leave Group** in the Social room; the LB party picture shows only real D-pad shortcuts.
+- **Desktop 0.2.52:** carries the 1.0.43 add-ons.
+
 ## 1.0.42
 
 - **Single screen mode:** a new **One screen** button on the pause wheel (below **Edit**, on **Y**) puts the game and DS Forever together on the top screen; **Two screens** goes back (not in a fight). D-pad Down or the bottom-right swirl raises the **DS menu**'s room row; rooms unfold into a wide stage, **B** folds them away, **L / R** change tabs and **ZL / ZR** change rooms. Home's map, quest card, party list and chat sit over the game in see-through docks and zoom open; the bottom-left corner button slides out the tap-to-cast bar. Windows fade, one type size throughout, no dim while looting.

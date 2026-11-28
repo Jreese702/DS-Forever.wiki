@@ -142,9 +142,11 @@ Install or remove optional add-ons, downloaded only when you ask, on Wi-Fi.
 | **Stream settings** | See [Streaming](Streaming#stream-settings). |
 | **Status** | DS Forever's latest status message, or *Nothing to report*. |
 
-> **Performance** tab: the frame limit, Lossless frame generation (your own Lossless.dll, multiplier, flow scale, performance mode), memory and the indoor-map build settings.
+> **Performance** tab: the frame limit, the render size, Lossless frame generation (your own Lossless.dll, multiplier, flow scale, performance mode), memory and the indoor-map build settings.
 
-**Frame limit** (Performance): 60 by default since 1.0.41. If you never changed it (it was 40 since 1.0.8), it went to 60 at your first game start on 1.0.41; a value you picked yourself stays.
+**Frame limit** (Performance): 30, 40, 60 or Off (30 since 1.0.43); 60 by default since 1.0.41. If you never changed it (it was 40 since 1.0.8), it went to 60 at your first game start on 1.0.41; a value you picked yourself stays. Since 1.0.43 the limit also works with frame generation on; 30 with frame generation x2 gives an even 60 on the Thor's screen.
+
+**Render size** (Performance, below Frame limit, since 1.0.43): **1080p**, **900p** or **720p**, the size the game draws at; the Thor's screen scales it up. **720p** by default, also if you had never picked one before 1.0.43; a size you pick yourself stays. A change applies from the next game start. Reset settings goes back to 720p.
 
 **Compress idle memory** (Performance › Memory): when memory runs low, memory nothing is using (the game's helper programs and DS Forever's own) is compressed in the Thor's swap, so Android is less likely to close the game. The game's own memory is not compressed (since 1.0.41, on every Thor), and it never reads or changes what is in the game's memory. On by default on the 8 GB Thors; a change applies to the game from its next start.
 
