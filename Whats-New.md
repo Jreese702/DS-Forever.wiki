@@ -4,6 +4,18 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.44
+
+- **Add-on update notices** (Settings › Add-ons): a newer Polestar, Spoken or Manners shows on its card with an **Update** button; nothing downloads until you press it. An update you took is marked *not tested by DS Forever*, and **Go back** returns to the tested version. Based on a pull request by divinesitcom.
+- **Add-ons:** Polestar 0.4.3.1, Spoken 3.13.2 (Places and Readables replace Zones and Books; Bosses is new), Manners 1.12.6. Polestar moves on to the guide that fits you when a guide is finished; its floating head and Manners' welcome window no longer show on the top screen. The start screen's **Add-ons** row shows a download bar while add-ons download.
+- **Forever Loot Sparkles:** a new optional add-on, off until you press Install. It keeps a game setting (the loot sparkle) on until you switch it back, even after you remove it.
+- **Quest log full:** accepting a quest with a full log opens a screen to drop one (lowest level first): hold **A** for 1 second on a quest to abandon it, then the new quest is accepted.
+- **Breath bar** under the cast and swing bars, with the bottom screen's edges pulsing red below 25%.
+- **Cooldowns** on the ZL / ZR layers and the tap-to-cast bar (Rapid Fire's too); the tap-to-cast bar flashes gold on a cast and red when refused, shows the casting ring, and tints for mana, range and usable.
+- **Hold to cast:** the charge ring is back on both screens, also when you hold the same button again during its takeover; it fades as the badge grows.
+- **Fixes:** add-on files are saved fully before they go in, damaged add-ons are repaired at Play, and problem reports carry an add-on check; buffs show on the top screen right after login; druid and other forms show their own spells on Home's bar and the top bar in fights; every turn-in's gold "?" on Home's small map, and quest marks follow your log at once.
+- **Desktop 0.2.53:** carries the 1.0.44 add-ons; Manners from its own GitHub releases and Loot Sparkles when installed on the Thor, always the tested versions.
+
 ## 1.0.43
 
 - **Render size** (Settings › Performance): **1080p**, **900p** or **720p**, the size the game draws at; **720p by default**, also if you never picked one. Your own pick stays; a change applies from the next game start.

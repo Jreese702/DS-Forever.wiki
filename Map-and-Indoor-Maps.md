@@ -16,6 +16,7 @@ DS Forever has **two** maps:
 ### What it shows
 
 - **Your tracked quests** as numbered bubbles. Their **quest areas** (from QuestieDB) show as soft shapes: filled for the focused quest, outlined for the others. The game's own quest point stays the arrow's target.
+- **Quests ready to turn in** show a gold "?", tracked or not, on Home's small map too (since 1.0.44). Accepting or abandoning a quest updates the map at once.
 - **Quest givers** ("!") from QuestieDB. Quests far below your level show dimmed; quests too high for you and holiday quests are hidden; repeatable quests are blue.
 - **NPCs, with the game's own minimap icons**:
 

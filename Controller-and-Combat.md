@@ -140,6 +140,8 @@ Party mode's controller, and its tap-to-cast slots: a party spell there casts on
 
 A button can carry a second spell for a **hold**. Tap it for its spell; hold it until the gold ring round the button fills and its hold spell casts right then. Let go before the ring is full and you get the tap spell.
 
+The charge ring fills round the badge's corner, on Home and on the top bar, also when you hold the same button again while its last hold spell still has the main spell circle. When the hold spell casts, the badge grows into the circle and the ring fades as it grows; the gold casting ring takes over.
+
 - Pick a button and press **Y — Bind hold**, or in the Bind box **hold** the button to place a spell as its hold spell. **Clear** is in the hold chooser.
 - The hold time is **Settings › Controller › Hold time**: Short (about 0.3 s), Normal (about 0.5 s, the default) or Long (about 0.7 s).
 - Holds are kept separately for **Out of combat** and **In combat** (the one that fires is the tab the press uses), and go only on a button that already does something. Never on **B**, and not in Party mode or the wheels.
@@ -151,6 +153,14 @@ A button can carry a second spell for a **hold**. Tap it for its spell; hold it 
 ### The tap-to-cast bar
 
 Each situation has its own row of slots: **Out of combat** (the bar's own), **In combat** and **Party mode**. An empty In combat or Party mode slot is blank, like an empty Out of combat slot; a press on it still uses the slot it falls back to. A slot takes a spell, an item, a mount, a command or one of your macros.
+
+What the slots show (since 1.0.44):
+
+- **Cooldowns**, with the seconds left, in fights too (a spell you only use in fights, such as Rapid Fire, included).
+- A **gold flash** when a tapped spell goes off, a **red flash** when the game refuses it, and the gold **casting ring** while it casts.
+- **Tints:** blue for not enough mana (or power), red for out of range, grey for not usable.
+
+The ZL / ZR layers of Home's controller and the top bar show their spells' cooldowns too.
 
 ### Spell radial
 

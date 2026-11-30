@@ -123,6 +123,12 @@ Install or remove optional add-ons, downloaded only when you ask, on Wi-Fi.
 | **Spoken** | AI voiceover for quests, NPCs, lore and books, with its voice packs. |
 | **Polestar** | A Quest tracking choice. Its window is hidden on the top screen by default (Settings › Top screen › Navigation). |
 | **QuestTrail** | A Quest tracking choice. |
+| **Manners** | With Smart Y on, Y buffs back whoever buffed you and nearby players missing your buff. Its one-time welcome window is closed for you. |
+| **Loot Sparkles** | Forever Loot Sparkles (since 1.0.44): keeps the loot sparkle on quest items, even after a graphics preset turns it off. Off until you press **Install**. It turns on a game setting (the loot sparkle) that **stays on after you remove it**; to switch it back, untick it in the game's AddOns options and restart, or type `/console outlineModeShowLootEffectWhenDisabled 0`. Its card says so too. |
+
+**Newer versions** (since 1.0.44): DS Forever ships each add-on at a version it tested, and checks GitHub (at most every 6 hours) for newer releases of the ones you installed. A newer one shows on its card, for example *A newer version is out: Polestar 0.4.4 (you have 0.4.3.1)*, with **Update** and its size. Nothing downloads until you press **Update**; it goes in at the next game start, after the same checks as an install, and the add-on stays in use while it waits. An update you took is marked *not tested by DS Forever*; **Go back** (beside *Tested version …*) returns to the tested version at the next start. Desktop always installs the tested versions on the PC.
+
+**Installs are checked:** before an add-on goes in, DS Forever checks that it is complete and still works with DS Forever's own add-ons, and holds it back if not. Every file is saved fully and read back; a cut file rolls the install back. While add-ons download, the start screen's **Add-ons** row shows a bar.
 
 ---
 

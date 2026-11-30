@@ -99,7 +99,7 @@ On a fresh install, the top screen looks like this: the game folder isn't found 
 | **Game folder** | Found (with its path), not found, or *needs file access*. |
 | **Battle.net login** | Saved, or not saved. |
 | **Game art** | DS Forever builds its pictures from your game files. Shows a percentage and what it's working on, then **ready**. Required. |
-| **Add-ons** | DS Forever's own add-ons: *installed*, or *installed with the first start*. After the art, the QuestieDB result joins this line. |
+| **Add-ons** | DS Forever's own add-ons: *installed*, or *installed with the first start*. After the art, the QuestieDB result joins this line. While add-ons from Settings › Add-ons are still downloading, it shows a bar instead (for example *Add-ons: downloading Polestar 0.4.3.1: 42 of 95 MB*); **Play** never waits for them. |
 | **Indoor maps (optional)** | Built on the Thor while you wait here and after you play, with a bar. Shows *n / 1853 ready*, plus *n to retry* for buildings it will try again later. **Play** stops it at once: it never holds up the game. |
 | **Client build** | Your game build, and whether it's up to date. |
 | **DS Forever** | Your app version and the update check. |

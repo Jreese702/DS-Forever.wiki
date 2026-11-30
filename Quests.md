@@ -54,6 +54,14 @@ Scroll down for more when a fade and arrow show at the bottom.
 
 In the menu, **Up / Down** move, **A** picks and **B** closes.
 
+### Quest log full
+
+When you accept a quest and your log is full, a screen opens over the quest offer (since 1.0.44): the quest you're taking on the left, and on the right every quest you can drop, grey and lowest level first, each with its level, zone and next objective.
+
+- **Hold A for 1 second** on a quest to abandon it (the row fills as you hold, like Make Space's delete). A short press only selects it and shows *Hold A to abandon*. On touch, hold a finger on the row, or on **Hold to abandon**, for 1 second.
+- Then the new quest is accepted. If the quest giver's window closed meanwhile, the screen says to talk to them again.
+- **B** closes the screen without declining the offer. Not in a fight.
+
 ---
 
 ## Touch
