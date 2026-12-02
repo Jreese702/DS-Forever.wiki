@@ -60,6 +60,8 @@ On the full-screen map:
 
 **Touch:** drag to pan, pinch to zoom, **+ / −** for manual zoom, **double-tap** to go back to automatic zoom (or show the whole zone), tap a quest to select and focus it.
 
+**Custom pin** (since 1.0.45): on Home's map or in the Map room, **A** on an empty spot (or a long press there) sets a gold pin and focuses it; **A** on the pin clears it. It shows in the tracker under Polestar's row with its zone and distance (**A** focus / unfocus, **X** clear), the route and the top screen's compass lead to it while it is focused, and it clears itself when you get within 10 yards. One pin per character; a new one replaces it. Nothing is placed in the game.
+
 ![Home's small map in Goldshire with the focused quest card, buffs, NPC icons (mailbox, anvil, trainers, vendors) and the gold quest arrow on the bottom-left edge](images/map-rim-arrow.png)
 
 ### Filters

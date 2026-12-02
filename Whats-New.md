@@ -4,6 +4,18 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.45
+
+- **Custom map pin:** press **A** on an empty spot of Home's map or the Map room (or hold your finger there) to set and focus a gold pin. It shows in the tracker with its zone and distance, the route and the top screen's compass lead to it, **X** clears it, and it clears itself when you arrive.
+- **Single screen mode, redesigned:** the tap-to-cast bar as two round clusters in the bottom corners, a swirl button at the bottom centre for the DS menu, the party rows parted around it, and the top bar fading while a menu is open. A **layout editor** (**Edit** on the pause wheel in single screen mode) gives a **Home** and a **Combat** layout you size, move, hide and set the text size of by hand.
+- **Retroid Pocket Duo and other Adreno 7xx handhelds:** the phone's own graphics driver, 30 fps once, a **540p** render size, the **Test: Mesa 26.3.1** driver as an opt-in, and the controller on the bottom screen from the start.
+- **Exit saves first:** Exit game and the power button's Close use the game's own Exit Game so add-ons save their progress (30 seconds at most); cancelling the game's countdown keeps you in.
+- **Smart Y:** Call Pet and Revive Pet rows for hunters (Call Pet first after a login, Revive Pet only once the game says your pet is dead; Party mode's pet tile too), and a settable **% missing** on Food and Water. **Hunter pet buffs** in the party list (Settings › Bottom screen › Home).
+- **Casting:** the top screen's buttons glow while their spell casts (instants and macros too), the tap-to-cast bar wears a steady gold outline and can go full width on the top half, Home's buttons glow, a thinner charge ring, and spell radials show their chosen icon instead of a book. **L / R** step the spell chooser's tabs while binding.
+- **Add-ons:** Manners 1.15.6; Spoken stays on 3.13.2. An **Open** button on Polestar's card. Polestar starts the next guide at a level up, every card says what to do in one line, looking back keeps the row (**A** returns), and its progress is put back after a game that closed without a logout.
+- **Fixes:** buffs and rooms refresh every 15 seconds again (broken since 1.0.43); a quest you focus stays focused, untracking unfocuses, an abandoned quest's row burns away; Send Mail keeps typed text, accented letters on a held key, name suggestions in To; the Bags cursor no longer jumps back; pairing again with a known PC works; Edit Home keeps an empty box where the controller bar was.
+- **Desktop 0.2.54:** the pairing fix and the 1.0.45 add-ons.
+
 ## 1.0.44
 
 - **Add-on update notices** (Settings › Add-ons): a newer Polestar, Spoken or Manners shows on its card with an **Update** button; nothing downloads until you press it. An update you took is marked *not tested by DS Forever*, and **Go back** returns to the tested version. Based on a pull request by divinesitcom.

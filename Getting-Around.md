@@ -54,6 +54,8 @@ Hold the chat or the map, press **Y** on the Home disc, press **X** on the [paus
 - **Top bar:** its pencils open its settings; the clock's extras hide (**-**), come back (**+**) and reorder like the room icons (**A** lifts one, **Left / Right** moves it, **A** drops it, **B** puts it back; or drag it); the Look chip flips Thin row / Diamonds; **Fight** previews its fight look. In a Top screen fight preview the fight pencil sits on the left end of the cast bar strip and stays put while its bubble is open. The L / R plates and the ZL / ZR chips hide while you edit.
 - **Done:** changes save as you go. Tap **Done** (or press **B** or **Start**) to finish; hold **Done** (or hold **B**) to undo the session's moves (the top bar's settings stay as you set them).
 
+**In single screen mode** (since 1.0.45) **Edit** opens the single screen layout editor instead: a **Home** layout (out of combat) and a **Combat** layout, each set by hand. **L / R** switch layouts; the D-pad picks a piece (map, quest card, chat, party list, tap-to-cast bar, corner buttons, hint plate, breath bar, DS menu, top bar); **A** lifts it and the D-pad nudges it; the sticks or **LT / RT** size it, **L3 / R3** its text, **X** hides it, **Y** snaps to the grid. By touch: drag, the corner handles, or pinch. **Start** saves, **B** cancels, and Reset goes back to the default layout. One layout for the whole device.
+
 Each character keeps its own Home. **Settings › Bottom screen › Reset Home** has **Reset Home to Classic** and **Use this Home for all characters** (both cover all three tabs). You can't start editing in a fight, and a fight pauses an open edit.
 
 ---

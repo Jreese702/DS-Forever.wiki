@@ -22,6 +22,7 @@ These are on the **Bottom screen** tab.
 | **DS WoW toolbar** | The plain D-pad opens the map, chat, the bar and the radial. Off: your own D-pad slots. See [Controller and Combat](Controller-and-Combat#the-ds-toolbar-the-plain-d-pad). |
 | **Spell rank badges** | A small "R3" chip on ranked spells. Off by default. |
 | **XP bar** | Shows or hides the XP bar under Home. |
+| **Hunter pet buffs** | A hunter with a pet out sees their buffs in the party list, between them and the pet (the small map then shows no buff row). On by default (since 1.0.45). |
 | **Clock band** | The badges under the clock, each on or off: Hearthstone, Class teleport, Free bag slots, Ammo and **Pet happiness** (while your pet is out; on by default). They are evenly spaced, and you can reorder them in [Edit Home](Getting-Around#edit-home). |
 | **Reset Home** | **Reset Home to Classic** (this character, all three Edit Home tabs) or **Use this Home for all characters**. |
 
@@ -141,7 +142,7 @@ Install or remove optional add-ons, downloaded only when you ask, on Wi-Fi.
 | **Battle.net login** | **Change** or **Save** opens the login form. See [Privacy and Data](Privacy-and-Data#your-battlenet-login). |
 | **Battle.net sign-in** | **Saved login** (the default) or **Blizzard's page** (sign in on Blizzard's own page on the bottom screen; it was called Browser login). Also in the start screen's [Menu](Start-Screen-and-Menu#the-menu). Applies from the next game start; a **Restart the game** row shows while the game runs with the other one. |
 | **Game account** | For a Battle.net login with more than one game account. **Skip (Blizzard's page)**: Blizzard's page hands the game account you last used to the game, so the game can skip its account list (if the game shows the list anyway, or doesn't take that account, you pick in the list as before). **Ask each time**: the list always shows. The saved login always shows the list. |
-| **Graphics driver** | **Recommended** (the default) or **Test: Mesa 26.3.1**, a newer graphics driver to try. Listed on Thors with an Adreno 740 or 650 GPU; it applies from the next Play (a **Restart the game** row shows while the game runs with the other one). Reset settings puts Recommended back. |
+| **Graphics driver** | **Recommended** (the default) or **Test: Mesa 26.3.1**, a newer graphics driver to try. Listed on Thors with an Adreno 740 or 650 GPU, and since 1.0.45 on other Adreno 7xx handhelds such as the Retroid Pocket Duo, marked *Test may not start* (they use the phone's own driver by default); it applies from the next Play (a **Restart the game** row shows while the game runs with the other one). Reset settings puts Recommended back. |
 | **Problem report** | See [Reporting a problem](Troubleshooting#reporting-a-problem). |
 | **Lighter mode** | The remaining game art and indoor maps build only while the game is closed, leaving the game more memory. Off by default; always on for the 8 GB and 12 GB Thors. |
 | **Low-memory graphics** | Smaller game textures, so Android doesn't close the game for memory. On by default for the 8 GB and 12 GB Thors (and with Lighter mode); takes effect from the next game start. |
@@ -152,7 +153,7 @@ Install or remove optional add-ons, downloaded only when you ask, on Wi-Fi.
 
 **Frame limit** (Performance): 30, 40, 60 or Off (30 since 1.0.43); 60 by default since 1.0.41. If you never changed it (it was 40 since 1.0.8), it went to 60 at your first game start on 1.0.41; a value you picked yourself stays. Since 1.0.43 the limit also works with frame generation on; 30 with frame generation x2 gives an even 60 on the Thor's screen.
 
-**Render size** (Performance, below Frame limit, since 1.0.43): **1080p**, **900p** or **720p**, the size the game draws at; the Thor's screen scales it up. **720p** by default, also if you had never picked one before 1.0.43; a size you pick yourself stays. A change applies from the next game start. Reset settings goes back to 720p.
+**Render size** (Performance, below Frame limit, since 1.0.43): **1080p**, **900p** or **720p**, the size the game draws at; the Thor's screen scales it up. **720p** by default, also if you had never picked one before 1.0.43; a size you pick yourself stays. A change applies from the next game start. Reset settings goes back to 720p. Since 1.0.45, on Adreno 7xx handhelds other than the Thor (such as the Retroid Pocket Duo) a **540p** step is offered too, and the frame limit goes to 30 once at the first game start there (a limit you set yourself stays).
 
 **Compress idle memory** (Performance › Memory): when memory runs low, memory nothing is using (the game's helper programs and DS Forever's own) is compressed in the Thor's swap, so Android is less likely to close the game. The game's own memory is not compressed (since 1.0.41, on every Thor), and it never reads or changes what is in the game's memory. On by default on the 8 GB Thors; a change applies to the game from its next start.
 
