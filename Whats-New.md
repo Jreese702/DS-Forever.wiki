@@ -4,6 +4,18 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.46
+
+- **Retroid Pocket Duo, no more closes in big cities:** the game's memory pageout now really runs (it never ran before, on any device), DS Forever keeps its place as the top app while you play, and a black anchor on the bottom screen keeps Android's launcher from restarting there. A **Graphics driver** button in the start screen's Menu, a hint after two low-memory closes, and **DD-Turnip 1.1.0** as an opt-in driver on Adreno 7xx. Single screen mode on the Duo warns once that apps opened on the bottom screen can get the game closed in cities.
+- **Smart Graphics** (the optional Forever Smart Graphics add-on, not installed by default): its card in Settings › Add-ons always shows, with **Install**. Once installed, a tile in Settings › Performance: **On / Off** and six measured steps from **Performance** to **Native** (never under 100% render scale); one row on the Thor, **Open world** and **City** on the Duo. The switch answers at once and **Off** puts the render scale back. With its smart mode on, only DS Forever's frame limit steps aside for that game start; your render size is never touched and low-memory graphics always applies.
+- **Graphics before Play:** a **Graphics** button in the start screen's Menu opens Frame limit, Render size, Low-memory graphics and (with Smart Graphics installed) Smart graphics On / Off, from the next game start.
+- **Home:** a **damage meter** (the group's damage and healing after a fight; the fight's length and your place during it), Edit Home's **+** and trash can for modules, and **Buffs** as a movable module (a column's foot, the chat's top, or a line under your row in the party list; it replaces Hunter pet buffs). The quest card cycles full / one line / name only, route lines run on under the band and card, and the way back to your body is drawn in Polestar's look with red chevrons.
+- **Single screen mode, round 2:** one cluster of four square tap-to-cast slots (swipe or the page tab for 5-8), the chat bottom left, bigger named room buttons, **D-pad Left / Right** chat and map sheets, and the menu in one motion.
+- **Controller:** the pause wheel opens the game's own Collections, Clock and Minimap Settings; a **Mounts** tab in the binding chooser; the "Tap the game" plate only when needed.
+- **Add-ons:** Polestar 0.4.4.2 and Manners 1.15.14; Spoken stays on 3.13.2. Polestar hidden with its own Hide (no more target list flash), its Home row no longer blank on a hand-ticked step, and Spoken's big pack resumes instead of starting again.
+- **Fixes:** a quest you track yourself stays tracked (and pauses Polestar's focus); Open All and letters 41-50 at the mailbox after a big Auction House visit, **Y** opens the AH search; the corpse's Accept always shows; your own texture and resample picks win; no endless "Loading your character" after a closed game; the icon pack before Home's map art; the breath bar without the 0:00 flash; the last session's game logs kept for reports.
+- **Desktop 0.2.55:** the Thor's UI scale on the stream by resolution, and the 1.0.46 add-ons.
+
 ## 1.0.45
 
 - **Custom map pin:** press **A** on an empty spot of Home's map or the Map room (or hold your finger there) to set and focus a gold pin. It shows in the tracker with its zone and distance, the route and the top screen's compass lead to it, **X** clears it, and it clears itself when you arrive.

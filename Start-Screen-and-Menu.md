@@ -51,6 +51,8 @@ Press **Back** or **B** to return to the chooser.
 | **Change login** | Save a new Battle.net login. With the game running and Auto login on, the game restarts and signs in with it; while the game downloads it asks first. |
 | **Forget login** | Removes the saved login. Press it, then **Tap again** to confirm. |
 | **Battle.net sign-in** | **Saved login** or **Blizzard's page** (sign in on Blizzard's own page on the bottom screen). The same setting as Settings › General; the Menu stays open. While the running game signed in the other way, the start screen says *Restart game (Menu) to use ...*. |
+| **Graphics driver** | Since 1.0.46, on devices that offer a choice (Adreno 7xx, 740 or 650): each press steps to the next driver, the same setting as [Settings › General](Settings#system), from the next Play. After two low-memory closes in a row the start screen suggests it. |
+| **Graphics** | Since 1.0.46, before Play (the second row: Forget login, Report issue, Graphics; not on the waiting screen): opens **Frame limit**, **Render size**, **Low-memory graphics** and, while the Smart Graphics add-on is installed, **Smart graphics** On / Off. Each press steps to the next value, from the next game start; the same settings as in [Settings](Settings#system) › Performance. **B** goes back to the Menu. |
 | **Report issue** | Sends a problem report. See [Reporting a problem](Troubleshooting#reporting-a-problem). |
 | **ABXY** and **Glyphs** | Your controller's button layout and button pictures. The picture beside them shows the result. |
 
