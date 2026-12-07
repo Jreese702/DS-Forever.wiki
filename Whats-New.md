@@ -4,6 +4,19 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.47
+
+- **Smoother play:** DS Forever's own background work runs at a lower priority and less often while you play, its screens no longer redraw on nearly every frame, and the add-ons do less every frame (snapshots spread over frames, the zone change in steps, a lighter first frame of a fight).
+- **Use recommended settings:** one button in the start screen's **Graphics** (Menu) and in **Settings › Performance**: Frame limit 30 (kept on with Smart Graphics), Render size 720p, Low-memory graphics on and the game's resample to FidelityFX; with Smart Graphics, smart mode on at a 30 fps step; with your own Lossless, frame generation 2x with performance mode. **Undo** puts every value back.
+- **No more stuck rooms** (quests, quest givers, the Hub and others no longer stop updating for minutes), and **the quest path back**: DS Forever follows Polestar's guidance again, so the walking route shows on the maps.
+- **Controller:** **Cooldown numbers** on the tap-to-cast bar and the controller bar, both screens (Settings › Controller › Buttons, off by default); with a hold set on **A**, jump fires on the press. With the controller on top, the app draws the top screen's **Wings** too, so both halves slide as one (**Top bar drawn by**: App or Game add-on); they show on the first fight and no longer turn grey facing away in a still fight. On the tap-to-cast bar, tap the gold **+** on an empty slot to add a skill and hold a slot to move it (out of fights); its second tap places a sleeping bag or ground pick. Looting with the DS toolbar on keeps the toolbar on the D-pad.
+- **Home:** a **buffs and debuffs sheet** with every aura in an icon grid and the full tooltip under it (the D-pad moves its cursor); a long hold on any widget opens Edit Home with it lifted; the quest card in more places (above the map, a column's foot, above or under the party list), and its tap cycles name only / one line / all details again; Buffs on the map or off Home; the map no longer stays a bare grid.
+- **Sleep** (Settings › Performance): what a closed lid does. **Standard** (the default) logs out after 1 minute in a rested area or closes the game safely after 10 minutes elsewhere, never in a fight; also Off, Gentle, Strict and Custom.
+- **Sign-in and start:** **China (mainland)** as an opt-in region; **Sign out** of Blizzard's page so another account can sign in; a failed game-update check says so (**Try again** / **Play anyway**); a device on for 48 days or more is asked to restart.
+- **Add-ons:** Manners 1.15.21 and Forever Loot Sparkles 2.2.0; Spoken stays on 3.13.2.
+- **Fixes:** a **Sound path** setting (Standard, or the lighter Direct); the on-screen keyboard types letters with no US key; a held Shift stays held; MMO mouse side buttons reach the game; Config.wtf written whole or not at all; the game's log no longer grows without end.
+- **Desktop 0.2.56:** the 1.0.47 add-ons, so streaming matches the Thor's.
+
 ## 1.0.46
 
 - **Retroid Pocket Duo, no more closes in big cities:** the game's memory pageout now really runs (it never ran before, on any device), DS Forever keeps its place as the top app while you play, and a black anchor on the bottom screen keeps Android's launcher from restarting there. A **Graphics driver** button in the start screen's Menu, a hint after two low-memory closes, and **DD-Turnip 1.1.0** as an opt-in driver on Adreno 7xx. Single screen mode on the Duo warns once that apps opened on the bottom screen can get the game closed in cities.
