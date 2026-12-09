@@ -4,6 +4,17 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.49
+
+- **Dungeons in the Map room:** every dungeon with its bosses in order, wings, level range and entrances. The 26 Classic dungeons and raids show the game's own dungeon maps with boss pins and floor tabs (**LB / RB**), built from your game files while the game is closed. Forever's new dungeons use a floor plan drawn from their layout for now. The Map room opens on its own when you enter a dungeon.
+- **Quests room:** a **Questie** tab (with QuestieDB loaded: chains, completed quests by zone, quests available here, zone progress) and a **Journal** tab (with the DungeonJournal add-on: each dungeon's boss loot and quests). The Polestar tab keeps the current guide at the top (**Left**, then **Left / Right** to switch guides).
+- **Home:** a **Bags** widget (add it from Edit Home), bags as big as Home's face buttons; tap one to see its items.
+- **New rooms and wheel slices:** a **Collections** room (pets, random favorite, search), a **Legacy** room, and **Shop** on the pause wheel.
+- **Typing:** autocorrect on by default with its own Settings tile; missing spaces come back.
+- **Better:** Disenchant moves on to the next item and says "Getting ready" when pressed too early; Professions' category rail with favorites; a grey dot on quest items nothing in your log uses; hold-to-delete finishes cleanly; context wheels list what you can use first; long tooltips scroll with the right stick; the Map room's **Right** always reaches the quest list.
+- **Fixed:** the Macro room's **B** saves a changed line and our buttons cast the new text at once; a tap on the tap-to-cast bar casts exactly the set it shows, also when you start an attack before the fight begins; "Wait for the art" no longer shows when the art is done.
+- **Add-ons:** Manners 1.15.25; Spoken stays on 3.13.2. Desktop 0.2.56 unchanged.
+
 ## 1.0.47
 
 - **Smoother play:** DS Forever's own background work runs at a lower priority and less often while you play, its screens no longer redraw on nearly every frame, and the add-ons do less every frame (snapshots spread over frames, the zone change in steps, a lighter first frame of a fight).
