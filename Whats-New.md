@@ -4,6 +4,16 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.57
+
+- **In melee spells:** the Controller room's **In combat** tab has a third row, **In melee**. In a fight, a button with an In melee spell casts it in melee range and your normal spell when you're not; its gear sets a skill alert. Out of combat nothing swaps.
+- **B's Back:** choose **Hold** or **Double tap** per character. The charge ring runs all the way round before the hold fires, and B shows its own ring.
+- **Home:** a **Track Pad** widget (Edit Home, **+**): under the chat or the map, three sizes, tap-to-click and two click buttons.
+- **Map room:** your party's members in its list.
+- **Sign-in:** the keyboard no longer types "x" after a Backspace; Blizzard's agreement line stays across game restarts and points to the Battle.net app; a server refusal (309) says to try again later.
+- **Fixed:** an unlearned stance says why its Bind is grey; 12 GB and 16 GB Thors put the game's idle memory into compressed memory by default; Smart Graphics' "What's new" window no longer pops up (`/fsg whatsnew` shows it).
+- **Add-ons:** set 539; Polestar 0.4.5.2, Manners 1.15.26, Smart Graphics 1.1.1, LevelSmith 1.17.0; Spoken stays on 3.13.2. **Desktop 0.2.57:** clearer checkboxes, smoother pairing and virtual-screen resizing, and the 1.0.57 add-ons.
+
 ## 1.0.49
 
 - **Dungeons in the Map room:** every dungeon with its bosses in order, wings, level range and entrances. The 26 Classic dungeons and raids show the game's own dungeon maps with boss pins and floor tabs (**LB / RB**), built from your game files while the game is closed. Forever's new dungeons use a floor plan drawn from their layout for now. The Map room opens on its own when you enter a dungeon.
