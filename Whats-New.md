@@ -4,6 +4,23 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.63
+
+- **Rooms stay off the main screen:** touching a room on the bottom screen no longer brings the game's own window up on the top one. Professions can still show its window the first time after the update, until you press a button on the controller.
+- **Your button symbols on the top screen:** the bars, the shoulder buttons and the button over your target use the symbols you chose, with real PlayStation shapes, and A / B sit where your **ABXY** setting says, in one-screen mode too.
+- **Fixed:** looting in one-screen mode no longer dims the screen; the sticks work right after a radial closed by touch; Talents' **Primary** and **Secondary** tabs answer a finger; a spell on cooldown that you can't use shows both; a map crash when changing floors; taps on a second screen the same size as the main one.
+- **Chat:** long messages while playing from the PC go out once, to the chat you picked; a quick phrase goes to the person shown.
+- **Map:** this game's own ore and herb spots; spots and services in Stormwind, Mulgore, Redridge and Eastern Plaguelands at their right place.
+- **Spoken's card** says when no voice pack is switched on and why one is still waiting (Settings › Add-ons › Spoken; then **Restart game**).
+- **Add-ons:** set 549; Polestar 0.5.0.3, Manners 1.16.3, LevelSmith 1.17.2; Spoken stays on 3.13.2. **Desktop 0.2.63:** the 1.0.63 add-ons.
+
+## 1.0.62
+
+- **Link button in the Chat room:** pick a quest or an item from a list and it goes into your message as a link.
+- **Split screen** (Settings › General, near-square single screens such as an open Fold): the game in the top half, DS Forever in the bottom half, from the next game start.
+- **Professions room:** the game's tooltip for a reagent or the item being made.
+- **Add-ons:** set 548; Desktop 0.2.62.
+
 ## 1.0.57
 
 - **In melee spells:** the Controller room's **In combat** tab has a third row, **In melee**. In a fight, a button with an In melee spell casts it in melee range and your normal spell when you're not; its gear sets a skill alert. Out of combat nothing swaps.
