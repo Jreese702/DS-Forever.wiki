@@ -4,6 +4,15 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.65
+
+- **Private messages stay private:** a whisper no longer goes to Say when its tab goes away while you write. Replies to Battle.net friends go through Battle.net.
+- **Combat bars start** (Settings › Controller › Combat helpers): **When you attack** or **Only in combat**.
+- **Guide tab in Professions** for LevelSmith: recipes, trainer pin, shopping list and advice.
+- **Spoken:** **Read aloud** on quests (**X**) and NPC pages (**Y**), a switch for reading quests automatically, and a button for its compendium.
+- **Fixed:** Repair all and Sell junk both stay in place at merchants; Recent Allies adds the people you've just grouped with; closing a quest window quickly stops the voice.
+- **Add-ons:** set 554; LevelSmith 1.21.2; Polestar, Manners and Spoken as in 1.0.64. **Desktop 0.2.65:** the 1.0.65 add-ons.
+
 ## 1.0.64
 
 - **Character picture** (Settings › Bottom screen › **Character picture**, off by default): your character in your own gear in the Character room. Made at the start screen first, then updated while you play when you change gear. The small button in its top right corner (or **Y**) picks face and hair. Missing art comes on Wi-Fi only.
