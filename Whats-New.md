@@ -4,6 +4,15 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.64
+
+- **Character picture** (Settings › Bottom screen › **Character picture**, off by default): your character in your own gear in the Character room. Made at the start screen first, then updated while you play when you change gear. The small button in its top right corner (or **Y**) picks face and hair. Missing art comes on Wi-Fi only.
+- **Fixed:** the button list stuck in the top left corner after logging in again; item links in chat show their tooltip; a merchant tab picked by touch stays with the D-pad; a crash in the Controller room on narrow second screens.
+- **Rooms keep their place** after a loot or NPC window (Controller, Spellbook, Talents).
+- **Button names** in sentences follow your button symbols.
+- **PC after a stream:** the game's windows come back without a /reload (**Desktop 0.2.64**).
+- **Add-ons:** set 553; Polestar, Manners, LevelSmith and Spoken as in 1.0.63.
+
 ## 1.0.63
 
 - **Rooms stay off the main screen:** touching a room on the bottom screen no longer brings the game's own window up on the top one. Professions can still show its window the first time after the update, until you press a button on the controller.
