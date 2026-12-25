@@ -4,6 +4,14 @@ Every feature release since 1.0.3, newest first. The full notes are on the [Rele
 
 ---
 
+## 1.0.66
+
+- **Professions in three steps:** categories, recipes, then one recipe with the item on the left, its reagents on the right and **Create**. **B** goes back one step, **Y** sorts by type or by skill, and small professions open directly on their list.
+- **Talents and Legacy:** a clearer page. **Undo** takes back points you haven't applied; **Reset** is gone, because applied points only come out at a class trainer.
+- **Group Finder:** a calmer look, and groups fold under plain headings.
+- **The same plain headings** in Reputation, Skills, Currency, Statistics, Character stats, PvP, Pet and the quest lists beside the maps.
+- **Add-ons:** set 555; LevelSmith, Polestar, Manners and Spoken as in 1.0.65. **Desktop 0.2.66:** the 1.0.66 add-ons.
+
 ## 1.0.65
 
 - **Private messages stay private:** a whisper no longer goes to Say when its tab goes away while you write. Replies to Battle.net friends go through Battle.net.

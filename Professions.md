@@ -6,6 +6,8 @@ The **Professions** room shows all your professions on one book page, and lets y
 
 ![Leatherworking: Light Leather chosen, its reagents, Track Recipe, Create All, the quantity picker and X Create](images/room-professions-craft.png)
 
+*(Pictures from before 1.0.66.)*
+
 ---
 
 ## Getting there
@@ -26,14 +28,19 @@ The first side tab (the book) is the overview:
 
 Each profession with recipes gets its own side tab.
 
-**Left: the recipe list**
+Since 1.0.66 the page opens in three steps, and each one slides the last to the left. **B** goes back one step.
 
+**1. The categories**
+
+- **By type** (as in the game) or **By skill**: which recipes still give a point, and when each one turns grey (*Grey at N*). **Y** or a tap switches, and the room remembers your choice.
 - **Search** box and a **filter** button with **Has skill up** and **Have Materials**.
-- Recipes grouped in foldable categories and coloured by difficulty, as in the game. `[n]` is how many you can make right now.
+- Small professions (up to 20 recipes) skip this step and show their recipes at once.
 
-**Right: the chosen recipe**
+**2. The recipes** of that category, coloured by difficulty.
 
-- The item it makes and **Makes N**, then the item's tooltip.
+**3. One recipe**
+
+- **Left:** the item it makes and its tooltip. **Right:** the reagents.
 - **Requires:** (missing requirements in red), any cooldown, and **Reagents** with *have / need* for each (short ones in red).
 - A **Track** check box.
 
@@ -58,9 +65,9 @@ Recipe lists are kept per character.
 | **D-pad** | Move the gold cursor over the book buttons, tabs, recipe rows, Track, Create All, the count and Create. Landing on a tab opens it. On the count box, **Left / Right** change the amount. |
 | **A** | Same as a tap. |
 | **X** | **Create**. |
-| **Y** | **Track** / untrack the recipe. |
+| **Y** | On the categories: **By type** / **By skill**. On an open recipe: **Track** / untrack it. |
 | **L / R** | Previous / next tab. |
-| **B** | Back to **Home** (the game's window closes). **While crafting, B cancels the craft and you stay in the room.** |
+| **B** | Back one step; from the first step, back to **Home** (the game's window closes). **While crafting, B cancels the craft first.** |
 | **Start** | The pause wheel. |
 
 To make a whole batch, use the **Create All** button.

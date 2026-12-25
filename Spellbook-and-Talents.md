@@ -55,7 +55,9 @@ When you learn a spell, a **new spell** card appears for a few seconds at the to
 
 ## Talents
 
-![The Talents room: Primary spec (Secondary locked), Elemental Combat / Enhancement / Restoration tabs, Convection chosen (Rank 0/5), with A Add Point, Y Remove, Undo, Reset and X Apply](images/room-talents.png)
+![The Talents room: Primary spec (Secondary locked), Elemental Combat / Enhancement / Restoration tabs, Convection chosen (Rank 0/5), with A Add Point, Y Remove, Undo and X Apply](images/room-talents.png)
+
+*(Picture from before 1.0.66.)*
 
 ### What you see
 
@@ -66,7 +68,7 @@ When you learn a spell, a **new spell** card appears for a few seconds at the to
 ### Spending points
 
 1. Choose a talent and press **A — Add Point** (**Y — Remove** takes a pending point back).
-2. Points are **pending** until you apply them. Use **Undo** or **Reset** at the bottom if you change your mind.
+2. Points are **pending** until you apply them. **Undo** at the bottom takes back every point you haven't applied yet. Points you have already applied only come out at a class trainer.
 3. Press **X — Apply**. It asks *Apply these talent changes?* → **Apply**.
 
 Leaving with pending points asks *You will lose any pending changes if you continue.* (**Continue** / **Cancel**).
